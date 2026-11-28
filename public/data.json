@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-27T19:58:59.108Z",
- "now": "2026-11-27T19:56:33.689Z",
- "nowLabel": "Fri 11-27 14:56",
+ "runAt": "2026-11-28T18:55:44.502Z",
+ "now": "2026-11-28T18:54:03.056Z",
+ "nowLabel": "Sat 11-28 13:54",
  "mode": "live: FXEmpire API + gemini/gemini-3.8-flash",
  "timezone": "America/New_York",
  "config": {
@@ -40,8 +40,8 @@
   "rawRows": 510,
   "releases": 22,
   "holidays": 16,
-  "inWindow": 17,
-  "articles": 61
+  "inWindow": 16,
+  "articles": 60
  },
  "flags": {
   "missingReleases": [
@@ -131,7 +131,7 @@
    "components": [
     {
      "name": "Inflation Rate YoY Prel",
-     "forecast": "3.0%",
+     "forecast": "2.8%",
      "previous": "2.8%",
      "actual": null,
      "reference": "Nov"
@@ -141,7 +141,7 @@
    "reference": "Nov",
    "at": "Mon 11-30 08:00",
    "ms": 1796043600000,
-   "forecast": "3.0%",
+   "forecast": "2.8%",
    "previous": "2.8%",
    "actual": null,
    "rank": 2,
@@ -166,7 +166,7 @@
     "Moves forex, stocks (+2)"
    ],
    "post": true,
-   "video": true,
+   "video": false,
    "sources": []
   },
   {
@@ -223,14 +223,14 @@
    "components": [
     {
      "name": "ISM Manufacturing PMI",
-     "forecast": "55.2",
+     "forecast": "55",
      "previous": "55.5",
      "actual": null,
      "reference": "Nov"
     },
     {
      "name": "JOLTs Job Openings",
-     "forecast": "7.3M",
+     "forecast": "7.46M",
      "previous": "7.523M",
      "actual": null,
      "reference": "Oct"
@@ -240,7 +240,7 @@
    "reference": "Nov",
    "at": "Tue 12-01 10:00",
    "ms": 1796137200000,
-   "forecast": "55.2",
+   "forecast": "55",
    "previous": "55.5",
    "actual": null,
    "rank": 4,
@@ -264,7 +264,7 @@
     "Moves forex (+1)"
    ],
    "post": true,
-   "video": false,
+   "video": true,
    "sources": []
   },
   {
@@ -318,7 +318,7 @@
    "components": [
     {
      "name": "Michigan Consumer Sentiment Prel",
-     "forecast": "51.8",
+     "forecast": "52.6",
      "previous": "51.5",
      "actual": null,
      "reference": "Dec"
@@ -328,7 +328,7 @@
    "reference": "Dec",
    "at": "Fri 12-04 10:00",
    "ms": 1796396400000,
-   "forecast": "51.8",
+   "forecast": "52.6",
    "previous": "51.5",
    "actual": null,
    "rank": 6,
@@ -414,7 +414,7 @@
    "components": [
     {
      "name": "Unemployment Rate",
-     "forecast": "6.7%",
+     "forecast": "6.6%",
      "previous": "6.7%",
      "actual": null,
      "reference": "Nov"
@@ -424,7 +424,7 @@
    "reference": "Nov",
    "at": "Fri 12-04 08:30",
    "ms": 1796391000000,
-   "forecast": "6.7%",
+   "forecast": "6.6%",
    "previous": "6.7%",
    "actual": null,
    "rank": 8,
@@ -457,7 +457,7 @@
    "components": [
     {
      "name": "Consumer Confidence",
-     "forecast": "35.3",
+     "forecast": "34.7",
      "previous": "35.0",
      "actual": null,
      "reference": "Nov"
@@ -467,7 +467,7 @@
    "reference": "Nov",
    "at": "Wed 12-02 00:00",
    "ms": 1796187600000,
-   "forecast": "35.3",
+   "forecast": "34.7",
    "previous": "35.0",
    "actual": null,
    "rank": 9,
@@ -500,7 +500,7 @@
    "components": [
     {
      "name": "Ivey PMI s.a",
-     "forecast": "58.5",
+     "forecast": "58",
      "previous": "58.3",
      "actual": null,
      "reference": "Nov"
@@ -510,7 +510,7 @@
    "reference": "Nov",
    "at": "Fri 12-04 10:00",
    "ms": 1796396400000,
-   "forecast": "58.5",
+   "forecast": "58",
    "previous": "58.3",
    "actual": null,
    "rank": 10,
@@ -543,7 +543,7 @@
    "components": [
     {
      "name": "Inflation Rate YoY Prel",
-     "forecast": "5.3%",
+     "forecast": "5.9%",
      "previous": "5.5%",
      "actual": null,
      "reference": "Nov"
@@ -553,7 +553,7 @@
    "reference": "Nov",
    "at": "Mon 11-30 05:00",
    "ms": 1796032800000,
-   "forecast": "5.3%",
+   "forecast": "5.9%",
    "previous": "5.5%",
    "actual": null,
    "rank": 11,
@@ -625,7 +625,7 @@
    "components": [
     {
      "name": "NBS Manufacturing PMI",
-     "forecast": "49.5",
+     "forecast": "49.4",
      "previous": "49.3",
      "actual": null,
      "reference": "Nov"
@@ -635,7 +635,7 @@
    "reference": "Nov",
    "at": "Sun 11-29 20:30",
    "ms": 1796002200000,
-   "forecast": "49.5",
+   "forecast": "49.4",
    "previous": "49.3",
    "actual": null,
    "rank": 13,
@@ -668,7 +668,7 @@
    "components": [
     {
      "name": "RatingDog Manufacturing PMI",
-     "forecast": "52.3",
+     "forecast": "51.5",
      "previous": "52.0",
      "actual": null,
      "reference": "Nov"
@@ -678,7 +678,7 @@
    "reference": "Nov",
    "at": "Mon 11-30 20:45",
    "ms": 1796089500000,
-   "forecast": "52.3",
+   "forecast": "51.5",
    "previous": "52.0",
    "actual": null,
    "rank": 14,
@@ -711,7 +711,7 @@
    "components": [
     {
      "name": "Balance of Trade",
-     "forecast": "A$2.2B",
+     "forecast": "A$1.51B",
      "previous": "A$2.826B",
      "actual": null,
      "reference": "Oct"
@@ -721,7 +721,7 @@
    "reference": "Oct",
    "at": "Wed 12-02 19:30",
    "ms": 1796257800000,
-   "forecast": "A$2.2B",
+   "forecast": "A$1.51B",
    "previous": "A$2.826B",
    "actual": null,
    "rank": 15,
@@ -827,7 +827,7 @@
    "name": "Inflation Rate YoY Prel",
    "country": "france",
    "at": "Fri 11-27 02:45",
-   "rule": "Already happened, and the after-release post time has passed - nothing left to post",
+   "rule": "Already happened (over 24 hours ago) - too late to post",
    "score": null
   },
   {
@@ -1009,12 +1009,7 @@
    "model": "gemini/gemini-3.8-flash",
    "status": "ready_for_review",
    "sources": [],
-   "attempts": [
-    {
-     "attempt": 1,
-     "problems": []
-    }
-   ],
+   "attempts": [],
    "slotMs": 1796385600000,
    "slotAt": "Fri 12-04 07:00",
    "channel": "X"
@@ -1028,12 +1023,7 @@
    "model": "gemini/gemini-3.8-flash",
    "status": "waiting_for_actual",
    "sources": [],
-   "attempts": [
-    {
-     "attempt": 1,
-     "problems": []
-    }
-   ],
+   "attempts": [],
    "slotMs": 1796391600000,
    "slotAt": "Fri 12-04 08:40",
    "channel": "X"
@@ -1047,12 +1037,7 @@
    "model": "gemini/gemini-3.8-flash",
    "status": "ready_for_review",
    "sources": [],
-   "attempts": [
-    {
-     "attempt": 1,
-     "problems": []
-    }
-   ],
+   "attempts": [],
    "slotMs": 1796319000000,
    "slotAt": "Thu 12-03 12:30",
    "channel": "TikTok / Instagram Reels / YouTube Shorts"
@@ -1060,7 +1045,7 @@
   {
    "eventId": 402193,
    "kind": "x_pre",
-   "text": "Germany prelim inflation for Nov drops at 08:00 ET. Forecast sits at 3.0% versus 2.8% previously. A surprise could shake up $EURUSD and the #DAX. Full analysis on FXEmpire.",
+   "text": "Germany prelim inflation for Nov drops at 08:00 ET. Forecast sits at 2.8% versus 2.8% previously. A surprise could shake up $EURUSD and the #DAX. Full analysis on FXEmpire.",
    "raw": "Germany prelim inflation for {reference} drops at {time_et} ET. Forecast sits at {forecast} versus {previous} previously. A surprise could shake up $EURUSD and the #DAX. Full analysis on FXEmpire.",
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
@@ -1074,7 +1059,7 @@
   {
    "eventId": 402193,
    "kind": "x_post",
-   "text": "Germany Nov prelim inflation came in {direction} expectations at {actual} versus 3.0% forecast and 2.8% prior. Traders are watching $EURUSD and the #DAX for the next move.",
+   "text": "Germany Nov prelim inflation came in {direction} expectations at {actual} versus 2.8% forecast and 2.8% prior. Traders are watching $EURUSD and the #DAX for the next move.",
    "raw": "Germany {reference} prelim inflation came in {direction} expectations at {actual} versus {forecast} forecast and {previous} prior. Traders are watching $EURUSD and the #DAX for the next move.",
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
@@ -1084,20 +1069,6 @@
    "slotMs": 1796044200000,
    "slotAt": "Mon 11-30 08:10",
    "channel": "X"
-  },
-  {
-   "eventId": 402193,
-   "kind": "video_script",
-   "text": "HOOK\nGerman inflation is back, and European markets could see an immediate reaction.\n[ON SCREEN: EUR/USD and DAX price tickers]\nWHAT IT IS\nGermany reports preliminary annual inflation for Nov at 08:00 ET. Consensus is looking for 3.0%, up from 2.8% last month.\n[ON SCREEN: Forecast 3.0% vs Previous 2.8%]\nWHY IT MATTERS\nGermany is Europe's economic powerhouse, so this release shapes European Central Bank policy expectations. That makes it a major mover for both EUR/USD and the DAX. Rising inflation pressures the central bank to stay tight, which directly impacts currency strength and equity valuations.\n[ON SCREEN: ECB building and DAX chart]\nWHAT TO WATCH\nIf the data beats 3.0%, the euro could see quick upside as rate bets firm up. A print below expectations could relieve pressure and lift the DAX.\n[ON SCREEN: Hotter CPI vs Cooler CPI scenarios]\nCLOSE\nYou can find the full breakdown and live coverage on FXEmpire.\n[ON SCREEN: FXEmpire logo]",
-   "raw": "HOOK\nGerman inflation is back, and European markets could see an immediate reaction.\n[ON SCREEN: EUR/USD and DAX price tickers]\nWHAT IT IS\nGermany reports preliminary annual inflation for {reference} at {time_et} ET. Consensus is looking for {forecast}, up from {previous} last month.\n[ON SCREEN: Forecast {forecast} vs Previous {previous}]\nWHY IT MATTERS\nGermany is Europe's economic powerhouse, so this release shapes European Central Bank policy expectations. That makes it a major mover for both EUR/USD and the DAX. Rising inflation pressures the central bank to stay tight, which directly impacts currency strength and equity valuations.\n[ON SCREEN: ECB building and DAX chart]\nWHAT TO WATCH\nIf the data beats {forecast}, the euro could see quick upside as rate bets firm up. A print below expectations could relieve pressure and lift the DAX.\n[ON SCREEN: Hotter CPI vs Cooler CPI scenarios]\nCLOSE\nYou can find the full breakdown and live coverage on FXEmpire.\n[ON SCREEN: FXEmpire logo]",
-   "issues": [],
-   "model": "gemini/gemini-3.8-flash",
-   "status": "ready_for_review",
-   "sources": [],
-   "attempts": [],
-   "slotMs": 1795971600000,
-   "slotAt": "Sun 11-29 12:00",
-   "channel": "TikTok / Instagram Reels / YouTube Shorts"
   },
   {
    "eventId": 400783,
@@ -1144,13 +1115,18 @@
   {
    "eventId": 397438,
    "kind": "x_pre",
-   "text": "US ISM Manufacturing PMI for Nov lands at 10:00 ET. Markets look for 55.2 against 55.5 previously. A surprise could shake the US Dollar Index and $EURUSD. Full analysis on FXEmpire.",
-   "raw": "US ISM Manufacturing PMI for {reference} lands at {time_et} ET. Markets look for {forecast} against {previous} previously. A surprise could shake the US Dollar Index and $EURUSD. Full analysis on FXEmpire.",
+   "text": "US ISM Manufacturing PMI drops at 10:00 ET. Markets look for 55 vs 55.5 prior for Nov. A surprise could drive volatility across the US Dollar Index and $EURUSD. Full analysis on FXEmpire.",
+   "raw": "US ISM Manufacturing PMI drops at {time_et} ET. Markets look for {forecast} vs {previous} prior for {reference}. A surprise could drive volatility across the US Dollar Index and $EURUSD. Full analysis on FXEmpire.",
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
    "status": "ready_for_review",
    "sources": [],
-   "attempts": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "problems": []
+    }
+   ],
    "slotMs": 1796131800000,
    "slotAt": "Tue 12-01 08:30",
    "channel": "X"
@@ -1158,16 +1134,40 @@
   {
    "eventId": 397438,
    "kind": "x_post",
-   "text": "US ISM Manufacturing PMI for Nov is out at {actual}, coming in {direction} the 55.2 forecast. Traders will watch for immediate volatility across the US Dollar Index and $EURUSD as positions adjust.",
-   "raw": "US ISM Manufacturing PMI for {reference} is out at {actual}, coming in {direction} the {forecast} forecast. Traders will watch for immediate volatility across the US Dollar Index and $EURUSD as positions adjust.",
+   "text": "US ISM Manufacturing PMI for Nov comes in at {actual}, {direction} expectations of 55. Traders will watch how the US Dollar Index and $EURUSD react to this factory activity print.",
+   "raw": "US ISM Manufacturing PMI for {reference} comes in at {actual}, {direction} expectations of {forecast}. Traders will watch how the US Dollar Index and $EURUSD react to this factory activity print.",
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
    "status": "waiting_for_actual",
    "sources": [],
-   "attempts": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "problems": []
+    }
+   ],
    "slotMs": 1796137800000,
    "slotAt": "Tue 12-01 10:10",
    "channel": "X"
+  },
+  {
+   "eventId": 397438,
+   "kind": "video_script",
+   "text": "HOOK\nFactory data is about to drop, and currency traders need to be ready.\n[ON SCREEN: US Dollar Index ticker flashing]\nWHAT IT IS\nAt 10:00 ET, the US ISM Manufacturing PMI for Nov crosses the wires. Market consensus is looking for 55, down slightly from 55.5 in the prior month.\n[ON SCREEN: \"Forecast: 55 | Previous: 55.5\"]\nWHY IT MATTERS\nThis release offers an updated gauge of economic strength across the industrial sector. It often sparks fast moves in the US Dollar Index and EUR/USD, especially with JOLTs job openings hitting at the same time.\n[ON SCREEN: EUR/USD chart]\nWHAT TO WATCH\nIf the print lands above 55, the dollar could find fresh upside momentum. If activity comes in below expectations, EUR/USD could gain ground as traders reassess the US economic outlook.\n[ON SCREEN: Split screen: US Dollar vs EUR/USD]\nCLOSE\nFull breakdown on FXEmpire.\n[ON SCREEN: FXEmpire logo]",
+   "raw": "HOOK\nFactory data is about to drop, and currency traders need to be ready.\n[ON SCREEN: US Dollar Index ticker flashing]\nWHAT IT IS\nAt {time_et} ET, the US ISM Manufacturing PMI for {reference} crosses the wires. Market consensus is looking for {forecast}, down slightly from {previous} in the prior month.\n[ON SCREEN: \"Forecast: {forecast} | Previous: {previous}\"]\nWHY IT MATTERS\nThis release offers an updated gauge of economic strength across the industrial sector. It often sparks fast moves in the US Dollar Index and EUR/USD, especially with JOLTs job openings hitting at the same time.\n[ON SCREEN: EUR/USD chart]\nWHAT TO WATCH\nIf the print lands above {forecast}, the dollar could find fresh upside momentum. If activity comes in below expectations, EUR/USD could gain ground as traders reassess the US economic outlook.\n[ON SCREEN: Split screen: US Dollar vs EUR/USD]\nCLOSE\nFull breakdown on FXEmpire.\n[ON SCREEN: FXEmpire logo]",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "ready_for_review",
+   "sources": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "problems": []
+    }
+   ],
+   "slotMs": 1796065200000,
+   "slotAt": "Mon 11-30 14:00",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts"
   },
   {
    "eventId": 397478,
@@ -1200,18 +1200,13 @@
   {
    "eventId": 397588,
    "kind": "x_pre",
-   "text": "US Michigan Consumer Sentiment Prel (Dec) drops at 10:00 ET. Consensus stands at 51.8 vs 51.5 prior. A surprise could shift the US Dollar Index and $EURUSD as traders assess consumer confidence. Full analysis on FXEmpire.",
+   "text": "US Michigan Consumer Sentiment Prel (Dec) drops at 10:00 ET. Consensus stands at 52.6 vs 51.5 prior. A surprise could shift the US Dollar Index and $EURUSD as traders assess consumer confidence. Full analysis on FXEmpire.",
    "raw": "US Michigan Consumer Sentiment Prel ({reference}) drops at {time_et} ET. Consensus stands at {forecast} vs {previous} prior. A surprise could shift the US Dollar Index and $EURUSD as traders assess consumer confidence. Full analysis on FXEmpire.",
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
    "status": "ready_for_review",
    "sources": [],
-   "attempts": [
-    {
-     "attempt": 1,
-     "problems": []
-    }
-   ],
+   "attempts": [],
    "slotMs": 1796391000000,
    "slotAt": "Fri 12-04 08:30",
    "channel": "X"
@@ -1219,18 +1214,13 @@
   {
    "eventId": 397588,
    "kind": "x_post",
-   "text": "US Michigan Consumer Sentiment Prel (Dec) came in at {actual}, {direction} the 51.8 forecast. Traders will watch for immediate reactions across the US Dollar Index and $EURUSD as markets adjust to the data.",
+   "text": "US Michigan Consumer Sentiment Prel (Dec) came in at {actual}, {direction} the 52.6 forecast. Traders will watch for immediate reactions across the US Dollar Index and $EURUSD as markets adjust to the data.",
    "raw": "US Michigan Consumer Sentiment Prel ({reference}) came in at {actual}, {direction} the {forecast} forecast. Traders will watch for immediate reactions across the US Dollar Index and $EURUSD as markets adjust to the data.",
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
    "status": "waiting_for_actual",
    "sources": [],
-   "attempts": [
-    {
-     "attempt": 1,
-     "problems": []
-    }
-   ],
+   "attempts": [],
    "slotMs": 1796397000000,
    "slotAt": "Fri 12-04 10:10",
    "channel": "X"
@@ -1266,18 +1256,13 @@
   {
    "eventId": 409786,
    "kind": "x_pre",
-   "text": "Canada Unemployment Rate for Nov is out at 08:30 ET. Consensus is 6.7% (prior: 6.7%). Any deviation could shift labor market expectations and drive $USDCAD volatility. Full analysis on FXEmpire.",
+   "text": "Canada Unemployment Rate for Nov is out at 08:30 ET. Consensus is 6.6% (prior: 6.7%). Any deviation could shift labor market expectations and drive $USDCAD volatility. Full analysis on FXEmpire.",
    "raw": "Canada Unemployment Rate for {reference} is out at {time_et} ET. Consensus is {forecast} (prior: {previous}). Any deviation could shift labor market expectations and drive $USDCAD volatility. Full analysis on FXEmpire.",
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
    "status": "ready_for_review",
    "sources": [],
-   "attempts": [
-    {
-     "attempt": 1,
-     "problems": []
-    }
-   ],
+   "attempts": [],
    "slotMs": 1796385600000,
    "slotAt": "Fri 12-04 07:00",
    "channel": "X"
@@ -1285,33 +1270,19 @@
   {
    "eventId": 409786,
    "kind": "x_post",
-   "text": "Canada Nov Unemployment Rate came in at {actual}, {direction} the 6.7% forecast (prior: 6.7%). The result could impact Bank of Canada rate expectations, driving immediate reaction in $USDCAD.",
+   "text": "Canada Nov Unemployment Rate came in at {actual}, {direction} the 6.6% forecast (prior: 6.7%). The result could impact Bank of Canada rate expectations, driving immediate reaction in $USDCAD.",
    "raw": "Canada {reference} Unemployment Rate came in at {actual}, {direction} the {forecast} forecast (prior: {previous}). The result could impact Bank of Canada rate expectations, driving immediate reaction in $USDCAD.",
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
    "status": "waiting_for_actual",
    "sources": [],
-   "attempts": [
-    {
-     "attempt": 1,
-     "problems": []
-    }
-   ],
+   "attempts": [],
    "slotMs": 1796391600000,
    "slotAt": "Fri 12-04 08:40",
    "channel": "X"
   }
  ],
  "schedule": [
-  {
-   "eventId": 402193,
-   "kind": "record_by",
-   "channel": "Tiger (recording)",
-   "ms": 1795870800000,
-   "at": "Sat 11-28 08:00",
-   "notes": [],
-   "passed": false
-  },
   {
    "eventId": 400783,
    "kind": "record_by",
@@ -1322,11 +1293,11 @@
    "passed": false
   },
   {
-   "eventId": 402193,
-   "kind": "video",
-   "channel": "TikTok / Instagram Reels / YouTube Shorts",
-   "ms": 1795971600000,
-   "at": "Sun 11-29 12:00",
+   "eventId": 397438,
+   "kind": "record_by",
+   "channel": "Tiger (recording)",
+   "ms": 1795964400000,
+   "at": "Sun 11-29 10:00",
    "notes": [],
    "passed": false
   },
@@ -1374,6 +1345,15 @@
    "channel": "TikTok / Instagram Reels / YouTube Shorts",
    "ms": 1796047200000,
    "at": "Mon 11-30 09:00",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 397438,
+   "kind": "video",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts",
+   "ms": 1796065200000,
+   "at": "Mon 11-30 14:00",
    "notes": [],
    "passed": false
   },
@@ -1509,17 +1489,19 @@
   }
  ],
  "log": [
-  "2026-11-27T19:56:41.463Z Calendar: 510 high-impact rows. Articles: 61",
-  "2026-11-27T19:56:41.465Z Releases: 22. Holidays after de-dup: 16 (major markets: 2)",
-  "2026-11-27T19:56:41.575Z Models available to this key (in fallback order): gemini-3.8-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-flash-latest, gemini-3.7-flash",
-  "2026-11-27T19:56:41.575Z AI providers in order: gemini [gemini-3.8-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-flash-latest]",
-  "2026-11-27T19:58:04.580Z Using gemini: gemini-3.8-flash",
-  "2026-11-27T19:58:04.581Z Matched 0 events to articles. Releases missing from calendar: 1",
-  "2026-11-27T19:58:04.584Z Ranked 16. Posts: 8. Videos: 3",
-  "2026-11-27T19:58:42.968Z Reused earlier drafts for Inflation Rate YoY Prel (germany), numbers re-filled and re-checked",
-  "2026-11-27T19:58:42.969Z Reused earlier drafts for Inflation Rate YoY Flash (euro-area), numbers re-filled and re-checked",
-  "2026-11-27T19:58:42.969Z Reused earlier drafts for ISM Manufacturing PMI (united-states), numbers re-filled and re-checked",
-  "2026-11-27T19:58:42.970Z Reused earlier drafts for ISM Services PMI (united-states), numbers re-filled and re-checked",
-  "2026-11-27T19:58:51.319Z Reused earlier drafts for GDP Growth Rate QoQ (canada), numbers re-filled and re-checked"
+  "2026-11-28T18:54:13.257Z Calendar: 510 high-impact rows. Articles: 60",
+  "2026-11-28T18:54:13.259Z Releases: 22. Holidays after de-dup: 16 (major markets: 2)",
+  "2026-11-28T18:54:13.420Z Models available to this key (in fallback order): gemini-3.8-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-flash-latest, gemini-3.7-flash",
+  "2026-11-28T18:54:13.420Z AI providers in order: gemini [gemini-3.8-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-flash-latest]",
+  "2026-11-28T18:55:15.450Z Using gemini: gemini-3.8-flash",
+  "2026-11-28T18:55:15.450Z Matched 0 events to articles. Releases missing from calendar: 1",
+  "2026-11-28T18:55:15.453Z Ranked 16. Posts: 8. Videos: 3",
+  "2026-11-28T18:55:15.454Z Reused earlier drafts for Unemployment Rate (united-states), numbers re-filled and re-checked",
+  "2026-11-28T18:55:15.455Z Reused earlier drafts for Inflation Rate YoY Prel (germany), numbers re-filled and re-checked",
+  "2026-11-28T18:55:15.455Z Reused earlier drafts for Inflation Rate YoY Flash (euro-area), numbers re-filled and re-checked",
+  "2026-11-28T18:55:44.498Z Reused earlier drafts for ISM Services PMI (united-states), numbers re-filled and re-checked",
+  "2026-11-28T18:55:44.498Z Reused earlier drafts for Michigan Consumer Sentiment Prel (united-states), numbers re-filled and re-checked",
+  "2026-11-28T18:55:44.498Z Reused earlier drafts for GDP Growth Rate QoQ (canada), numbers re-filled and re-checked",
+  "2026-11-28T18:55:44.499Z Reused earlier drafts for Unemployment Rate (canada), numbers re-filled and re-checked"
  ]
 }
