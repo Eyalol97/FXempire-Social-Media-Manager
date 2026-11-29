@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-28T18:55:44.502Z",
- "now": "2026-11-28T18:54:03.056Z",
- "nowLabel": "Sat 11-28 13:54",
+ "runAt": "2026-11-29T19:14:05.632Z",
+ "now": "2026-11-29T19:12:51.924Z",
+ "nowLabel": "Sun 11-29 14:12",
  "mode": "live: FXEmpire API + gemini/gemini-3.8-flash",
  "timezone": "America/New_York",
  "config": {
@@ -41,16 +41,16 @@
   "releases": 22,
   "holidays": 16,
   "inWindow": 16,
-  "articles": 60
+  "articles": 43
  },
  "flags": {
   "missingReleases": [
    {
-    "release": "US Jobs Report",
-    "article_id": 1647835,
-    "evidence": "US Jobs Data",
-    "title": "Gold Weekly Price Forecast: $3,500 Support Faces a Test from US Jobs Data",
-    "url": "https://www.fxempire.com/forecasts/article/gold-weekly-price-forecast-3500-support-faces-a-test-from-us-jobs-data-1647835"
+    "release": "RBA Interest Rate Decision",
+    "article_id": 1648000,
+    "evidence": "RBA Interest Rate Forecast",
+    "title": "RBA Interest Rate Forecast: Inflation Rises as Australian Growth Slows",
+    "url": "https://www.fxempire.com/forecasts/article/rba-interest-rate-forecast-inflation-rises-as-australian-growth-slows-1648000"
    }
   ],
   "holidays": [
@@ -99,30 +99,45 @@
    "previous": "4.1%",
    "actual": null,
    "rank": 1,
-   "score": 4,
+   "score": 7,
    "parts": {
-    "coverage": 0,
+    "coverage": 3,
     "currency": 2,
     "breadth": 2
    },
    "tier": 2,
    "instruments": [
-    "US Dollar Index",
-    "EUR/USD",
-    "S&P 500"
+    "Dow Jones",
+    "Nasdaq 100",
+    "S&P 500",
+    "Gold",
+    "Silver"
    ],
    "assetClasses": [
-    "forex",
-    "stocks"
+    "stocks",
+    "commodities"
    ],
    "why": [
-    "No FXEmpire article yet",
+    "Covered by 3 FXEmpire article(s)",
     "US release (+2)",
-    "Moves forex, stocks (+2)"
+    "Moves stocks, commodities (+2)"
    ],
    "post": true,
    "video": true,
-   "sources": []
+   "sources": [
+    {
+     "title": "The Week Ahead: Jobs Report Tests S&P 500 Index Rebound",
+     "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"
+    },
+    {
+     "title": "Silver Price Forecast: Rebound Faces US Jobs Test as Yields Stay High",
+     "url": "https://www.fxempire.com/forecasts/article/silver-price-forecast-rebound-faces-us-jobs-test-as-yields-stay-high-1648341"
+    },
+    {
+     "title": "Gold Weekly Price Forecast: $3,500 Support Faces a Test from US Jobs Data",
+     "url": "https://www.fxempire.com/forecasts/article/gold-weekly-price-forecast-3500-support-faces-a-test-from-us-jobs-data-1647835"
+    }
+   ]
   },
   {
    "id": 402193,
@@ -211,7 +226,7 @@
     "Moves forex, stocks (+2)"
    ],
    "post": true,
-   "video": true,
+   "video": false,
    "sources": []
   },
   {
@@ -264,7 +279,7 @@
     "Moves forex (+1)"
    ],
    "post": true,
-   "video": true,
+   "video": false,
    "sources": []
   },
   {
@@ -308,7 +323,7 @@
     "Moves forex (+1)"
    ],
    "post": true,
-   "video": false,
+   "video": true,
    "sources": []
   },
   {
@@ -447,7 +462,7 @@
     "Moves forex (+1)"
    ],
    "post": true,
-   "video": false,
+   "video": true,
    "sources": []
   },
   {
@@ -1008,7 +1023,16 @@
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
    "status": "ready_for_review",
-   "sources": [],
+   "sources": [
+    {
+     "title": "The Week Ahead: Jobs Report Tests S&P 500 Index Rebound",
+     "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"
+    },
+    {
+     "title": "Silver Price Forecast: Rebound Faces US Jobs Test as Yields Stay High",
+     "url": "https://www.fxempire.com/forecasts/article/silver-price-forecast-rebound-faces-us-jobs-test-as-yields-stay-high-1648341"
+    }
+   ],
    "attempts": [],
    "slotMs": 1796385600000,
    "slotAt": "Fri 12-04 07:00",
@@ -1022,7 +1046,16 @@
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
    "status": "waiting_for_actual",
-   "sources": [],
+   "sources": [
+    {
+     "title": "The Week Ahead: Jobs Report Tests S&P 500 Index Rebound",
+     "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"
+    },
+    {
+     "title": "Silver Price Forecast: Rebound Faces US Jobs Test as Yields Stay High",
+     "url": "https://www.fxempire.com/forecasts/article/silver-price-forecast-rebound-faces-us-jobs-test-as-yields-stay-high-1648341"
+    }
+   ],
    "attempts": [],
    "slotMs": 1796391600000,
    "slotAt": "Fri 12-04 08:40",
@@ -1036,7 +1069,16 @@
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
    "status": "ready_for_review",
-   "sources": [],
+   "sources": [
+    {
+     "title": "The Week Ahead: Jobs Report Tests S&P 500 Index Rebound",
+     "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"
+    },
+    {
+     "title": "Silver Price Forecast: Rebound Faces US Jobs Test as Yields Stay High",
+     "url": "https://www.fxempire.com/forecasts/article/silver-price-forecast-rebound-faces-us-jobs-test-as-yields-stay-high-1648341"
+    }
+   ],
    "attempts": [],
    "slotMs": 1796319000000,
    "slotAt": "Thu 12-03 12:30",
@@ -1099,20 +1141,6 @@
    "channel": "X"
   },
   {
-   "eventId": 400783,
-   "kind": "video_script",
-   "text": "HOOK\nEuro traders, get ready for a major volatility spike this morning.\n[ON SCREEN: Tiger to camera with EUR/USD ticker]\nWHAT IT IS\nThe Euro Area Flash Inflation report for Nov drops at 05:00 ET. The consensus forecast is 3.9%, compared to 4% previously.\n[ON SCREEN: \"Forecast: 3.9% | Previous: 4%\"]\nWHY IT MATTERS\nInflation remains the primary catalyst for European Central Bank policy. Persistent price pressures could force policymakers to maintain tight conditions, directly moving EUR/USD and European equities like the DAX index.\n[ON SCREEN: EUR/USD and DAX split chart]\nWHAT TO WATCH\nWatch for surprises against expectations. A hotter print could boost EUR/USD as traders price in firmer interest rates, while potentially weighing on the DAX. Conversely, a cooler reading could pressure the single currency and lift equities.\n[ON SCREEN: Hot vs Cool reaction graphic]\nCLOSE\nCheck out the full breakdown and market analysis on FXEmpire.\n[ON SCREEN: FXEmpire logo]",
-   "raw": "HOOK\nEuro traders, get ready for a major volatility spike this morning.\n[ON SCREEN: Tiger to camera with EUR/USD ticker]\nWHAT IT IS\nThe Euro Area Flash Inflation report for {reference} drops at {time_et} ET. The consensus forecast is {forecast}, compared to {previous} previously.\n[ON SCREEN: \"Forecast: {forecast} | Previous: {previous}\"]\nWHY IT MATTERS\nInflation remains the primary catalyst for European Central Bank policy. Persistent price pressures could force policymakers to maintain tight conditions, directly moving EUR/USD and European equities like the DAX index.\n[ON SCREEN: EUR/USD and DAX split chart]\nWHAT TO WATCH\nWatch for surprises against expectations. A hotter print could boost EUR/USD as traders price in firmer interest rates, while potentially weighing on the DAX. Conversely, a cooler reading could pressure the single currency and lift equities.\n[ON SCREEN: Hot vs Cool reaction graphic]\nCLOSE\nCheck out the full breakdown and market analysis on FXEmpire.\n[ON SCREEN: FXEmpire logo]",
-   "issues": [],
-   "model": "gemini/gemini-3.8-flash",
-   "status": "ready_for_review",
-   "sources": [],
-   "attempts": [],
-   "slotMs": 1796047200000,
-   "slotAt": "Mon 11-30 09:00",
-   "channel": "TikTok / Instagram Reels / YouTube Shorts"
-  },
-  {
    "eventId": 397438,
    "kind": "x_pre",
    "text": "US ISM Manufacturing PMI drops at 10:00 ET. Markets look for 55 vs 55.5 prior for Nov. A surprise could drive volatility across the US Dollar Index and $EURUSD. Full analysis on FXEmpire.",
@@ -1121,12 +1149,7 @@
    "model": "gemini/gemini-3.8-flash",
    "status": "ready_for_review",
    "sources": [],
-   "attempts": [
-    {
-     "attempt": 1,
-     "problems": []
-    }
-   ],
+   "attempts": [],
    "slotMs": 1796131800000,
    "slotAt": "Tue 12-01 08:30",
    "channel": "X"
@@ -1140,21 +1163,16 @@
    "model": "gemini/gemini-3.8-flash",
    "status": "waiting_for_actual",
    "sources": [],
-   "attempts": [
-    {
-     "attempt": 1,
-     "problems": []
-    }
-   ],
+   "attempts": [],
    "slotMs": 1796137800000,
    "slotAt": "Tue 12-01 10:10",
    "channel": "X"
   },
   {
-   "eventId": 397438,
-   "kind": "video_script",
-   "text": "HOOK\nFactory data is about to drop, and currency traders need to be ready.\n[ON SCREEN: US Dollar Index ticker flashing]\nWHAT IT IS\nAt 10:00 ET, the US ISM Manufacturing PMI for Nov crosses the wires. Market consensus is looking for 55, down slightly from 55.5 in the prior month.\n[ON SCREEN: \"Forecast: 55 | Previous: 55.5\"]\nWHY IT MATTERS\nThis release offers an updated gauge of economic strength across the industrial sector. It often sparks fast moves in the US Dollar Index and EUR/USD, especially with JOLTs job openings hitting at the same time.\n[ON SCREEN: EUR/USD chart]\nWHAT TO WATCH\nIf the print lands above 55, the dollar could find fresh upside momentum. If activity comes in below expectations, EUR/USD could gain ground as traders reassess the US economic outlook.\n[ON SCREEN: Split screen: US Dollar vs EUR/USD]\nCLOSE\nFull breakdown on FXEmpire.\n[ON SCREEN: FXEmpire logo]",
-   "raw": "HOOK\nFactory data is about to drop, and currency traders need to be ready.\n[ON SCREEN: US Dollar Index ticker flashing]\nWHAT IT IS\nAt {time_et} ET, the US ISM Manufacturing PMI for {reference} crosses the wires. Market consensus is looking for {forecast}, down slightly from {previous} in the prior month.\n[ON SCREEN: \"Forecast: {forecast} | Previous: {previous}\"]\nWHY IT MATTERS\nThis release offers an updated gauge of economic strength across the industrial sector. It often sparks fast moves in the US Dollar Index and EUR/USD, especially with JOLTs job openings hitting at the same time.\n[ON SCREEN: EUR/USD chart]\nWHAT TO WATCH\nIf the print lands above {forecast}, the dollar could find fresh upside momentum. If activity comes in below expectations, EUR/USD could gain ground as traders reassess the US economic outlook.\n[ON SCREEN: Split screen: US Dollar vs EUR/USD]\nCLOSE\nFull breakdown on FXEmpire.\n[ON SCREEN: FXEmpire logo]",
+   "eventId": 397478,
+   "kind": "x_pre",
+   "text": "US ISM Services PMI for Nov drops at 10:00 ET. Consensus expects 54.5, matching the previous 54.5. Watch for potential volatility in $EURUSD and the US Dollar Index. Full analysis on FXEmpire.",
+   "raw": "US ISM Services PMI for {reference} drops at {time_et} ET. Consensus expects {forecast}, matching the previous {previous}. Watch for potential volatility in $EURUSD and the US Dollar Index. Full analysis on FXEmpire.",
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
    "status": "ready_for_review",
@@ -1165,20 +1183,6 @@
      "problems": []
     }
    ],
-   "slotMs": 1796065200000,
-   "slotAt": "Mon 11-30 14:00",
-   "channel": "TikTok / Instagram Reels / YouTube Shorts"
-  },
-  {
-   "eventId": 397478,
-   "kind": "x_pre",
-   "text": "US ISM Services PMI (Nov) drops at 10:00 ET. Consensus is 54.5. A surprise could drive volatility across the US Dollar Index and $EURUSD as traders gauge economic momentum. Full analysis on FXEmpire.",
-   "raw": "US ISM Services PMI ({reference}) drops at {time_et} ET. Consensus is {forecast}. A surprise could drive volatility across the US Dollar Index and $EURUSD as traders gauge economic momentum. Full analysis on FXEmpire.",
-   "issues": [],
-   "model": "gemini/gemini-3.8-flash",
-   "status": "ready_for_review",
-   "sources": [],
-   "attempts": [],
    "slotMs": 1796304600000,
    "slotAt": "Thu 12-03 08:30",
    "channel": "X"
@@ -1186,16 +1190,40 @@
   {
    "eventId": 397478,
    "kind": "x_post",
-   "text": "US ISM Services PMI (Nov) came in at {actual} vs 54.5 expected ({direction} consensus). The print could sway the US Dollar Index and $EURUSD as markets adjust their growth and rate outlook.",
-   "raw": "US ISM Services PMI ({reference}) came in at {actual} vs {forecast} expected ({direction} consensus). The print could sway the US Dollar Index and $EURUSD as markets adjust their growth and rate outlook.",
+   "text": "US ISM Services PMI is out at {actual} vs 54.5 expected ({direction}). A surprise here moves the US Dollar Index and $EURUSD. Check how markets are reacting right now.",
+   "raw": "US ISM Services PMI is out at {actual} vs {forecast} expected ({direction}). A surprise here moves the US Dollar Index and $EURUSD. Check how markets are reacting right now.",
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
    "status": "waiting_for_actual",
    "sources": [],
-   "attempts": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "problems": []
+    }
+   ],
    "slotMs": 1796310600000,
    "slotAt": "Thu 12-03 10:10",
    "channel": "X"
+  },
+  {
+   "eventId": 397478,
+   "kind": "video_script",
+   "text": "HOOK\nBig test ahead for the dollar today.\n[ON SCREEN: US Dollar Index chart]\nWHAT IT IS\nThe US ISM Services PMI for Nov drops at 10:00 ET. Markets are looking for 54.5, right in line with the previous 54.5.\n[ON SCREEN: Forecast: 54.5 | Previous: 54.5]\nWHY IT MATTERS\nServices make up the bulk of the US economy. That makes this a crucial catalyst for the US Dollar Index and EUR/USD, especially as traders gauge the path for interest rates.\n[ON SCREEN: EUR/USD and Dollar Index split chart]\nWHAT TO WATCH\nKeep a close eye on the print. A print above 54.5 could signal ongoing economic resilience and lift the dollar, putting pressure on EUR/USD. If the number drops below expectations, the dollar could slide as rate cut bets gain traction.\n[ON SCREEN: Bullish vs Bearish scenarios]\nCLOSE\nFor the full breakdown and live market reaction, head over to FXEmpire.\n[ON SCREEN: FXEmpire logo]",
+   "raw": "HOOK\nBig test ahead for the dollar today.\n[ON SCREEN: US Dollar Index chart]\nWHAT IT IS\nThe US ISM Services PMI for {reference} drops at {time_et} ET. Markets are looking for {forecast}, right in line with the previous {previous}.\n[ON SCREEN: Forecast: {forecast} | Previous: {previous}]\nWHY IT MATTERS\nServices make up the bulk of the US economy. That makes this a crucial catalyst for the US Dollar Index and EUR/USD, especially as traders gauge the path for interest rates.\n[ON SCREEN: EUR/USD and Dollar Index split chart]\nWHAT TO WATCH\nKeep a close eye on the print. A print above {forecast} could signal ongoing economic resilience and lift the dollar, putting pressure on EUR/USD. If the number drops below expectations, the dollar could slide as rate cut bets gain traction.\n[ON SCREEN: Bullish vs Bearish scenarios]\nCLOSE\nFor the full breakdown and live market reaction, head over to FXEmpire.\n[ON SCREEN: FXEmpire logo]",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "ready_for_review",
+   "sources": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "problems": []
+    }
+   ],
+   "slotMs": 1796238000000,
+   "slotAt": "Wed 12-02 14:00",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts"
   },
   {
    "eventId": 397588,
@@ -1256,13 +1284,18 @@
   {
    "eventId": 409786,
    "kind": "x_pre",
-   "text": "Canada Unemployment Rate for Nov is out at 08:30 ET. Consensus is 6.6% (prior: 6.7%). Any deviation could shift labor market expectations and drive $USDCAD volatility. Full analysis on FXEmpire.",
-   "raw": "Canada Unemployment Rate for {reference} is out at {time_et} ET. Consensus is {forecast} (prior: {previous}). Any deviation could shift labor market expectations and drive $USDCAD volatility. Full analysis on FXEmpire.",
+   "text": "Canada reports Nov Unemployment Rate at 08:30 ET.\n\nForecast: 6.6%\nPrevious: 6.7%\n\nCould this shift Bank of Canada rate expectations? Key watch for $USDCAD traders. Full analysis on FXEmpire.",
+   "raw": "Canada reports {reference} Unemployment Rate at {time_et} ET.\n\nForecast: {forecast}\nPrevious: {previous}\n\nCould this shift Bank of Canada rate expectations? Key watch for $USDCAD traders. Full analysis on FXEmpire.",
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
    "status": "ready_for_review",
    "sources": [],
-   "attempts": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "problems": []
+    }
+   ],
    "slotMs": 1796385600000,
    "slotAt": "Fri 12-04 07:00",
    "channel": "X"
@@ -1270,37 +1303,43 @@
   {
    "eventId": 409786,
    "kind": "x_post",
-   "text": "Canada Nov Unemployment Rate came in at {actual}, {direction} the 6.6% forecast (prior: 6.7%). The result could impact Bank of Canada rate expectations, driving immediate reaction in $USDCAD.",
-   "raw": "Canada {reference} Unemployment Rate came in at {actual}, {direction} the {forecast} forecast (prior: {previous}). The result could impact Bank of Canada rate expectations, driving immediate reaction in $USDCAD.",
+   "text": "Canada Nov Unemployment Rate came in {direction} expectations at {actual} vs 6.6% forecast (previous: 6.7%).\n\nWatching $USDCAD as markets react to the latest labor data.",
+   "raw": "Canada {reference} Unemployment Rate came in {direction} expectations at {actual} vs {forecast} forecast (previous: {previous}).\n\nWatching $USDCAD as markets react to the latest labor data.",
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
    "status": "waiting_for_actual",
    "sources": [],
-   "attempts": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "problems": []
+    }
+   ],
    "slotMs": 1796391600000,
    "slotAt": "Fri 12-04 08:40",
    "channel": "X"
+  },
+  {
+   "eventId": 409786,
+   "kind": "video_script",
+   "text": "HOOK\nBig Canadian employment data is about to hit the tape.\n[ON SCREEN: USD/CAD price chart]\nWHAT IT IS\nCanada releases its Nov unemployment rate at 08:30 ET. Consensus calls for 6.6%, compared to 6.7% in the prior month.\n[ON SCREEN: Canada Unemployment | Forecast: 6.6% | Previous: 6.7%]\nWHY IT MATTERS\nThis data guides policy expectations for the Bank of Canada. For USD/CAD traders, any shift in the employment outlook can quickly alter interest rate expectations and spark sharp moves in the pair.\n[ON SCREEN: Bank of Canada & USD/CAD]\nWHAT TO WATCH\nKeep an eye on deviations from expectations. An unemployment rate above 6.6% could signal cooling conditions, potentially pressuring the loonie and lifting USD/CAD. If the print falls below 6.6%, labor resilience could support the Canadian dollar instead.\n[ON SCREEN: Scenarios: Above 6.6% vs Below 6.6%]\nCLOSE\nFor all the key levels, get the full breakdown on FXEmpire.\n[ON SCREEN: FXEmpire logo]",
+   "raw": "HOOK\nBig Canadian employment data is about to hit the tape.\n[ON SCREEN: USD/CAD price chart]\nWHAT IT IS\nCanada releases its {reference} unemployment rate at {time_et} ET. Consensus calls for {forecast}, compared to {previous} in the prior month.\n[ON SCREEN: Canada Unemployment | Forecast: {forecast} | Previous: {previous}]\nWHY IT MATTERS\nThis data guides policy expectations for the Bank of Canada. For USD/CAD traders, any shift in the employment outlook can quickly alter interest rate expectations and spark sharp moves in the pair.\n[ON SCREEN: Bank of Canada & USD/CAD]\nWHAT TO WATCH\nKeep an eye on deviations from expectations. An unemployment rate above {forecast} could signal cooling conditions, potentially pressuring the loonie and lifting USD/CAD. If the print falls below {forecast}, labor resilience could support the Canadian dollar instead.\n[ON SCREEN: Scenarios: Above {forecast} vs Below {forecast}]\nCLOSE\nFor all the key levels, get the full breakdown on FXEmpire.\n[ON SCREEN: FXEmpire logo]",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "ready_for_review",
+   "sources": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "problems": []
+    }
+   ],
+   "slotMs": 1796319000000,
+   "slotAt": "Thu 12-03 12:30",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts"
   }
  ],
  "schedule": [
-  {
-   "eventId": 400783,
-   "kind": "record_by",
-   "channel": "Tiger (recording)",
-   "ms": 1795946400000,
-   "at": "Sun 11-29 05:00",
-   "notes": [],
-   "passed": false
-  },
-  {
-   "eventId": 397438,
-   "kind": "record_by",
-   "channel": "Tiger (recording)",
-   "ms": 1795964400000,
-   "at": "Sun 11-29 10:00",
-   "notes": [],
-   "passed": false
-  },
   {
    "eventId": 402193,
    "kind": "x_pre",
@@ -1341,24 +1380,6 @@
   },
   {
    "eventId": 400783,
-   "kind": "video",
-   "channel": "TikTok / Instagram Reels / YouTube Shorts",
-   "ms": 1796047200000,
-   "at": "Mon 11-30 09:00",
-   "notes": [],
-   "passed": false
-  },
-  {
-   "eventId": 397438,
-   "kind": "video",
-   "channel": "TikTok / Instagram Reels / YouTube Shorts",
-   "ms": 1796065200000,
-   "at": "Mon 11-30 14:00",
-   "notes": [],
-   "passed": false
-  },
-  {
-   "eventId": 400783,
    "kind": "x_pre",
    "channel": "X",
    "ms": 1796090400000,
@@ -1389,6 +1410,15 @@
    "passed": false
   },
   {
+   "eventId": 397478,
+   "kind": "record_by",
+   "channel": "Tiger (recording)",
+   "ms": 1796137200000,
+   "at": "Tue 12-01 10:00",
+   "notes": [],
+   "passed": false
+  },
+  {
    "eventId": 397438,
    "kind": "x_post",
    "channel": "X",
@@ -1403,6 +1433,24 @@
    "channel": "Tiger (recording)",
    "ms": 1796218200000,
    "at": "Wed 12-02 08:30",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 409786,
+   "kind": "record_by",
+   "channel": "Tiger (recording)",
+   "ms": 1796218200000,
+   "at": "Wed 12-02 08:30",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 397478,
+   "kind": "video",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts",
+   "ms": 1796238000000,
+   "at": "Wed 12-02 14:00",
    "notes": [],
    "passed": false
   },
@@ -1426,6 +1474,15 @@
   },
   {
    "eventId": 397490,
+   "kind": "video",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts",
+   "ms": 1796319000000,
+   "at": "Thu 12-03 12:30",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 409786,
    "kind": "video",
    "channel": "TikTok / Instagram Reels / YouTube Shorts",
    "ms": 1796319000000,
@@ -1489,19 +1546,18 @@
   }
  ],
  "log": [
-  "2026-11-28T18:54:13.257Z Calendar: 510 high-impact rows. Articles: 60",
-  "2026-11-28T18:54:13.259Z Releases: 22. Holidays after de-dup: 16 (major markets: 2)",
-  "2026-11-28T18:54:13.420Z Models available to this key (in fallback order): gemini-3.8-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-flash-latest, gemini-3.7-flash",
-  "2026-11-28T18:54:13.420Z AI providers in order: gemini [gemini-3.8-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-flash-latest]",
-  "2026-11-28T18:55:15.450Z Using gemini: gemini-3.8-flash",
-  "2026-11-28T18:55:15.450Z Matched 0 events to articles. Releases missing from calendar: 1",
-  "2026-11-28T18:55:15.453Z Ranked 16. Posts: 8. Videos: 3",
-  "2026-11-28T18:55:15.454Z Reused earlier drafts for Unemployment Rate (united-states), numbers re-filled and re-checked",
-  "2026-11-28T18:55:15.455Z Reused earlier drafts for Inflation Rate YoY Prel (germany), numbers re-filled and re-checked",
-  "2026-11-28T18:55:15.455Z Reused earlier drafts for Inflation Rate YoY Flash (euro-area), numbers re-filled and re-checked",
-  "2026-11-28T18:55:44.498Z Reused earlier drafts for ISM Services PMI (united-states), numbers re-filled and re-checked",
-  "2026-11-28T18:55:44.498Z Reused earlier drafts for Michigan Consumer Sentiment Prel (united-states), numbers re-filled and re-checked",
-  "2026-11-28T18:55:44.498Z Reused earlier drafts for GDP Growth Rate QoQ (canada), numbers re-filled and re-checked",
-  "2026-11-28T18:55:44.499Z Reused earlier drafts for Unemployment Rate (canada), numbers re-filled and re-checked"
+  "2026-11-29T19:13:00.639Z Calendar: 510 high-impact rows. Articles: 60",
+  "2026-11-29T19:13:00.640Z Releases: 22. Holidays after de-dup: 16 (major markets: 2)",
+  "2026-11-29T19:13:00.855Z Models available to this key (in fallback order): gemini-3.8-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-flash-latest, gemini-3.7-flash",
+  "2026-11-29T19:13:00.856Z AI providers in order: gemini [gemini-3.8-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-flash-latest]",
+  "2026-11-29T19:13:24.497Z Using gemini: gemini-3.8-flash",
+  "2026-11-29T19:13:24.497Z Matched 1 events to articles. Releases missing from calendar: 1",
+  "2026-11-29T19:13:24.500Z Ranked 16. Posts: 8. Videos: 3",
+  "2026-11-29T19:13:24.699Z Reused earlier drafts for Unemployment Rate (united-states), numbers re-filled and re-checked",
+  "2026-11-29T19:13:24.700Z Reused earlier drafts for Inflation Rate YoY Prel (germany), numbers re-filled and re-checked",
+  "2026-11-29T19:13:24.700Z Reused earlier drafts for Inflation Rate YoY Flash (euro-area), numbers re-filled and re-checked",
+  "2026-11-29T19:13:24.701Z Reused earlier drafts for ISM Manufacturing PMI (united-states), numbers re-filled and re-checked",
+  "2026-11-29T19:13:39.882Z Reused earlier drafts for Michigan Consumer Sentiment Prel (united-states), numbers re-filled and re-checked",
+  "2026-11-29T19:13:39.882Z Reused earlier drafts for GDP Growth Rate QoQ (canada), numbers re-filled and re-checked"
  ]
 }
