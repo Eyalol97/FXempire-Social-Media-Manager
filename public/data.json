@@ -1,7 +1,7 @@
 {
- "runAt": "2026-11-29T19:14:05.632Z",
- "now": "2026-11-29T19:12:51.924Z",
- "nowLabel": "Sun 11-29 14:12",
+ "runAt": "2026-12-01T00:06:05.632Z",
+ "now": "2026-12-01T00:03:00.744Z",
+ "nowLabel": "Mon 11-30 19:03",
  "mode": "live: FXEmpire API + gemini/gemini-3.8-flash",
  "timezone": "America/New_York",
  "config": {
@@ -37,36 +37,37 @@
   }
  },
  "counts": {
-  "rawRows": 510,
-  "releases": 22,
-  "holidays": 16,
-  "inWindow": 16,
-  "articles": 43
+  "rawRows": 991,
+  "releases": 24,
+  "holidays": 32,
+  "inWindow": 15,
+  "articles": 39
  },
  "flags": {
   "missingReleases": [
    {
-    "release": "RBA Interest Rate Decision",
-    "article_id": 1648000,
-    "evidence": "RBA Interest Rate Forecast",
-    "title": "RBA Interest Rate Forecast: Inflation Rises as Australian Growth Slows",
-    "url": "https://www.fxempire.com/forecasts/article/rba-interest-rate-forecast-inflation-rises-as-australian-growth-slows-1648000"
-   }
-  ],
-  "holidays": [
-   {
-    "date": "2026-11-23",
-    "country": "japan",
-    "name": "Labour Thanksgiving Day",
-    "exchange": "Tokyo Stock Exchange"
+    "release": "US Jobs Report",
+    "article_id": 1648021,
+    "evidence": "Jobs Report Tests S&P 500 Index Rebound",
+    "title": "The Week Ahead: Jobs Report Tests S&P 500 Index Rebound",
+    "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"
    },
    {
-    "date": "2026-11-26",
-    "country": "united-states",
-    "name": "Thanksgiving",
-    "exchange": "New York Stock Exchange"
+    "release": "US Nonfarm Payrolls",
+    "article_id": 1648406,
+    "evidence": "Payrolls Loom",
+    "title": "Asia Rebounds as Canadian GDP Lands & Payrolls Loom",
+    "url": "https://www.fxempire.com/forecasts/article/asia-rebounds-as-canadian-gdp-lands-payrolls-loom-1648406"
+   },
+   {
+    "release": "US Jobs Report",
+    "article_id": 1648341,
+    "evidence": "US Jobs Test",
+    "title": "Silver Price Forecast: Rebound Faces US Jobs Test as Yields Stay High",
+    "url": "https://www.fxempire.com/forecasts/article/silver-price-forecast-rebound-faces-us-jobs-test-as-yields-stay-high-1648341"
    }
-  ]
+  ],
+  "holidays": []
  },
  "ranked": [
   {
@@ -99,77 +100,17 @@
    "previous": "4.1%",
    "actual": null,
    "rank": 1,
-   "score": 7,
+   "score": 4,
    "parts": {
-    "coverage": 3,
+    "coverage": 0,
     "currency": 2,
     "breadth": 2
    },
    "tier": 2,
    "instruments": [
-    "Dow Jones",
-    "Nasdaq 100",
-    "S&P 500",
-    "Gold",
-    "Silver"
-   ],
-   "assetClasses": [
-    "stocks",
-    "commodities"
-   ],
-   "why": [
-    "Covered by 3 FXEmpire article(s)",
-    "US release (+2)",
-    "Moves stocks, commodities (+2)"
-   ],
-   "post": true,
-   "video": true,
-   "sources": [
-    {
-     "title": "The Week Ahead: Jobs Report Tests S&P 500 Index Rebound",
-     "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"
-    },
-    {
-     "title": "Silver Price Forecast: Rebound Faces US Jobs Test as Yields Stay High",
-     "url": "https://www.fxempire.com/forecasts/article/silver-price-forecast-rebound-faces-us-jobs-test-as-yields-stay-high-1648341"
-    },
-    {
-     "title": "Gold Weekly Price Forecast: $3,500 Support Faces a Test from US Jobs Data",
-     "url": "https://www.fxempire.com/forecasts/article/gold-weekly-price-forecast-3500-support-faces-a-test-from-us-jobs-data-1647835"
-    }
-   ]
-  },
-  {
-   "id": 402193,
-   "name": "Inflation Rate YoY Prel",
-   "alsoReleased": [],
-   "components": [
-    {
-     "name": "Inflation Rate YoY Prel",
-     "forecast": "2.8%",
-     "previous": "2.8%",
-     "actual": null,
-     "reference": "Nov"
-    }
-   ],
-   "country": "germany",
-   "reference": "Nov",
-   "at": "Mon 11-30 08:00",
-   "ms": 1796043600000,
-   "forecast": "2.8%",
-   "previous": "2.8%",
-   "actual": null,
-   "rank": 2,
-   "score": 3,
-   "parts": {
-    "coverage": 0,
-    "currency": 1,
-    "breadth": 2
-   },
-   "tier": 2,
-   "instruments": [
+    "US Dollar Index",
     "EUR/USD",
-    "DAX"
+    "S&P 500"
    ],
    "assetClasses": [
     "forex",
@@ -177,11 +118,11 @@
    ],
    "why": [
     "No FXEmpire article yet",
-    "Germany release (+1)",
+    "US release (+2)",
     "Moves forex, stocks (+2)"
    ],
    "post": true,
-   "video": false,
+   "video": true,
    "sources": []
   },
   {
@@ -204,7 +145,7 @@
    "forecast": "3.9%",
    "previous": "4%",
    "actual": null,
-   "rank": 3,
+   "rank": 2,
    "score": 3,
    "parts": {
     "coverage": 0,
@@ -258,7 +199,7 @@
    "forecast": "55",
    "previous": "55.5",
    "actual": null,
-   "rank": 4,
+   "rank": 3,
    "score": 3,
    "parts": {
     "coverage": 0,
@@ -302,7 +243,7 @@
    "forecast": "54.5",
    "previous": "54.5",
    "actual": null,
-   "rank": 5,
+   "rank": 4,
    "score": 3,
    "parts": {
     "coverage": 0,
@@ -346,7 +287,7 @@
    "forecast": "52.6",
    "previous": "51.5",
    "actual": null,
-   "rank": 6,
+   "rank": 5,
    "score": 3,
    "parts": {
     "coverage": 0,
@@ -364,58 +305,6 @@
    "why": [
     "No FXEmpire article yet",
     "US release (+2)",
-    "Moves forex (+1)"
-   ],
-   "post": true,
-   "video": false,
-   "sources": []
-  },
-  {
-   "id": 414334,
-   "name": "GDP Growth Rate QoQ",
-   "alsoReleased": [
-    "GDP Growth Rate Annualized"
-   ],
-   "components": [
-    {
-     "name": "GDP Growth Rate Annualized",
-     "forecast": "1.5%",
-     "previous": "3.3%",
-     "actual": null,
-     "reference": "Q3"
-    },
-    {
-     "name": "GDP Growth Rate QoQ",
-     "forecast": "0.3%",
-     "previous": "0.8%",
-     "actual": null,
-     "reference": "Q3"
-    }
-   ],
-   "country": "canada",
-   "reference": "Q3",
-   "at": "Mon 11-30 08:30",
-   "ms": 1796045400000,
-   "forecast": "0.3%",
-   "previous": "0.8%",
-   "actual": null,
-   "rank": 7,
-   "score": 2,
-   "parts": {
-    "coverage": 0,
-    "currency": 1,
-    "breadth": 1
-   },
-   "tier": 2,
-   "instruments": [
-    "USD/CAD"
-   ],
-   "assetClasses": [
-    "forex"
-   ],
-   "why": [
-    "No FXEmpire article yet",
-    "Canada release (+1)",
     "Moves forex (+1)"
    ],
    "post": true,
@@ -442,7 +331,7 @@
    "forecast": "6.6%",
    "previous": "6.7%",
    "actual": null,
-   "rank": 8,
+   "rank": 6,
    "score": 2,
    "parts": {
     "coverage": 0,
@@ -485,7 +374,7 @@
    "forecast": "34.7",
    "previous": "35.0",
    "actual": null,
-   "rank": 9,
+   "rank": 7,
    "score": 2,
    "parts": {
     "coverage": 0,
@@ -504,7 +393,7 @@
     "Japan release (+1)",
     "Moves forex (+1)"
    ],
-   "post": false,
+   "post": true,
    "video": false,
    "sources": []
   },
@@ -528,7 +417,7 @@
    "forecast": "58",
    "previous": "58.3",
    "actual": null,
-   "rank": 10,
+   "rank": 8,
    "score": 2,
    "parts": {
     "coverage": 0,
@@ -547,46 +436,7 @@
     "Canada release (+1)",
     "Moves forex (+1)"
    ],
-   "post": false,
-   "video": false,
-   "sources": []
-  },
-  {
-   "id": 412515,
-   "name": "Inflation Rate YoY Prel",
-   "alsoReleased": [],
-   "components": [
-    {
-     "name": "Inflation Rate YoY Prel",
-     "forecast": "5.9%",
-     "previous": "5.5%",
-     "actual": null,
-     "reference": "Nov"
-    }
-   ],
-   "country": "italy",
-   "reference": "Nov",
-   "at": "Mon 11-30 05:00",
-   "ms": 1796032800000,
-   "forecast": "5.9%",
-   "previous": "5.5%",
-   "actual": null,
-   "rank": 11,
-   "score": 1,
-   "parts": {
-    "coverage": 0,
-    "currency": 1,
-    "breadth": 0
-   },
-   "tier": 2,
-   "instruments": [],
-   "assetClasses": [],
-   "why": [
-    "No FXEmpire article yet",
-    "Italy release (+1)",
-    "No listed instrument in a class this event moves (+0)"
-   ],
-   "post": false,
+   "post": true,
    "video": false,
    "sources": []
   },
@@ -610,7 +460,7 @@
    "forecast": "0.5%",
    "previous": "0.4%",
    "actual": null,
-   "rank": 12,
+   "rank": 9,
    "score": 1,
    "parts": {
     "coverage": 0,
@@ -618,49 +468,6 @@
     "breadth": 1
    },
    "tier": 2,
-   "instruments": [
-    "AUD/USD"
-   ],
-   "assetClasses": [
-    "forex"
-   ],
-   "why": [
-    "No FXEmpire article yet",
-    "Currency outside the core list (+0)",
-    "Moves forex (+1)"
-   ],
-   "post": false,
-   "video": false,
-   "sources": []
-  },
-  {
-   "id": 401572,
-   "name": "NBS Manufacturing PMI",
-   "alsoReleased": [],
-   "components": [
-    {
-     "name": "NBS Manufacturing PMI",
-     "forecast": "49.4",
-     "previous": "49.3",
-     "actual": null,
-     "reference": "Nov"
-    }
-   ],
-   "country": "china",
-   "reference": "Nov",
-   "at": "Sun 11-29 20:30",
-   "ms": 1796002200000,
-   "forecast": "49.4",
-   "previous": "49.3",
-   "actual": null,
-   "rank": 13,
-   "score": 1,
-   "parts": {
-    "coverage": 0,
-    "currency": 0,
-    "breadth": 1
-   },
-   "tier": 1,
    "instruments": [
     "AUD/USD"
    ],
@@ -696,7 +503,7 @@
    "forecast": "51.5",
    "previous": "52.0",
    "actual": null,
-   "rank": 14,
+   "rank": 10,
    "score": 1,
    "parts": {
     "coverage": 0,
@@ -739,7 +546,7 @@
    "forecast": "A$1.51B",
    "previous": "A$2.826B",
    "actual": null,
-   "rank": 15,
+   "rank": 11,
    "score": 1,
    "parts": {
     "coverage": 0,
@@ -761,201 +568,120 @@
    "post": false,
    "video": false,
    "sources": []
-  },
-  {
-   "id": 402981,
-   "name": "GDP Growth Rate YoY",
-   "alsoReleased": [],
-   "components": [
-    {
-     "name": "GDP Growth Rate YoY",
-     "forecast": "7.6%",
-     "previous": "7.8%",
-     "actual": null,
-     "reference": "Q3"
-    }
-   ],
-   "country": "india",
-   "reference": "Q3",
-   "at": "Mon 11-30 05:30",
-   "ms": 1796034600000,
-   "forecast": "7.6%",
-   "previous": "7.8%",
-   "actual": null,
-   "rank": 16,
-   "score": 0,
-   "parts": {
-    "coverage": 0,
-    "currency": 0,
-    "breadth": 0
-   },
-   "tier": 2,
-   "instruments": [],
-   "assetClasses": [],
-   "why": [
-    "No FXEmpire article yet",
-    "Currency outside the core list (+0)",
-    "No listed instrument in a class this event moves (+0)"
-   ],
-   "post": false,
-   "video": false,
-   "sources": []
   }
  ],
  "skipped": [
   {
-   "name": "S&P Global Manufacturing PMI Flash",
-   "country": "germany",
-   "at": "Mon 11-23 03:30",
-   "rule": "Already happened (over 24 hours ago) - too late to post",
-   "score": null
-  },
-  {
-   "name": "S&P Global Services PMI Flash",
-   "country": "united-kingdom",
-   "at": "Mon 11-23 04:30",
-   "rule": "Already happened (over 24 hours ago) - too late to post",
-   "score": null
-  },
-  {
-   "name": "Ifo Business Climate",
-   "country": "germany",
-   "at": "Tue 11-24 04:00",
-   "rule": "Already happened (over 24 hours ago) - too late to post",
-   "score": null
-  },
-  {
-   "name": "GDP Growth Rate QoQ 2nd Est",
-   "country": "united-states",
-   "at": "Wed 11-25 08:30",
-   "rule": "Already happened (over 24 hours ago) - too late to post",
-   "score": null
-  },
-  {
-   "name": "GfK Consumer Confidence",
-   "country": "germany",
-   "at": "Thu 11-26 02:00",
-   "rule": "Already happened (over 24 hours ago) - too late to post",
-   "score": null
-  },
-  {
-   "name": "Inflation Rate YoY Prel",
-   "country": "france",
-   "at": "Fri 11-27 02:45",
-   "rule": "Already happened (over 24 hours ago) - too late to post",
-   "score": null
-  },
-  {
-   "name": "Consumer Confidence",
-   "country": "japan",
-   "at": "Wed 12-02 00:00",
-   "rule": "Ranked #9, below the top 8",
-   "score": 2
-  },
-  {
-   "name": "Ivey PMI s.a",
-   "country": "canada",
-   "at": "Fri 12-04 10:00",
-   "rule": "Ranked #10, below the top 8",
-   "score": 2
-  },
-  {
    "name": "Inflation Rate YoY Prel",
    "country": "italy",
    "at": "Mon 11-30 05:00",
-   "rule": "Ranked #11, below the top 8",
-   "score": 1
+   "rule": "Already happened, and the after-release post time has passed - nothing left to post",
+   "score": null
+  },
+  {
+   "name": "GDP Growth Rate YoY",
+   "country": "india",
+   "at": "Mon 11-30 05:30",
+   "rule": "Already happened, and the after-release post time has passed - nothing left to post",
+   "score": null
+  },
+  {
+   "name": "Inflation Rate YoY Prel",
+   "country": "germany",
+   "at": "Mon 11-30 08:00",
+   "rule": "Already happened, and the after-release post time has passed - nothing left to post",
+   "score": null
+  },
+  {
+   "name": "GDP Growth Rate QoQ",
+   "country": "canada",
+   "at": "Mon 11-30 08:30",
+   "rule": "Already happened, and the after-release post time has passed - nothing left to post",
+   "score": null
+  },
+  {
+   "name": "NAB Business Confidence",
+   "country": "australia",
+   "at": "Mon 12-07 19:30",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "Balance of Trade",
+   "country": "china",
+   "at": "Mon 12-07 22:00",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "RBA Interest Rate Decision",
+   "country": "australia",
+   "at": "Mon 12-07 22:30",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "Inflation Rate YoY",
+   "country": "china",
+   "at": "Tue 12-08 20:30",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "Balance of Trade",
+   "country": "germany",
+   "at": "Wed 12-09 02:00",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "BoC Interest Rate Decision",
+   "country": "canada",
+   "at": "Wed 12-09 09:45",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "Existing Home Sales",
+   "country": "united-states",
+   "at": "Wed 12-09 10:00",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "Fed Interest Rate Decision",
+   "country": "united-states",
+   "at": "Wed 12-09 14:00",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "Fed Press Conference",
+   "country": "united-states",
+   "at": "Wed 12-09 14:30",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
   },
   {
    "name": "GDP Growth Rate QoQ",
    "country": "australia",
    "at": "Tue 12-01 19:30",
-   "rule": "Ranked #12, below the top 8",
-   "score": 1
-  },
-  {
-   "name": "NBS Manufacturing PMI",
-   "country": "china",
-   "at": "Sun 11-29 20:30",
-   "rule": "Ranked #13, below the top 8",
+   "rule": "Ranked #9, below the top 8",
    "score": 1
   },
   {
    "name": "RatingDog Manufacturing PMI",
    "country": "china",
    "at": "Mon 11-30 20:45",
-   "rule": "Ranked #14, below the top 8",
+   "rule": "Ranked #10, below the top 8",
    "score": 1
   },
   {
    "name": "Balance of Trade",
    "country": "australia",
    "at": "Wed 12-02 19:30",
-   "rule": "Ranked #15, below the top 8",
+   "rule": "Ranked #11, below the top 8",
    "score": 1
-  },
-  {
-   "name": "GDP Growth Rate YoY",
-   "country": "india",
-   "at": "Mon 11-30 05:30",
-   "rule": "Ranked #16, below the top 8",
-   "score": 0
-  },
-  {
-   "name": "St. George's Day",
-   "country": "georgia",
-   "at": "2026-11-23 (all day)",
-   "rule": "Market holiday outside major markets",
-   "score": null
-  },
-  {
-   "name": "Labour Thanksgiving Day",
-   "country": "japan",
-   "at": "2026-11-23 (all day)",
-   "rule": "Market holiday (used as a schedule flag, not content)",
-   "score": null
-  },
-  {
-   "name": "Ill Full Moon Poya Day",
-   "country": "sri-lanka",
-   "at": "2026-11-24 (all day)",
-   "rule": "Market holiday outside major markets",
-   "score": null
-  },
-  {
-   "name": "Statehood Day",
-   "country": "bosnia-and-herzegovina",
-   "at": "2026-11-25 (all day)",
-   "rule": "Market holiday outside major markets",
-   "score": null
-  },
-  {
-   "name": "Republic Day",
-   "country": "mongolia",
-   "at": "2026-11-26 (all day)",
-   "rule": "Market holiday outside major markets",
-   "score": null
-  },
-  {
-   "name": "Thanksgiving",
-   "country": "united-states",
-   "at": "2026-11-26 (all day)",
-   "rule": "Market holiday (used as a schedule flag, not content)",
-   "score": null
-  },
-  {
-   "name": "Independence Day from Spain",
-   "country": "panama",
-   "at": "2026-11-28 (all day)",
-   "rule": "Market holiday outside major markets",
-   "score": null
-  },
-  {
-   "name": "Liberation Day",
-   "country": "albania",
-   "at": "2026-11-29 (all day)",
-   "rule": "Market holiday outside major markets",
-   "score": null
   },
   {
    "name": "Martyrs' Day",
@@ -1012,6 +738,174 @@
    "at": "2026-12-06 (all day)",
    "rule": "Market holiday outside major markets",
    "score": null
+  },
+  {
+   "name": "Constitution Day",
+   "country": "spain",
+   "at": "2026-12-07 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Feast of the Immaculate Conception",
+   "country": "portugal",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Feast of the Immaculate Conception",
+   "country": "spain",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "seychelles",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "austria",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "peru",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "colombia",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "malta",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "nicaragua",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Mother's Day",
+   "country": "panama",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "chile",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Constitution Day",
+   "country": "uzbekistan",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "National Youth Day",
+   "country": "albania",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "paraguay",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Feast of the Immaculate Conception",
+   "country": "italy",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "argentina",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Republic Day",
+   "country": "tanzania",
+   "at": "2026-12-09 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "International Human Rights Day",
+   "country": "namibia",
+   "at": "2026-12-10 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Constitution Day",
+   "country": "thailand",
+   "at": "2026-12-10 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Victory Day",
+   "country": "iraq",
+   "at": "2026-12-10 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "International Human Rights Day",
+   "country": "cambodia",
+   "at": "2026-12-10 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Jamhuri Day",
+   "country": "kenya",
+   "at": "2026-12-12 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Day of the Virgin of Guadalupe",
+   "country": "mexico",
+   "at": "2026-12-12 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Republic Day",
+   "country": "malta",
+   "at": "2026-12-13 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
   }
  ],
  "drafts": [
@@ -1023,16 +917,7 @@
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
    "status": "ready_for_review",
-   "sources": [
-    {
-     "title": "The Week Ahead: Jobs Report Tests S&P 500 Index Rebound",
-     "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"
-    },
-    {
-     "title": "Silver Price Forecast: Rebound Faces US Jobs Test as Yields Stay High",
-     "url": "https://www.fxempire.com/forecasts/article/silver-price-forecast-rebound-faces-us-jobs-test-as-yields-stay-high-1648341"
-    }
-   ],
+   "sources": [],
    "attempts": [],
    "slotMs": 1796385600000,
    "slotAt": "Fri 12-04 07:00",
@@ -1046,16 +931,7 @@
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
    "status": "waiting_for_actual",
-   "sources": [
-    {
-     "title": "The Week Ahead: Jobs Report Tests S&P 500 Index Rebound",
-     "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"
-    },
-    {
-     "title": "Silver Price Forecast: Rebound Faces US Jobs Test as Yields Stay High",
-     "url": "https://www.fxempire.com/forecasts/article/silver-price-forecast-rebound-faces-us-jobs-test-as-yields-stay-high-1648341"
-    }
-   ],
+   "sources": [],
    "attempts": [],
    "slotMs": 1796391600000,
    "slotAt": "Fri 12-04 08:40",
@@ -1069,48 +945,11 @@
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
    "status": "ready_for_review",
-   "sources": [
-    {
-     "title": "The Week Ahead: Jobs Report Tests S&P 500 Index Rebound",
-     "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"
-    },
-    {
-     "title": "Silver Price Forecast: Rebound Faces US Jobs Test as Yields Stay High",
-     "url": "https://www.fxempire.com/forecasts/article/silver-price-forecast-rebound-faces-us-jobs-test-as-yields-stay-high-1648341"
-    }
-   ],
+   "sources": [],
    "attempts": [],
    "slotMs": 1796319000000,
    "slotAt": "Thu 12-03 12:30",
    "channel": "TikTok / Instagram Reels / YouTube Shorts"
-  },
-  {
-   "eventId": 402193,
-   "kind": "x_pre",
-   "text": "Germany prelim inflation for Nov drops at 08:00 ET. Forecast sits at 2.8% versus 2.8% previously. A surprise could shake up $EURUSD and the #DAX. Full analysis on FXEmpire.",
-   "raw": "Germany prelim inflation for {reference} drops at {time_et} ET. Forecast sits at {forecast} versus {previous} previously. A surprise could shake up $EURUSD and the #DAX. Full analysis on FXEmpire.",
-   "issues": [],
-   "model": "gemini/gemini-3.8-flash",
-   "status": "ready_for_review",
-   "sources": [],
-   "attempts": [],
-   "slotMs": 1796004000000,
-   "slotAt": "Sun 11-29 21:00",
-   "channel": "X"
-  },
-  {
-   "eventId": 402193,
-   "kind": "x_post",
-   "text": "Germany Nov prelim inflation came in {direction} expectations at {actual} versus 2.8% forecast and 2.8% prior. Traders are watching $EURUSD and the #DAX for the next move.",
-   "raw": "Germany {reference} prelim inflation came in {direction} expectations at {actual} versus {forecast} forecast and {previous} prior. Traders are watching $EURUSD and the #DAX for the next move.",
-   "issues": [],
-   "model": "gemini/gemini-3.8-flash",
-   "status": "waiting_for_actual",
-   "sources": [],
-   "attempts": [],
-   "slotMs": 1796044200000,
-   "slotAt": "Mon 11-30 08:10",
-   "channel": "X"
   },
   {
    "eventId": 400783,
@@ -1177,12 +1016,7 @@
    "model": "gemini/gemini-3.8-flash",
    "status": "ready_for_review",
    "sources": [],
-   "attempts": [
-    {
-     "attempt": 1,
-     "problems": []
-    }
-   ],
+   "attempts": [],
    "slotMs": 1796304600000,
    "slotAt": "Thu 12-03 08:30",
    "channel": "X"
@@ -1196,12 +1030,7 @@
    "model": "gemini/gemini-3.8-flash",
    "status": "waiting_for_actual",
    "sources": [],
-   "attempts": [
-    {
-     "attempt": 1,
-     "problems": []
-    }
-   ],
+   "attempts": [],
    "slotMs": 1796310600000,
    "slotAt": "Thu 12-03 10:10",
    "channel": "X"
@@ -1215,12 +1044,7 @@
    "model": "gemini/gemini-3.8-flash",
    "status": "ready_for_review",
    "sources": [],
-   "attempts": [
-    {
-     "attempt": 1,
-     "problems": []
-    }
-   ],
+   "attempts": [],
    "slotMs": 1796238000000,
    "slotAt": "Wed 12-02 14:00",
    "channel": "TikTok / Instagram Reels / YouTube Shorts"
@@ -1254,34 +1078,6 @@
    "channel": "X"
   },
   {
-   "eventId": 414334,
-   "kind": "x_pre",
-   "text": "Canada reports Q3 GDP at 08:30 ET. Markets look for 0.3%, down from 0.8%. A surprise could trigger sharp moves in $USDCAD ahead of the session. Full analysis on FXEmpire.",
-   "raw": "Canada reports {reference} GDP at {time_et} ET. Markets look for {forecast}, down from {previous}. A surprise could trigger sharp moves in $USDCAD ahead of the session. Full analysis on FXEmpire.",
-   "issues": [],
-   "model": "gemini/gemini-3.8-flash",
-   "status": "ready_for_review",
-   "sources": [],
-   "attempts": [],
-   "slotMs": 1796040000000,
-   "slotAt": "Mon 11-30 07:00",
-   "channel": "X"
-  },
-  {
-   "eventId": 414334,
-   "kind": "x_post",
-   "text": "Canada Q3 GDP printed at {actual}, coming in {direction} expectations of 0.3% against the prior 0.8%. Watch $USDCAD closely as traders digest the reading.",
-   "raw": "Canada {reference} GDP printed at {actual}, coming in {direction} expectations of {forecast} against the prior {previous}. Watch $USDCAD closely as traders digest the reading.",
-   "issues": [],
-   "model": "gemini/gemini-3.8-flash",
-   "status": "waiting_for_actual",
-   "sources": [],
-   "attempts": [],
-   "slotMs": 1796046000000,
-   "slotAt": "Mon 11-30 08:40",
-   "channel": "X"
-  },
-  {
    "eventId": 409786,
    "kind": "x_pre",
    "text": "Canada reports Nov Unemployment Rate at 08:30 ET.\n\nForecast: 6.6%\nPrevious: 6.7%\n\nCould this shift Bank of Canada rate expectations? Key watch for $USDCAD traders. Full analysis on FXEmpire.",
@@ -1290,12 +1086,7 @@
    "model": "gemini/gemini-3.8-flash",
    "status": "ready_for_review",
    "sources": [],
-   "attempts": [
-    {
-     "attempt": 1,
-     "problems": []
-    }
-   ],
+   "attempts": [],
    "slotMs": 1796385600000,
    "slotAt": "Fri 12-04 07:00",
    "channel": "X"
@@ -1309,12 +1100,7 @@
    "model": "gemini/gemini-3.8-flash",
    "status": "waiting_for_actual",
    "sources": [],
-   "attempts": [
-    {
-     "attempt": 1,
-     "problems": []
-    }
-   ],
+   "attempts": [],
    "slotMs": 1796391600000,
    "slotAt": "Fri 12-04 08:40",
    "channel": "X"
@@ -1328,56 +1114,89 @@
    "model": "gemini/gemini-3.8-flash",
    "status": "ready_for_review",
    "sources": [],
+   "attempts": [],
+   "slotMs": 1796319000000,
+   "slotAt": "Thu 12-03 12:30",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts"
+  },
+  {
+   "eventId": 402380,
+   "kind": "x_pre",
+   "text": "Japan Consumer Confidence for Nov is due at 00:00 ET. The forecast sits at 34.7 vs 35.0 prior. A deviation could spark near-term volatility across $USDJPY pairs. Full analysis on FXEmpire.",
+   "raw": "Japan Consumer Confidence for {reference} is due at {time_et} ET. The forecast sits at {forecast} vs {previous} prior. A deviation could spark near-term volatility across $USDJPY pairs. Full analysis on FXEmpire.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "ready_for_review",
+   "sources": [],
    "attempts": [
     {
      "attempt": 1,
      "problems": []
     }
    ],
-   "slotMs": 1796319000000,
-   "slotAt": "Thu 12-03 12:30",
-   "channel": "TikTok / Instagram Reels / YouTube Shorts"
+   "slotMs": 1796176800000,
+   "slotAt": "Tue 12-01 21:00",
+   "channel": "X"
+  },
+  {
+   "eventId": 402380,
+   "kind": "x_post",
+   "text": "Japan Consumer Confidence came in at {actual} for Nov, {direction} expectations of 34.7 (previous: 35.0). Traders watching $USDJPY are monitoring the print for cues on domestic economic momentum.",
+   "raw": "Japan Consumer Confidence came in at {actual} for {reference}, {direction} expectations of {forecast} (previous: {previous}). Traders watching $USDJPY are monitoring the print for cues on domestic economic momentum.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "waiting_for_actual",
+   "sources": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "problems": []
+    }
+   ],
+   "slotMs": 1796212800000,
+   "slotAt": "Wed 12-02 07:00",
+   "channel": "X"
+  },
+  {
+   "eventId": 411414,
+   "kind": "x_pre",
+   "text": "Canada Ivey PMI for Nov lands at 10:00 ET. Consensus stands at 58 vs 58.3 prior. A surprise could steer $USDCAD if purchasing activity shifts. Full analysis on FXEmpire.",
+   "raw": "Canada Ivey PMI for {reference} lands at {time_et} ET. Consensus stands at {forecast} vs {previous} prior. A surprise could steer $USDCAD if purchasing activity shifts. Full analysis on FXEmpire.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "ready_for_review",
+   "sources": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "problems": []
+    }
+   ],
+   "slotMs": 1796391000000,
+   "slotAt": "Fri 12-04 08:30",
+   "channel": "X"
+  },
+  {
+   "eventId": 411414,
+   "kind": "x_post",
+   "text": "Canada Nov Ivey PMI hits {actual} vs 58 expected (58.3 prior), coming in {direction} forecast. Traders will watch $USDCAD reaction to the shift in economic activity.",
+   "raw": "Canada {reference} Ivey PMI hits {actual} vs {forecast} expected ({previous} prior), coming in {direction} forecast. Traders will watch $USDCAD reaction to the shift in economic activity.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "waiting_for_actual",
+   "sources": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "problems": []
+    }
+   ],
+   "slotMs": 1796397000000,
+   "slotAt": "Fri 12-04 10:10",
+   "channel": "X"
   }
  ],
  "schedule": [
-  {
-   "eventId": 402193,
-   "kind": "x_pre",
-   "channel": "X",
-   "ms": 1796004000000,
-   "at": "Sun 11-29 21:00",
-   "notes": [
-    "Moved from Mon 11-30 06:30 to stay inside 07:00-21:00 ET"
-   ],
-   "passed": false
-  },
-  {
-   "eventId": 414334,
-   "kind": "x_pre",
-   "channel": "X",
-   "ms": 1796040000000,
-   "at": "Mon 11-30 07:00",
-   "notes": [],
-   "passed": false
-  },
-  {
-   "eventId": 402193,
-   "kind": "x_post",
-   "channel": "X",
-   "ms": 1796044200000,
-   "at": "Mon 11-30 08:10",
-   "notes": [],
-   "passed": false
-  },
-  {
-   "eventId": 414334,
-   "kind": "x_post",
-   "channel": "X",
-   "ms": 1796046000000,
-   "at": "Mon 11-30 08:40",
-   "notes": [],
-   "passed": false
-  },
   {
    "eventId": 400783,
    "kind": "x_pre",
@@ -1425,6 +1244,28 @@
    "ms": 1796137800000,
    "at": "Tue 12-01 10:10",
    "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 402380,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796176800000,
+   "at": "Tue 12-01 21:00",
+   "notes": [
+    "Moved from Tue 12-01 22:30 to stay inside 07:00-21:00 ET"
+   ],
+   "passed": false
+  },
+  {
+   "eventId": 402380,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796212800000,
+   "at": "Wed 12-02 07:00",
+   "notes": [
+    "Moved from Wed 12-02 00:10 to stay inside 07:00-21:00 ET"
+   ],
    "passed": false
   },
   {
@@ -1518,6 +1359,15 @@
    "passed": false
   },
   {
+   "eventId": 411414,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796391000000,
+   "at": "Fri 12-04 08:30",
+   "notes": [],
+   "passed": false
+  },
+  {
    "eventId": 397490,
    "kind": "x_post",
    "channel": "X",
@@ -1543,21 +1393,33 @@
    "at": "Fri 12-04 10:10",
    "notes": [],
    "passed": false
+  },
+  {
+   "eventId": 411414,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796397000000,
+   "at": "Fri 12-04 10:10",
+   "notes": [],
+   "passed": false
   }
  ],
  "log": [
-  "2026-11-29T19:13:00.639Z Calendar: 510 high-impact rows. Articles: 60",
-  "2026-11-29T19:13:00.640Z Releases: 22. Holidays after de-dup: 16 (major markets: 2)",
-  "2026-11-29T19:13:00.855Z Models available to this key (in fallback order): gemini-3.8-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-flash-latest, gemini-3.7-flash",
-  "2026-11-29T19:13:00.856Z AI providers in order: gemini [gemini-3.8-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-flash-latest]",
-  "2026-11-29T19:13:24.497Z Using gemini: gemini-3.8-flash",
-  "2026-11-29T19:13:24.497Z Matched 1 events to articles. Releases missing from calendar: 1",
-  "2026-11-29T19:13:24.500Z Ranked 16. Posts: 8. Videos: 3",
-  "2026-11-29T19:13:24.699Z Reused earlier drafts for Unemployment Rate (united-states), numbers re-filled and re-checked",
-  "2026-11-29T19:13:24.700Z Reused earlier drafts for Inflation Rate YoY Prel (germany), numbers re-filled and re-checked",
-  "2026-11-29T19:13:24.700Z Reused earlier drafts for Inflation Rate YoY Flash (euro-area), numbers re-filled and re-checked",
-  "2026-11-29T19:13:24.701Z Reused earlier drafts for ISM Manufacturing PMI (united-states), numbers re-filled and re-checked",
-  "2026-11-29T19:13:39.882Z Reused earlier drafts for Michigan Consumer Sentiment Prel (united-states), numbers re-filled and re-checked",
-  "2026-11-29T19:13:39.882Z Reused earlier drafts for GDP Growth Rate QoQ (canada), numbers re-filled and re-checked"
+  "2026-12-01T00:03:08.838Z Calendar: 991 high-impact rows. Articles: 60",
+  "2026-12-01T00:03:08.839Z Releases: 24. Holidays after de-dup: 32 (major markets: 0)",
+  "2026-12-01T00:03:09.024Z Models available to this key (in fallback order): gemini-3.8-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-flash-latest, gemini-3.7-flash",
+  "2026-12-01T00:03:09.024Z AI providers in order: gemini [gemini-3.8-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-flash-latest]",
+  "2026-12-01T00:04:39.055Z gemini gemini-3.8-flash: timed out after 90 s",
+  "2026-12-01T00:04:39.214Z gemini 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"This model only supports Interactions API.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+  "2026-12-01T00:04:39.214Z All providers busy, waiting 30 s before one more round",
+  "2026-12-01T00:05:52.876Z Using gemini: gemini-3.8-flash",
+  "2026-12-01T00:05:52.876Z Matched 1 events to articles. Releases missing from calendar: 3",
+  "2026-12-01T00:05:52.880Z Ranked 11. Posts: 8. Videos: 3",
+  "2026-12-01T00:05:52.882Z Reused earlier drafts for Unemployment Rate (united-states), numbers re-filled and re-checked",
+  "2026-12-01T00:05:52.882Z Reused earlier drafts for Inflation Rate YoY Flash (euro-area), numbers re-filled and re-checked",
+  "2026-12-01T00:05:52.883Z Reused earlier drafts for ISM Manufacturing PMI (united-states), numbers re-filled and re-checked",
+  "2026-12-01T00:05:52.884Z Reused earlier drafts for ISM Services PMI (united-states), numbers re-filled and re-checked",
+  "2026-12-01T00:05:52.884Z Reused earlier drafts for Michigan Consumer Sentiment Prel (united-states), numbers re-filled and re-checked",
+  "2026-12-01T00:05:52.885Z Reused earlier drafts for Unemployment Rate (canada), numbers re-filled and re-checked"
  ]
 }

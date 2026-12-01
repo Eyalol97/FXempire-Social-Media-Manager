@@ -1,0 +1,1425 @@
+{
+ "runAt": "2026-12-01T00:06:05.632Z",
+ "now": "2026-12-01T00:03:00.744Z",
+ "nowLabel": "Mon 11-30 19:03",
+ "mode": "live: FXEmpire API + gemini/gemini-3.8-flash",
+ "timezone": "America/New_York",
+ "config": {
+  "selection": {
+   "impactGate": 3,
+   "topPosts": 8,
+   "topVideos": 3,
+   "videoMaxPerCurrency": 2,
+   "videoMaxPerDay": 2
+  },
+  "scoring": {
+   "coveragePoints": 3,
+   "currencyPoints": {
+    "united-states": 2,
+    "euro-area": 1,
+    "germany": 1,
+    "france": 1,
+    "italy": 1,
+    "spain": 1,
+    "united-kingdom": 1,
+    "japan": 1,
+    "canada": 1
+   },
+   "breadthMax": 3
+  },
+  "timing": {
+   "xPreMinutes": -90,
+   "xPostMinutes": 10,
+   "videoPublishHours": -20,
+   "recordByHours": -48,
+   "quietStart": "07:00",
+   "quietEnd": "21:00"
+  }
+ },
+ "counts": {
+  "rawRows": 991,
+  "releases": 24,
+  "holidays": 32,
+  "inWindow": 15,
+  "articles": 39
+ },
+ "flags": {
+  "missingReleases": [
+   {
+    "release": "US Jobs Report",
+    "article_id": 1648021,
+    "evidence": "Jobs Report Tests S&P 500 Index Rebound",
+    "title": "The Week Ahead: Jobs Report Tests S&P 500 Index Rebound",
+    "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"
+   },
+   {
+    "release": "US Nonfarm Payrolls",
+    "article_id": 1648406,
+    "evidence": "Payrolls Loom",
+    "title": "Asia Rebounds as Canadian GDP Lands & Payrolls Loom",
+    "url": "https://www.fxempire.com/forecasts/article/asia-rebounds-as-canadian-gdp-lands-payrolls-loom-1648406"
+   },
+   {
+    "release": "US Jobs Report",
+    "article_id": 1648341,
+    "evidence": "US Jobs Test",
+    "title": "Silver Price Forecast: Rebound Faces US Jobs Test as Yields Stay High",
+    "url": "https://www.fxempire.com/forecasts/article/silver-price-forecast-rebound-faces-us-jobs-test-as-yields-stay-high-1648341"
+   }
+  ],
+  "holidays": []
+ },
+ "ranked": [
+  {
+   "id": 397490,
+   "name": "Unemployment Rate",
+   "alsoReleased": [
+    "Non Farm Payrolls"
+   ],
+   "components": [
+    {
+     "name": "Unemployment Rate",
+     "forecast": "4.1%",
+     "previous": "4.1%",
+     "actual": null,
+     "reference": "Nov"
+    },
+    {
+     "name": "Non Farm Payrolls",
+     "forecast": "90K",
+     "previous": "165K",
+     "actual": null,
+     "reference": "Nov"
+    }
+   ],
+   "country": "united-states",
+   "reference": "Nov",
+   "at": "Fri 12-04 08:30",
+   "ms": 1796391000000,
+   "forecast": "4.1%",
+   "previous": "4.1%",
+   "actual": null,
+   "rank": 1,
+   "score": 4,
+   "parts": {
+    "coverage": 0,
+    "currency": 2,
+    "breadth": 2
+   },
+   "tier": 2,
+   "instruments": [
+    "US Dollar Index",
+    "EUR/USD",
+    "S&P 500"
+   ],
+   "assetClasses": [
+    "forex",
+    "stocks"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "US release (+2)",
+    "Moves forex, stocks (+2)"
+   ],
+   "post": true,
+   "video": true,
+   "sources": []
+  },
+  {
+   "id": 400783,
+   "name": "Inflation Rate YoY Flash",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "Inflation Rate YoY Flash",
+     "forecast": "3.9%",
+     "previous": "4%",
+     "actual": null,
+     "reference": "Nov"
+    }
+   ],
+   "country": "euro-area",
+   "reference": "Nov",
+   "at": "Tue 12-01 05:00",
+   "ms": 1796119200000,
+   "forecast": "3.9%",
+   "previous": "4%",
+   "actual": null,
+   "rank": 2,
+   "score": 3,
+   "parts": {
+    "coverage": 0,
+    "currency": 1,
+    "breadth": 2
+   },
+   "tier": 2,
+   "instruments": [
+    "EUR/USD",
+    "DAX"
+   ],
+   "assetClasses": [
+    "forex",
+    "stocks"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "Euro Area release (+1)",
+    "Moves forex, stocks (+2)"
+   ],
+   "post": true,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 397438,
+   "name": "ISM Manufacturing PMI",
+   "alsoReleased": [
+    "JOLTs Job Openings"
+   ],
+   "components": [
+    {
+     "name": "ISM Manufacturing PMI",
+     "forecast": "55",
+     "previous": "55.5",
+     "actual": null,
+     "reference": "Nov"
+    },
+    {
+     "name": "JOLTs Job Openings",
+     "forecast": "7.46M",
+     "previous": "7.523M",
+     "actual": null,
+     "reference": "Oct"
+    }
+   ],
+   "country": "united-states",
+   "reference": "Nov",
+   "at": "Tue 12-01 10:00",
+   "ms": 1796137200000,
+   "forecast": "55",
+   "previous": "55.5",
+   "actual": null,
+   "rank": 3,
+   "score": 3,
+   "parts": {
+    "coverage": 0,
+    "currency": 2,
+    "breadth": 1
+   },
+   "tier": 1,
+   "instruments": [
+    "US Dollar Index",
+    "EUR/USD"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "US release (+2)",
+    "Moves forex (+1)"
+   ],
+   "post": true,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 397478,
+   "name": "ISM Services PMI",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "ISM Services PMI",
+     "forecast": "54.5",
+     "previous": "54.5",
+     "actual": null,
+     "reference": "Nov"
+    }
+   ],
+   "country": "united-states",
+   "reference": "Nov",
+   "at": "Thu 12-03 10:00",
+   "ms": 1796310000000,
+   "forecast": "54.5",
+   "previous": "54.5",
+   "actual": null,
+   "rank": 4,
+   "score": 3,
+   "parts": {
+    "coverage": 0,
+    "currency": 2,
+    "breadth": 1
+   },
+   "tier": 1,
+   "instruments": [
+    "US Dollar Index",
+    "EUR/USD"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "US release (+2)",
+    "Moves forex (+1)"
+   ],
+   "post": true,
+   "video": true,
+   "sources": []
+  },
+  {
+   "id": 397588,
+   "name": "Michigan Consumer Sentiment Prel",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "Michigan Consumer Sentiment Prel",
+     "forecast": "52.6",
+     "previous": "51.5",
+     "actual": null,
+     "reference": "Dec"
+    }
+   ],
+   "country": "united-states",
+   "reference": "Dec",
+   "at": "Fri 12-04 10:00",
+   "ms": 1796396400000,
+   "forecast": "52.6",
+   "previous": "51.5",
+   "actual": null,
+   "rank": 5,
+   "score": 3,
+   "parts": {
+    "coverage": 0,
+    "currency": 2,
+    "breadth": 1
+   },
+   "tier": 1,
+   "instruments": [
+    "US Dollar Index",
+    "EUR/USD"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "US release (+2)",
+    "Moves forex (+1)"
+   ],
+   "post": true,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 409786,
+   "name": "Unemployment Rate",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "Unemployment Rate",
+     "forecast": "6.6%",
+     "previous": "6.7%",
+     "actual": null,
+     "reference": "Nov"
+    }
+   ],
+   "country": "canada",
+   "reference": "Nov",
+   "at": "Fri 12-04 08:30",
+   "ms": 1796391000000,
+   "forecast": "6.6%",
+   "previous": "6.7%",
+   "actual": null,
+   "rank": 6,
+   "score": 2,
+   "parts": {
+    "coverage": 0,
+    "currency": 1,
+    "breadth": 1
+   },
+   "tier": 2,
+   "instruments": [
+    "USD/CAD"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "Canada release (+1)",
+    "Moves forex (+1)"
+   ],
+   "post": true,
+   "video": true,
+   "sources": []
+  },
+  {
+   "id": 402380,
+   "name": "Consumer Confidence",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "Consumer Confidence",
+     "forecast": "34.7",
+     "previous": "35.0",
+     "actual": null,
+     "reference": "Nov"
+    }
+   ],
+   "country": "japan",
+   "reference": "Nov",
+   "at": "Wed 12-02 00:00",
+   "ms": 1796187600000,
+   "forecast": "34.7",
+   "previous": "35.0",
+   "actual": null,
+   "rank": 7,
+   "score": 2,
+   "parts": {
+    "coverage": 0,
+    "currency": 1,
+    "breadth": 1
+   },
+   "tier": 1,
+   "instruments": [
+    "USD/JPY"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "Japan release (+1)",
+    "Moves forex (+1)"
+   ],
+   "post": true,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 411414,
+   "name": "Ivey PMI s.a",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "Ivey PMI s.a",
+     "forecast": "58",
+     "previous": "58.3",
+     "actual": null,
+     "reference": "Nov"
+    }
+   ],
+   "country": "canada",
+   "reference": "Nov",
+   "at": "Fri 12-04 10:00",
+   "ms": 1796396400000,
+   "forecast": "58",
+   "previous": "58.3",
+   "actual": null,
+   "rank": 8,
+   "score": 2,
+   "parts": {
+    "coverage": 0,
+    "currency": 1,
+    "breadth": 1
+   },
+   "tier": 1,
+   "instruments": [
+    "USD/CAD"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "Canada release (+1)",
+    "Moves forex (+1)"
+   ],
+   "post": true,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 402689,
+   "name": "GDP Growth Rate QoQ",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "GDP Growth Rate QoQ",
+     "forecast": "0.5%",
+     "previous": "0.4%",
+     "actual": null,
+     "reference": "Q3"
+    }
+   ],
+   "country": "australia",
+   "reference": "Q3",
+   "at": "Tue 12-01 19:30",
+   "ms": 1796171400000,
+   "forecast": "0.5%",
+   "previous": "0.4%",
+   "actual": null,
+   "rank": 9,
+   "score": 1,
+   "parts": {
+    "coverage": 0,
+    "currency": 0,
+    "breadth": 1
+   },
+   "tier": 2,
+   "instruments": [
+    "AUD/USD"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "Currency outside the core list (+0)",
+    "Moves forex (+1)"
+   ],
+   "post": false,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 397424,
+   "name": "RatingDog Manufacturing PMI",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "RatingDog Manufacturing PMI",
+     "forecast": "51.5",
+     "previous": "52.0",
+     "actual": null,
+     "reference": "Nov"
+    }
+   ],
+   "country": "china",
+   "reference": "Nov",
+   "at": "Mon 11-30 20:45",
+   "ms": 1796089500000,
+   "forecast": "51.5",
+   "previous": "52.0",
+   "actual": null,
+   "rank": 10,
+   "score": 1,
+   "parts": {
+    "coverage": 0,
+    "currency": 0,
+    "breadth": 1
+   },
+   "tier": 1,
+   "instruments": [
+    "AUD/USD"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "Currency outside the core list (+0)",
+    "Moves forex (+1)"
+   ],
+   "post": false,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 402438,
+   "name": "Balance of Trade",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "Balance of Trade",
+     "forecast": "A$1.51B",
+     "previous": "A$2.826B",
+     "actual": null,
+     "reference": "Oct"
+    }
+   ],
+   "country": "australia",
+   "reference": "Oct",
+   "at": "Wed 12-02 19:30",
+   "ms": 1796257800000,
+   "forecast": "A$1.51B",
+   "previous": "A$2.826B",
+   "actual": null,
+   "rank": 11,
+   "score": 1,
+   "parts": {
+    "coverage": 0,
+    "currency": 0,
+    "breadth": 1
+   },
+   "tier": 1,
+   "instruments": [
+    "AUD/USD"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "Currency outside the core list (+0)",
+    "Moves forex (+1)"
+   ],
+   "post": false,
+   "video": false,
+   "sources": []
+  }
+ ],
+ "skipped": [
+  {
+   "name": "Inflation Rate YoY Prel",
+   "country": "italy",
+   "at": "Mon 11-30 05:00",
+   "rule": "Already happened, and the after-release post time has passed - nothing left to post",
+   "score": null
+  },
+  {
+   "name": "GDP Growth Rate YoY",
+   "country": "india",
+   "at": "Mon 11-30 05:30",
+   "rule": "Already happened, and the after-release post time has passed - nothing left to post",
+   "score": null
+  },
+  {
+   "name": "Inflation Rate YoY Prel",
+   "country": "germany",
+   "at": "Mon 11-30 08:00",
+   "rule": "Already happened, and the after-release post time has passed - nothing left to post",
+   "score": null
+  },
+  {
+   "name": "GDP Growth Rate QoQ",
+   "country": "canada",
+   "at": "Mon 11-30 08:30",
+   "rule": "Already happened, and the after-release post time has passed - nothing left to post",
+   "score": null
+  },
+  {
+   "name": "NAB Business Confidence",
+   "country": "australia",
+   "at": "Mon 12-07 19:30",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "Balance of Trade",
+   "country": "china",
+   "at": "Mon 12-07 22:00",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "RBA Interest Rate Decision",
+   "country": "australia",
+   "at": "Mon 12-07 22:30",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "Inflation Rate YoY",
+   "country": "china",
+   "at": "Tue 12-08 20:30",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "Balance of Trade",
+   "country": "germany",
+   "at": "Wed 12-09 02:00",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "BoC Interest Rate Decision",
+   "country": "canada",
+   "at": "Wed 12-09 09:45",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "Existing Home Sales",
+   "country": "united-states",
+   "at": "Wed 12-09 10:00",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "Fed Interest Rate Decision",
+   "country": "united-states",
+   "at": "Wed 12-09 14:00",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "Fed Press Conference",
+   "country": "united-states",
+   "at": "Wed 12-09 14:30",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "GDP Growth Rate QoQ",
+   "country": "australia",
+   "at": "Tue 12-01 19:30",
+   "rule": "Ranked #9, below the top 8",
+   "score": 1
+  },
+  {
+   "name": "RatingDog Manufacturing PMI",
+   "country": "china",
+   "at": "Mon 11-30 20:45",
+   "rule": "Ranked #10, below the top 8",
+   "score": 1
+  },
+  {
+   "name": "Balance of Trade",
+   "country": "australia",
+   "at": "Wed 12-02 19:30",
+   "rule": "Ranked #11, below the top 8",
+   "score": 1
+  },
+  {
+   "name": "Martyrs' Day",
+   "country": "united-arab-emirates",
+   "at": "2026-11-30 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Independence Day",
+   "country": "barbados",
+   "at": "2026-11-30 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Bonifacio Day",
+   "country": "philippines",
+   "at": "2026-11-30 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Restoration of Independence Day",
+   "country": "portugal",
+   "at": "2026-12-01 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "National Holiday",
+   "country": "romania",
+   "at": "2026-12-01 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Independence Day",
+   "country": "laos",
+   "at": "2026-12-02 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Farmers' Day",
+   "country": "ghana",
+   "at": "2026-12-04 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Independence Day",
+   "country": "finland",
+   "at": "2026-12-06 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Constitution Day",
+   "country": "spain",
+   "at": "2026-12-07 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Feast of the Immaculate Conception",
+   "country": "portugal",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Feast of the Immaculate Conception",
+   "country": "spain",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "seychelles",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "austria",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "peru",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "colombia",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "malta",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "nicaragua",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Mother's Day",
+   "country": "panama",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "chile",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Constitution Day",
+   "country": "uzbekistan",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "National Youth Day",
+   "country": "albania",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "paraguay",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Feast of the Immaculate Conception",
+   "country": "italy",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "argentina",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Republic Day",
+   "country": "tanzania",
+   "at": "2026-12-09 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "International Human Rights Day",
+   "country": "namibia",
+   "at": "2026-12-10 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Constitution Day",
+   "country": "thailand",
+   "at": "2026-12-10 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Victory Day",
+   "country": "iraq",
+   "at": "2026-12-10 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "International Human Rights Day",
+   "country": "cambodia",
+   "at": "2026-12-10 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Jamhuri Day",
+   "country": "kenya",
+   "at": "2026-12-12 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Day of the Virgin of Guadalupe",
+   "country": "mexico",
+   "at": "2026-12-12 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Republic Day",
+   "country": "malta",
+   "at": "2026-12-13 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  }
+ ],
+ "drafts": [
+  {
+   "eventId": 397490,
+   "kind": "x_pre",
+   "text": "US Unemployment Rate for Nov drops at 08:30 ET. Consensus sees 4.1%, matching the previous 4.1%. Watch $EURUSD and the US Dollar Index for fast volatility if the labor market prints a surprise. Full analysis on FXEmpire.",
+   "raw": "US Unemployment Rate for {reference} drops at {time_et} ET. Consensus sees {forecast}, matching the previous {previous}. Watch $EURUSD and the US Dollar Index for fast volatility if the labor market prints a surprise. Full analysis on FXEmpire.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "ready_for_review",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796385600000,
+   "slotAt": "Fri 12-04 07:00",
+   "channel": "X"
+  },
+  {
+   "eventId": 397490,
+   "kind": "x_post",
+   "text": "US Unemployment Rate for Nov came in at {actual}, {direction} expectations of 4.1% (previous: 4.1%). A print {direction} forecast could drive sharp repricing across the US Dollar Index, $EURUSD, and the S&P 500.",
+   "raw": "US Unemployment Rate for {reference} came in at {actual}, {direction} expectations of {forecast} (previous: {previous}). A print {direction} forecast could drive sharp repricing across the US Dollar Index, $EURUSD, and the S&P 500.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "waiting_for_actual",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796391600000,
+   "slotAt": "Fri 12-04 08:40",
+   "channel": "X"
+  },
+  {
+   "eventId": 397490,
+   "kind": "video_script",
+   "text": "HOOK\nBig volatility is heading to the dollar and stocks this morning.\n[ON SCREEN: Fast-moving US Dollar Index chart]\n\nWHAT IT IS\nThe US Unemployment Rate for Nov drops at 08:30 ET. Markets expect 4.1%, unchanged from 4.1%.\n[ON SCREEN: Text \"US Unemployment: Forecast 4.1% vs Previous 4.1%\"]\n\nWHY IT MATTERS\nThe Federal Reserve is watching the labor market closely to steer interest rates. That makes this print critical for the US Dollar Index, EUR/USD, and the S&P 500.\n[ON SCREEN: Split screen showing EUR/USD and S&P 500 tickers]\n\nWHAT TO WATCH\nIf unemployment prints above 4.1%, it signals cooling employment conditions. That could weigh on the greenback and lift equity sentiment on rate-cut bets. But if the rate drops below 4.1%, showing unexpected labor resilience, traders will watch for dollar strength and renewed pressure across major equities.\n[ON SCREEN: \"Above 4.1% = Dollar pressure / Below 4.1% = Dollar strength\"]\n\nCLOSE\nFor live reaction and daily setups, get the full breakdown on FXEmpire.\n[ON SCREEN: FXEmpire logo and website URL]",
+   "raw": "HOOK\nBig volatility is heading to the dollar and stocks this morning.\n[ON SCREEN: Fast-moving US Dollar Index chart]\n\nWHAT IT IS\nThe US Unemployment Rate for {reference} drops at {time_et} ET. Markets expect {forecast}, unchanged from {previous}.\n[ON SCREEN: Text \"US Unemployment: Forecast {forecast} vs Previous {previous}\"]\n\nWHY IT MATTERS\nThe Federal Reserve is watching the labor market closely to steer interest rates. That makes this print critical for the US Dollar Index, EUR/USD, and the S&P 500.\n[ON SCREEN: Split screen showing EUR/USD and S&P 500 tickers]\n\nWHAT TO WATCH\nIf unemployment prints above {forecast}, it signals cooling employment conditions. That could weigh on the greenback and lift equity sentiment on rate-cut bets. But if the rate drops below {forecast}, showing unexpected labor resilience, traders will watch for dollar strength and renewed pressure across major equities.\n[ON SCREEN: \"Above {forecast} = Dollar pressure / Below {forecast} = Dollar strength\"]\n\nCLOSE\nFor live reaction and daily setups, get the full breakdown on FXEmpire.\n[ON SCREEN: FXEmpire logo and website URL]",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "ready_for_review",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796319000000,
+   "slotAt": "Thu 12-03 12:30",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts"
+  },
+  {
+   "eventId": 400783,
+   "kind": "x_pre",
+   "text": "📊 Euro Area Flash Inflation for Nov drops at 05:00 ET. Expected at 3.9% vs 4% prior. Big test for $EURUSD and the #DAX as rate expectations shift. Full analysis on FXEmpire.",
+   "raw": "📊 Euro Area Flash Inflation for {reference} drops at {time_et} ET. Expected at {forecast} vs {previous} prior. Big test for $EURUSD and the #DAX as rate expectations shift. Full analysis on FXEmpire.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "ready_for_review",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796090400000,
+   "slotAt": "Mon 11-30 21:00",
+   "channel": "X"
+  },
+  {
+   "eventId": 400783,
+   "kind": "x_post",
+   "text": "Euro Area Flash Inflation came in {direction} expectations at {actual} versus 3.9% forecast (4% prior). Watch $EURUSD and the #DAX for volatility as traders assess what this means for ECB rate policy.",
+   "raw": "Euro Area Flash Inflation came in {direction} expectations at {actual} versus {forecast} forecast ({previous} prior). Watch $EURUSD and the #DAX for volatility as traders assess what this means for ECB rate policy.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "waiting_for_actual",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796126400000,
+   "slotAt": "Tue 12-01 07:00",
+   "channel": "X"
+  },
+  {
+   "eventId": 397438,
+   "kind": "x_pre",
+   "text": "US ISM Manufacturing PMI drops at 10:00 ET. Markets look for 55 vs 55.5 prior for Nov. A surprise could drive volatility across the US Dollar Index and $EURUSD. Full analysis on FXEmpire.",
+   "raw": "US ISM Manufacturing PMI drops at {time_et} ET. Markets look for {forecast} vs {previous} prior for {reference}. A surprise could drive volatility across the US Dollar Index and $EURUSD. Full analysis on FXEmpire.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "ready_for_review",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796131800000,
+   "slotAt": "Tue 12-01 08:30",
+   "channel": "X"
+  },
+  {
+   "eventId": 397438,
+   "kind": "x_post",
+   "text": "US ISM Manufacturing PMI for Nov comes in at {actual}, {direction} expectations of 55. Traders will watch how the US Dollar Index and $EURUSD react to this factory activity print.",
+   "raw": "US ISM Manufacturing PMI for {reference} comes in at {actual}, {direction} expectations of {forecast}. Traders will watch how the US Dollar Index and $EURUSD react to this factory activity print.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "waiting_for_actual",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796137800000,
+   "slotAt": "Tue 12-01 10:10",
+   "channel": "X"
+  },
+  {
+   "eventId": 397478,
+   "kind": "x_pre",
+   "text": "US ISM Services PMI for Nov drops at 10:00 ET. Consensus expects 54.5, matching the previous 54.5. Watch for potential volatility in $EURUSD and the US Dollar Index. Full analysis on FXEmpire.",
+   "raw": "US ISM Services PMI for {reference} drops at {time_et} ET. Consensus expects {forecast}, matching the previous {previous}. Watch for potential volatility in $EURUSD and the US Dollar Index. Full analysis on FXEmpire.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "ready_for_review",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796304600000,
+   "slotAt": "Thu 12-03 08:30",
+   "channel": "X"
+  },
+  {
+   "eventId": 397478,
+   "kind": "x_post",
+   "text": "US ISM Services PMI is out at {actual} vs 54.5 expected ({direction}). A surprise here moves the US Dollar Index and $EURUSD. Check how markets are reacting right now.",
+   "raw": "US ISM Services PMI is out at {actual} vs {forecast} expected ({direction}). A surprise here moves the US Dollar Index and $EURUSD. Check how markets are reacting right now.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "waiting_for_actual",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796310600000,
+   "slotAt": "Thu 12-03 10:10",
+   "channel": "X"
+  },
+  {
+   "eventId": 397478,
+   "kind": "video_script",
+   "text": "HOOK\nBig test ahead for the dollar today.\n[ON SCREEN: US Dollar Index chart]\nWHAT IT IS\nThe US ISM Services PMI for Nov drops at 10:00 ET. Markets are looking for 54.5, right in line with the previous 54.5.\n[ON SCREEN: Forecast: 54.5 | Previous: 54.5]\nWHY IT MATTERS\nServices make up the bulk of the US economy. That makes this a crucial catalyst for the US Dollar Index and EUR/USD, especially as traders gauge the path for interest rates.\n[ON SCREEN: EUR/USD and Dollar Index split chart]\nWHAT TO WATCH\nKeep a close eye on the print. A print above 54.5 could signal ongoing economic resilience and lift the dollar, putting pressure on EUR/USD. If the number drops below expectations, the dollar could slide as rate cut bets gain traction.\n[ON SCREEN: Bullish vs Bearish scenarios]\nCLOSE\nFor the full breakdown and live market reaction, head over to FXEmpire.\n[ON SCREEN: FXEmpire logo]",
+   "raw": "HOOK\nBig test ahead for the dollar today.\n[ON SCREEN: US Dollar Index chart]\nWHAT IT IS\nThe US ISM Services PMI for {reference} drops at {time_et} ET. Markets are looking for {forecast}, right in line with the previous {previous}.\n[ON SCREEN: Forecast: {forecast} | Previous: {previous}]\nWHY IT MATTERS\nServices make up the bulk of the US economy. That makes this a crucial catalyst for the US Dollar Index and EUR/USD, especially as traders gauge the path for interest rates.\n[ON SCREEN: EUR/USD and Dollar Index split chart]\nWHAT TO WATCH\nKeep a close eye on the print. A print above {forecast} could signal ongoing economic resilience and lift the dollar, putting pressure on EUR/USD. If the number drops below expectations, the dollar could slide as rate cut bets gain traction.\n[ON SCREEN: Bullish vs Bearish scenarios]\nCLOSE\nFor the full breakdown and live market reaction, head over to FXEmpire.\n[ON SCREEN: FXEmpire logo]",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "ready_for_review",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796238000000,
+   "slotAt": "Wed 12-02 14:00",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts"
+  },
+  {
+   "eventId": 397588,
+   "kind": "x_pre",
+   "text": "US Michigan Consumer Sentiment Prel (Dec) drops at 10:00 ET. Consensus stands at 52.6 vs 51.5 prior. A surprise could shift the US Dollar Index and $EURUSD as traders assess consumer confidence. Full analysis on FXEmpire.",
+   "raw": "US Michigan Consumer Sentiment Prel ({reference}) drops at {time_et} ET. Consensus stands at {forecast} vs {previous} prior. A surprise could shift the US Dollar Index and $EURUSD as traders assess consumer confidence. Full analysis on FXEmpire.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "ready_for_review",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796391000000,
+   "slotAt": "Fri 12-04 08:30",
+   "channel": "X"
+  },
+  {
+   "eventId": 397588,
+   "kind": "x_post",
+   "text": "US Michigan Consumer Sentiment Prel (Dec) came in at {actual}, {direction} the 52.6 forecast. Traders will watch for immediate reactions across the US Dollar Index and $EURUSD as markets adjust to the data.",
+   "raw": "US Michigan Consumer Sentiment Prel ({reference}) came in at {actual}, {direction} the {forecast} forecast. Traders will watch for immediate reactions across the US Dollar Index and $EURUSD as markets adjust to the data.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "waiting_for_actual",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796397000000,
+   "slotAt": "Fri 12-04 10:10",
+   "channel": "X"
+  },
+  {
+   "eventId": 409786,
+   "kind": "x_pre",
+   "text": "Canada reports Nov Unemployment Rate at 08:30 ET.\n\nForecast: 6.6%\nPrevious: 6.7%\n\nCould this shift Bank of Canada rate expectations? Key watch for $USDCAD traders. Full analysis on FXEmpire.",
+   "raw": "Canada reports {reference} Unemployment Rate at {time_et} ET.\n\nForecast: {forecast}\nPrevious: {previous}\n\nCould this shift Bank of Canada rate expectations? Key watch for $USDCAD traders. Full analysis on FXEmpire.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "ready_for_review",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796385600000,
+   "slotAt": "Fri 12-04 07:00",
+   "channel": "X"
+  },
+  {
+   "eventId": 409786,
+   "kind": "x_post",
+   "text": "Canada Nov Unemployment Rate came in {direction} expectations at {actual} vs 6.6% forecast (previous: 6.7%).\n\nWatching $USDCAD as markets react to the latest labor data.",
+   "raw": "Canada {reference} Unemployment Rate came in {direction} expectations at {actual} vs {forecast} forecast (previous: {previous}).\n\nWatching $USDCAD as markets react to the latest labor data.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "waiting_for_actual",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796391600000,
+   "slotAt": "Fri 12-04 08:40",
+   "channel": "X"
+  },
+  {
+   "eventId": 409786,
+   "kind": "video_script",
+   "text": "HOOK\nBig Canadian employment data is about to hit the tape.\n[ON SCREEN: USD/CAD price chart]\nWHAT IT IS\nCanada releases its Nov unemployment rate at 08:30 ET. Consensus calls for 6.6%, compared to 6.7% in the prior month.\n[ON SCREEN: Canada Unemployment | Forecast: 6.6% | Previous: 6.7%]\nWHY IT MATTERS\nThis data guides policy expectations for the Bank of Canada. For USD/CAD traders, any shift in the employment outlook can quickly alter interest rate expectations and spark sharp moves in the pair.\n[ON SCREEN: Bank of Canada & USD/CAD]\nWHAT TO WATCH\nKeep an eye on deviations from expectations. An unemployment rate above 6.6% could signal cooling conditions, potentially pressuring the loonie and lifting USD/CAD. If the print falls below 6.6%, labor resilience could support the Canadian dollar instead.\n[ON SCREEN: Scenarios: Above 6.6% vs Below 6.6%]\nCLOSE\nFor all the key levels, get the full breakdown on FXEmpire.\n[ON SCREEN: FXEmpire logo]",
+   "raw": "HOOK\nBig Canadian employment data is about to hit the tape.\n[ON SCREEN: USD/CAD price chart]\nWHAT IT IS\nCanada releases its {reference} unemployment rate at {time_et} ET. Consensus calls for {forecast}, compared to {previous} in the prior month.\n[ON SCREEN: Canada Unemployment | Forecast: {forecast} | Previous: {previous}]\nWHY IT MATTERS\nThis data guides policy expectations for the Bank of Canada. For USD/CAD traders, any shift in the employment outlook can quickly alter interest rate expectations and spark sharp moves in the pair.\n[ON SCREEN: Bank of Canada & USD/CAD]\nWHAT TO WATCH\nKeep an eye on deviations from expectations. An unemployment rate above {forecast} could signal cooling conditions, potentially pressuring the loonie and lifting USD/CAD. If the print falls below {forecast}, labor resilience could support the Canadian dollar instead.\n[ON SCREEN: Scenarios: Above {forecast} vs Below {forecast}]\nCLOSE\nFor all the key levels, get the full breakdown on FXEmpire.\n[ON SCREEN: FXEmpire logo]",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "ready_for_review",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796319000000,
+   "slotAt": "Thu 12-03 12:30",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts"
+  },
+  {
+   "eventId": 402380,
+   "kind": "x_pre",
+   "text": "Japan Consumer Confidence for Nov is due at 00:00 ET. The forecast sits at 34.7 vs 35.0 prior. A deviation could spark near-term volatility across $USDJPY pairs. Full analysis on FXEmpire.",
+   "raw": "Japan Consumer Confidence for {reference} is due at {time_et} ET. The forecast sits at {forecast} vs {previous} prior. A deviation could spark near-term volatility across $USDJPY pairs. Full analysis on FXEmpire.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "ready_for_review",
+   "sources": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "problems": []
+    }
+   ],
+   "slotMs": 1796176800000,
+   "slotAt": "Tue 12-01 21:00",
+   "channel": "X"
+  },
+  {
+   "eventId": 402380,
+   "kind": "x_post",
+   "text": "Japan Consumer Confidence came in at {actual} for Nov, {direction} expectations of 34.7 (previous: 35.0). Traders watching $USDJPY are monitoring the print for cues on domestic economic momentum.",
+   "raw": "Japan Consumer Confidence came in at {actual} for {reference}, {direction} expectations of {forecast} (previous: {previous}). Traders watching $USDJPY are monitoring the print for cues on domestic economic momentum.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "waiting_for_actual",
+   "sources": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "problems": []
+    }
+   ],
+   "slotMs": 1796212800000,
+   "slotAt": "Wed 12-02 07:00",
+   "channel": "X"
+  },
+  {
+   "eventId": 411414,
+   "kind": "x_pre",
+   "text": "Canada Ivey PMI for Nov lands at 10:00 ET. Consensus stands at 58 vs 58.3 prior. A surprise could steer $USDCAD if purchasing activity shifts. Full analysis on FXEmpire.",
+   "raw": "Canada Ivey PMI for {reference} lands at {time_et} ET. Consensus stands at {forecast} vs {previous} prior. A surprise could steer $USDCAD if purchasing activity shifts. Full analysis on FXEmpire.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "ready_for_review",
+   "sources": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "problems": []
+    }
+   ],
+   "slotMs": 1796391000000,
+   "slotAt": "Fri 12-04 08:30",
+   "channel": "X"
+  },
+  {
+   "eventId": 411414,
+   "kind": "x_post",
+   "text": "Canada Nov Ivey PMI hits {actual} vs 58 expected (58.3 prior), coming in {direction} forecast. Traders will watch $USDCAD reaction to the shift in economic activity.",
+   "raw": "Canada {reference} Ivey PMI hits {actual} vs {forecast} expected ({previous} prior), coming in {direction} forecast. Traders will watch $USDCAD reaction to the shift in economic activity.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "waiting_for_actual",
+   "sources": [],
+   "attempts": [
+    {
+     "attempt": 1,
+     "problems": []
+    }
+   ],
+   "slotMs": 1796397000000,
+   "slotAt": "Fri 12-04 10:10",
+   "channel": "X"
+  }
+ ],
+ "schedule": [
+  {
+   "eventId": 400783,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796090400000,
+   "at": "Mon 11-30 21:00",
+   "notes": [
+    "Moved from Tue 12-01 03:30 to stay inside 07:00-21:00 ET"
+   ],
+   "passed": false
+  },
+  {
+   "eventId": 400783,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796126400000,
+   "at": "Tue 12-01 07:00",
+   "notes": [
+    "Moved from Tue 12-01 05:10 to stay inside 07:00-21:00 ET"
+   ],
+   "passed": false
+  },
+  {
+   "eventId": 397438,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796131800000,
+   "at": "Tue 12-01 08:30",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 397478,
+   "kind": "record_by",
+   "channel": "Tiger (recording)",
+   "ms": 1796137200000,
+   "at": "Tue 12-01 10:00",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 397438,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796137800000,
+   "at": "Tue 12-01 10:10",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 402380,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796176800000,
+   "at": "Tue 12-01 21:00",
+   "notes": [
+    "Moved from Tue 12-01 22:30 to stay inside 07:00-21:00 ET"
+   ],
+   "passed": false
+  },
+  {
+   "eventId": 402380,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796212800000,
+   "at": "Wed 12-02 07:00",
+   "notes": [
+    "Moved from Wed 12-02 00:10 to stay inside 07:00-21:00 ET"
+   ],
+   "passed": false
+  },
+  {
+   "eventId": 397490,
+   "kind": "record_by",
+   "channel": "Tiger (recording)",
+   "ms": 1796218200000,
+   "at": "Wed 12-02 08:30",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 409786,
+   "kind": "record_by",
+   "channel": "Tiger (recording)",
+   "ms": 1796218200000,
+   "at": "Wed 12-02 08:30",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 397478,
+   "kind": "video",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts",
+   "ms": 1796238000000,
+   "at": "Wed 12-02 14:00",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 397478,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796304600000,
+   "at": "Thu 12-03 08:30",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 397478,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796310600000,
+   "at": "Thu 12-03 10:10",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 397490,
+   "kind": "video",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts",
+   "ms": 1796319000000,
+   "at": "Thu 12-03 12:30",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 409786,
+   "kind": "video",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts",
+   "ms": 1796319000000,
+   "at": "Thu 12-03 12:30",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 397490,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796385600000,
+   "at": "Fri 12-04 07:00",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 409786,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796385600000,
+   "at": "Fri 12-04 07:00",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 397588,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796391000000,
+   "at": "Fri 12-04 08:30",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 411414,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796391000000,
+   "at": "Fri 12-04 08:30",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 397490,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796391600000,
+   "at": "Fri 12-04 08:40",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 409786,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796391600000,
+   "at": "Fri 12-04 08:40",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 397588,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796397000000,
+   "at": "Fri 12-04 10:10",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 411414,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796397000000,
+   "at": "Fri 12-04 10:10",
+   "notes": [],
+   "passed": false
+  }
+ ],
+ "log": [
+  "2026-12-01T00:03:08.838Z Calendar: 991 high-impact rows. Articles: 60",
+  "2026-12-01T00:03:08.839Z Releases: 24. Holidays after de-dup: 32 (major markets: 0)",
+  "2026-12-01T00:03:09.024Z Models available to this key (in fallback order): gemini-3.8-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-flash-latest, gemini-3.7-flash",
+  "2026-12-01T00:03:09.024Z AI providers in order: gemini [gemini-3.8-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-flash-latest]",
+  "2026-12-01T00:04:39.055Z gemini gemini-3.8-flash: timed out after 90 s",
+  "2026-12-01T00:04:39.214Z gemini 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"This model only supports Interactions API.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+  "2026-12-01T00:04:39.214Z All providers busy, waiting 30 s before one more round",
+  "2026-12-01T00:05:52.876Z Using gemini: gemini-3.8-flash",
+  "2026-12-01T00:05:52.876Z Matched 1 events to articles. Releases missing from calendar: 3",
+  "2026-12-01T00:05:52.880Z Ranked 11. Posts: 8. Videos: 3",
+  "2026-12-01T00:05:52.882Z Reused earlier drafts for Unemployment Rate (united-states), numbers re-filled and re-checked",
+  "2026-12-01T00:05:52.882Z Reused earlier drafts for Inflation Rate YoY Flash (euro-area), numbers re-filled and re-checked",
+  "2026-12-01T00:05:52.883Z Reused earlier drafts for ISM Manufacturing PMI (united-states), numbers re-filled and re-checked",
+  "2026-12-01T00:05:52.884Z Reused earlier drafts for ISM Services PMI (united-states), numbers re-filled and re-checked",
+  "2026-12-01T00:05:52.884Z Reused earlier drafts for Michigan Consumer Sentiment Prel (united-states), numbers re-filled and re-checked",
+  "2026-12-01T00:05:52.885Z Reused earlier drafts for Unemployment Rate (canada), numbers re-filled and re-checked"
+ ]
+}
