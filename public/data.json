@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-01T00:06:05.632Z",
- "now": "2026-12-01T00:03:00.744Z",
- "nowLabel": "Mon 11-30 19:03",
- "mode": "live: FXEmpire API + gemini/gemini-3.8-flash",
+ "runAt": "2026-12-02T09:02:02.996Z",
+ "now": "2026-12-02T08:57:47.441Z",
+ "nowLabel": "Wed 12-02 03:57",
+ "mode": "live: FXEmpire API + no AI answer",
  "timezone": "America/New_York",
  "config": {
   "selection": {
@@ -37,36 +37,14 @@
   }
  },
  "counts": {
-  "rawRows": 991,
-  "releases": 24,
+  "rawRows": 998,
+  "releases": 28,
   "holidays": 32,
   "inWindow": 15,
-  "articles": 39
+  "articles": 60
  },
  "flags": {
-  "missingReleases": [
-   {
-    "release": "US Jobs Report",
-    "article_id": 1648021,
-    "evidence": "Jobs Report Tests S&P 500 Index Rebound",
-    "title": "The Week Ahead: Jobs Report Tests S&P 500 Index Rebound",
-    "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"
-   },
-   {
-    "release": "US Nonfarm Payrolls",
-    "article_id": 1648406,
-    "evidence": "Payrolls Loom",
-    "title": "Asia Rebounds as Canadian GDP Lands & Payrolls Loom",
-    "url": "https://www.fxempire.com/forecasts/article/asia-rebounds-as-canadian-gdp-lands-payrolls-loom-1648406"
-   },
-   {
-    "release": "US Jobs Report",
-    "article_id": 1648341,
-    "evidence": "US Jobs Test",
-    "title": "Silver Price Forecast: Rebound Faces US Jobs Test as Yields Stay High",
-    "url": "https://www.fxempire.com/forecasts/article/silver-price-forecast-rebound-faces-us-jobs-test-as-yields-stay-high-1648341"
-   }
-  ],
+  "missingReleases": [],
   "holidays": []
  },
  "ranked": [
@@ -126,78 +104,68 @@
    "sources": []
   },
   {
-   "id": 400783,
-   "name": "Inflation Rate YoY Flash",
+   "id": 397478,
+   "name": "ISM Services PMI",
    "alsoReleased": [],
    "components": [
     {
-     "name": "Inflation Rate YoY Flash",
-     "forecast": "3.9%",
-     "previous": "4%",
+     "name": "ISM Services PMI",
+     "forecast": "54.6",
+     "previous": "54.5",
      "actual": null,
      "reference": "Nov"
     }
    ],
-   "country": "euro-area",
+   "country": "united-states",
    "reference": "Nov",
-   "at": "Tue 12-01 05:00",
-   "ms": 1796119200000,
-   "forecast": "3.9%",
-   "previous": "4%",
+   "at": "Thu 12-03 10:00",
+   "ms": 1796310000000,
+   "forecast": "54.6",
+   "previous": "54.5",
    "actual": null,
    "rank": 2,
    "score": 3,
    "parts": {
     "coverage": 0,
-    "currency": 1,
-    "breadth": 2
+    "currency": 2,
+    "breadth": 1
    },
-   "tier": 2,
+   "tier": 1,
    "instruments": [
-    "EUR/USD",
-    "DAX"
+    "US Dollar Index",
+    "EUR/USD"
    ],
    "assetClasses": [
-    "forex",
-    "stocks"
+    "forex"
    ],
    "why": [
     "No FXEmpire article yet",
-    "Euro Area release (+1)",
-    "Moves forex, stocks (+2)"
+    "US release (+2)",
+    "Moves forex (+1)"
    ],
    "post": true,
    "video": false,
    "sources": []
   },
   {
-   "id": 397438,
-   "name": "ISM Manufacturing PMI",
-   "alsoReleased": [
-    "JOLTs Job Openings"
-   ],
+   "id": 397588,
+   "name": "Michigan Consumer Sentiment Prel",
+   "alsoReleased": [],
    "components": [
     {
-     "name": "ISM Manufacturing PMI",
-     "forecast": "55",
-     "previous": "55.5",
+     "name": "Michigan Consumer Sentiment Prel",
+     "forecast": "52.5",
+     "previous": "51.5",
      "actual": null,
-     "reference": "Nov"
-    },
-    {
-     "name": "JOLTs Job Openings",
-     "forecast": "7.46M",
-     "previous": "7.523M",
-     "actual": null,
-     "reference": "Oct"
+     "reference": "Dec"
     }
    ],
    "country": "united-states",
-   "reference": "Nov",
-   "at": "Tue 12-01 10:00",
-   "ms": 1796137200000,
-   "forecast": "55",
-   "previous": "55.5",
+   "reference": "Dec",
+   "at": "Fri 12-04 10:00",
+   "ms": 1796396400000,
+   "forecast": "52.5",
+   "previous": "51.5",
    "actual": null,
    "rank": 3,
    "score": 3,
@@ -220,95 +188,7 @@
     "Moves forex (+1)"
    ],
    "post": true,
-   "video": false,
-   "sources": []
-  },
-  {
-   "id": 397478,
-   "name": "ISM Services PMI",
-   "alsoReleased": [],
-   "components": [
-    {
-     "name": "ISM Services PMI",
-     "forecast": "54.5",
-     "previous": "54.5",
-     "actual": null,
-     "reference": "Nov"
-    }
-   ],
-   "country": "united-states",
-   "reference": "Nov",
-   "at": "Thu 12-03 10:00",
-   "ms": 1796310000000,
-   "forecast": "54.5",
-   "previous": "54.5",
-   "actual": null,
-   "rank": 4,
-   "score": 3,
-   "parts": {
-    "coverage": 0,
-    "currency": 2,
-    "breadth": 1
-   },
-   "tier": 1,
-   "instruments": [
-    "US Dollar Index",
-    "EUR/USD"
-   ],
-   "assetClasses": [
-    "forex"
-   ],
-   "why": [
-    "No FXEmpire article yet",
-    "US release (+2)",
-    "Moves forex (+1)"
-   ],
-   "post": true,
    "video": true,
-   "sources": []
-  },
-  {
-   "id": 397588,
-   "name": "Michigan Consumer Sentiment Prel",
-   "alsoReleased": [],
-   "components": [
-    {
-     "name": "Michigan Consumer Sentiment Prel",
-     "forecast": "52.6",
-     "previous": "51.5",
-     "actual": null,
-     "reference": "Dec"
-    }
-   ],
-   "country": "united-states",
-   "reference": "Dec",
-   "at": "Fri 12-04 10:00",
-   "ms": 1796396400000,
-   "forecast": "52.6",
-   "previous": "51.5",
-   "actual": null,
-   "rank": 5,
-   "score": 3,
-   "parts": {
-    "coverage": 0,
-    "currency": 2,
-    "breadth": 1
-   },
-   "tier": 1,
-   "instruments": [
-    "US Dollar Index",
-    "EUR/USD"
-   ],
-   "assetClasses": [
-    "forex"
-   ],
-   "why": [
-    "No FXEmpire article yet",
-    "US release (+2)",
-    "Moves forex (+1)"
-   ],
-   "post": true,
-   "video": false,
    "sources": []
   },
   {
@@ -331,7 +211,7 @@
    "forecast": "6.6%",
    "previous": "6.7%",
    "actual": null,
-   "rank": 6,
+   "rank": 4,
    "score": 2,
    "parts": {
     "coverage": 0,
@@ -351,6 +231,52 @@
     "Moves forex (+1)"
    ],
    "post": true,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 402695,
+   "name": "Inflation Rate YoY",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "Inflation Rate YoY",
+     "forecast": "0.9%",
+     "previous": "0.7%",
+     "actual": null,
+     "reference": "Nov"
+    }
+   ],
+   "country": "china",
+   "reference": "Nov",
+   "at": "Tue 12-08 20:30",
+   "ms": 1796779800000,
+   "forecast": "0.9%",
+   "previous": "0.7%",
+   "actual": null,
+   "rank": 5,
+   "score": 2,
+   "parts": {
+    "coverage": 0,
+    "currency": 0,
+    "breadth": 2
+   },
+   "tier": 2,
+   "instruments": [
+    "AUD/USD",
+    "Copper",
+    "WTI Oil"
+   ],
+   "assetClasses": [
+    "forex",
+    "commodities"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "Currency outside the core list (+0)",
+    "Moves forex, commodities (+2)"
+   ],
+   "post": true,
    "video": true,
    "sources": []
   },
@@ -363,7 +289,7 @@
      "name": "Consumer Confidence",
      "forecast": "34.7",
      "previous": "35.0",
-     "actual": null,
+     "actual": "34.5",
      "reference": "Nov"
     }
    ],
@@ -373,8 +299,8 @@
    "ms": 1796187600000,
    "forecast": "34.7",
    "previous": "35.0",
-   "actual": null,
-   "rank": 7,
+   "actual": "34.5",
+   "rank": 6,
    "score": 2,
    "parts": {
     "coverage": 0,
@@ -417,7 +343,7 @@
    "forecast": "58",
    "previous": "58.3",
    "actual": null,
-   "rank": 8,
+   "rank": 7,
    "score": 2,
    "parts": {
     "coverage": 0,
@@ -441,24 +367,67 @@
    "sources": []
   },
   {
-   "id": 402689,
-   "name": "GDP Growth Rate QoQ",
+   "id": 403510,
+   "name": "Balance of Trade",
    "alsoReleased": [],
    "components": [
     {
-     "name": "GDP Growth Rate QoQ",
-     "forecast": "0.5%",
-     "previous": "0.4%",
+     "name": "Balance of Trade",
+     "forecast": "",
+     "previous": "€15.6B",
      "actual": null,
-     "reference": "Q3"
+     "reference": "Oct"
+    }
+   ],
+   "country": "germany",
+   "reference": "Oct",
+   "at": "Wed 12-09 02:00",
+   "ms": 1796799600000,
+   "forecast": "",
+   "previous": "€15.6B",
+   "actual": null,
+   "rank": 8,
+   "score": 2,
+   "parts": {
+    "coverage": 0,
+    "currency": 1,
+    "breadth": 1
+   },
+   "tier": 1,
+   "instruments": [
+    "EUR/USD"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "Germany release (+1)",
+    "Moves forex (+1)"
+   ],
+   "post": true,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 394029,
+   "name": "RBA Interest Rate Decision",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "RBA Interest Rate Decision",
+     "forecast": "4.85%",
+     "previous": "4.85%",
+     "actual": null,
+     "reference": ""
     }
    ],
    "country": "australia",
-   "reference": "Q3",
-   "at": "Tue 12-01 19:30",
-   "ms": 1796171400000,
-   "forecast": "0.5%",
-   "previous": "0.4%",
+   "reference": "",
+   "at": "Mon 12-07 22:30",
+   "ms": 1796700600000,
+   "forecast": "4.85%",
+   "previous": "4.85%",
    "actual": null,
    "rank": 9,
    "score": 1,
@@ -467,7 +436,7 @@
     "currency": 0,
     "breadth": 1
    },
-   "tier": 2,
+   "tier": 3,
    "instruments": [
     "AUD/USD"
    ],
@@ -484,24 +453,24 @@
    "sources": []
   },
   {
-   "id": 397424,
-   "name": "RatingDog Manufacturing PMI",
+   "id": 402438,
+   "name": "Balance of Trade",
    "alsoReleased": [],
    "components": [
     {
-     "name": "RatingDog Manufacturing PMI",
-     "forecast": "51.5",
-     "previous": "52.0",
+     "name": "Balance of Trade",
+     "forecast": "A$1.56B",
+     "previous": "A$2.826B",
      "actual": null,
-     "reference": "Nov"
+     "reference": "Oct"
     }
    ],
-   "country": "china",
-   "reference": "Nov",
-   "at": "Mon 11-30 20:45",
-   "ms": 1796089500000,
-   "forecast": "51.5",
-   "previous": "52.0",
+   "country": "australia",
+   "reference": "Oct",
+   "at": "Wed 12-02 19:30",
+   "ms": 1796257800000,
+   "forecast": "A$1.56B",
+   "previous": "A$2.826B",
    "actual": null,
    "rank": 10,
    "score": 1,
@@ -527,26 +496,86 @@
    "sources": []
   },
   {
-   "id": 402438,
-   "name": "Balance of Trade",
+   "id": 402377,
+   "name": "NAB Business Confidence",
    "alsoReleased": [],
    "components": [
     {
-     "name": "Balance of Trade",
-     "forecast": "A$1.51B",
-     "previous": "A$2.826B",
+     "name": "NAB Business Confidence",
+     "forecast": "-14",
+     "previous": "-15",
      "actual": null,
-     "reference": "Oct"
+     "reference": "Nov"
     }
    ],
    "country": "australia",
-   "reference": "Oct",
-   "at": "Wed 12-02 19:30",
-   "ms": 1796257800000,
-   "forecast": "A$1.51B",
-   "previous": "A$2.826B",
+   "reference": "Nov",
+   "at": "Mon 12-07 19:30",
+   "ms": 1796689800000,
+   "forecast": "-14",
+   "previous": "-15",
    "actual": null,
    "rank": 11,
+   "score": 1,
+   "parts": {
+    "coverage": 0,
+    "currency": 0,
+    "breadth": 1
+   },
+   "tier": 1,
+   "instruments": [
+    "AUD/USD"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "Currency outside the core list (+0)",
+    "Moves forex (+1)"
+   ],
+   "post": false,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 401421,
+   "name": "Balance of Trade",
+   "alsoReleased": [
+    "Imports YoY",
+    "Exports YoY"
+   ],
+   "components": [
+    {
+     "name": "Balance of Trade",
+     "forecast": "$125.0B",
+     "previous": "$105.28B",
+     "actual": null,
+     "reference": "Nov"
+    },
+    {
+     "name": "Imports YoY",
+     "forecast": "",
+     "previous": "41.6%",
+     "actual": null,
+     "reference": "Nov"
+    },
+    {
+     "name": "Exports YoY",
+     "forecast": "",
+     "previous": "35.2%",
+     "actual": null,
+     "reference": "Nov"
+    }
+   ],
+   "country": "china",
+   "reference": "Nov",
+   "at": "Mon 12-07 22:00",
+   "ms": 1796698800000,
+   "forecast": "$125.0B",
+   "previous": "$105.28B",
+   "actual": null,
+   "rank": 12,
    "score": 1,
    "parts": {
     "coverage": 0,
@@ -575,63 +604,56 @@
    "name": "Inflation Rate YoY Prel",
    "country": "italy",
    "at": "Mon 11-30 05:00",
-   "rule": "Already happened, and the after-release post time has passed - nothing left to post",
+   "rule": "Already happened (over 24 hours ago) - too late to post",
    "score": null
   },
   {
    "name": "GDP Growth Rate YoY",
    "country": "india",
    "at": "Mon 11-30 05:30",
-   "rule": "Already happened, and the after-release post time has passed - nothing left to post",
+   "rule": "Already happened (over 24 hours ago) - too late to post",
    "score": null
   },
   {
    "name": "Inflation Rate YoY Prel",
    "country": "germany",
    "at": "Mon 11-30 08:00",
-   "rule": "Already happened, and the after-release post time has passed - nothing left to post",
+   "rule": "Already happened (over 24 hours ago) - too late to post",
    "score": null
   },
   {
    "name": "GDP Growth Rate QoQ",
    "country": "canada",
    "at": "Mon 11-30 08:30",
+   "rule": "Already happened (over 24 hours ago) - too late to post",
+   "score": null
+  },
+  {
+   "name": "RatingDog Manufacturing PMI",
+   "country": "china",
+   "at": "Mon 11-30 20:45",
+   "rule": "Already happened (over 24 hours ago) - too late to post",
+   "score": null
+  },
+  {
+   "name": "Inflation Rate YoY Flash",
+   "country": "euro-area",
+   "at": "Tue 12-01 05:00",
    "rule": "Already happened, and the after-release post time has passed - nothing left to post",
    "score": null
   },
   {
-   "name": "NAB Business Confidence",
+   "name": "ISM Manufacturing PMI",
+   "country": "united-states",
+   "at": "Tue 12-01 10:00",
+   "rule": "Already happened, and the after-release post time has passed - nothing left to post",
+   "score": null
+  },
+  {
+   "name": "GDP Growth Rate QoQ",
    "country": "australia",
-   "at": "Mon 12-07 19:30",
-   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
-   "score": null
-  },
-  {
-   "name": "Balance of Trade",
-   "country": "china",
-   "at": "Mon 12-07 22:00",
-   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
-   "score": null
-  },
-  {
-   "name": "RBA Interest Rate Decision",
-   "country": "australia",
-   "at": "Mon 12-07 22:30",
-   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
-   "score": null
-  },
-  {
-   "name": "Inflation Rate YoY",
-   "country": "china",
-   "at": "Tue 12-08 20:30",
-   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
-   "score": null
-  },
-  {
-   "name": "Balance of Trade",
-   "country": "germany",
-   "at": "Wed 12-09 02:00",
-   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "at": "Tue 12-01 19:30",
+   "rule": "Already happened, and the after-release post time has passed - nothing left to post",
    "score": null
   },
   {
@@ -663,24 +685,59 @@
    "score": null
   },
   {
-   "name": "GDP Growth Rate QoQ",
-   "country": "australia",
-   "at": "Tue 12-01 19:30",
-   "rule": "Ranked #9, below the top 8",
-   "score": 1
+   "name": "Core Inflation Rate YoY",
+   "country": "united-states",
+   "at": "Thu 12-10 08:30",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
   },
   {
-   "name": "RatingDog Manufacturing PMI",
-   "country": "china",
-   "at": "Mon 11-30 20:45",
-   "rule": "Ranked #10, below the top 8",
+   "name": "GDP MoM",
+   "country": "united-kingdom",
+   "at": "Fri 12-11 02:00",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "Tankan Large Manufacturers Index",
+   "country": "japan",
+   "at": "Sun 12-13 18:50",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "G20 Summit",
+   "country": "united-states",
+   "at": "Sun 12-13 19:00",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "RBA Interest Rate Decision",
+   "country": "australia",
+   "at": "Mon 12-07 22:30",
+   "rule": "Ranked #9, below the top 8",
    "score": 1
   },
   {
    "name": "Balance of Trade",
    "country": "australia",
    "at": "Wed 12-02 19:30",
+   "rule": "Ranked #10, below the top 8",
+   "score": 1
+  },
+  {
+   "name": "NAB Business Confidence",
+   "country": "australia",
+   "at": "Mon 12-07 19:30",
    "rule": "Ranked #11, below the top 8",
+   "score": 1
+  },
+  {
+   "name": "Balance of Trade",
+   "country": "china",
+   "at": "Mon 12-07 22:00",
+   "rule": "Ranked #12, below the top 8",
    "score": 1
   },
   {
@@ -952,65 +1009,9 @@
    "channel": "TikTok / Instagram Reels / YouTube Shorts"
   },
   {
-   "eventId": 400783,
-   "kind": "x_pre",
-   "text": "📊 Euro Area Flash Inflation for Nov drops at 05:00 ET. Expected at 3.9% vs 4% prior. Big test for $EURUSD and the #DAX as rate expectations shift. Full analysis on FXEmpire.",
-   "raw": "📊 Euro Area Flash Inflation for {reference} drops at {time_et} ET. Expected at {forecast} vs {previous} prior. Big test for $EURUSD and the #DAX as rate expectations shift. Full analysis on FXEmpire.",
-   "issues": [],
-   "model": "gemini/gemini-3.8-flash",
-   "status": "ready_for_review",
-   "sources": [],
-   "attempts": [],
-   "slotMs": 1796090400000,
-   "slotAt": "Mon 11-30 21:00",
-   "channel": "X"
-  },
-  {
-   "eventId": 400783,
-   "kind": "x_post",
-   "text": "Euro Area Flash Inflation came in {direction} expectations at {actual} versus 3.9% forecast (4% prior). Watch $EURUSD and the #DAX for volatility as traders assess what this means for ECB rate policy.",
-   "raw": "Euro Area Flash Inflation came in {direction} expectations at {actual} versus {forecast} forecast ({previous} prior). Watch $EURUSD and the #DAX for volatility as traders assess what this means for ECB rate policy.",
-   "issues": [],
-   "model": "gemini/gemini-3.8-flash",
-   "status": "waiting_for_actual",
-   "sources": [],
-   "attempts": [],
-   "slotMs": 1796126400000,
-   "slotAt": "Tue 12-01 07:00",
-   "channel": "X"
-  },
-  {
-   "eventId": 397438,
-   "kind": "x_pre",
-   "text": "US ISM Manufacturing PMI drops at 10:00 ET. Markets look for 55 vs 55.5 prior for Nov. A surprise could drive volatility across the US Dollar Index and $EURUSD. Full analysis on FXEmpire.",
-   "raw": "US ISM Manufacturing PMI drops at {time_et} ET. Markets look for {forecast} vs {previous} prior for {reference}. A surprise could drive volatility across the US Dollar Index and $EURUSD. Full analysis on FXEmpire.",
-   "issues": [],
-   "model": "gemini/gemini-3.8-flash",
-   "status": "ready_for_review",
-   "sources": [],
-   "attempts": [],
-   "slotMs": 1796131800000,
-   "slotAt": "Tue 12-01 08:30",
-   "channel": "X"
-  },
-  {
-   "eventId": 397438,
-   "kind": "x_post",
-   "text": "US ISM Manufacturing PMI for Nov comes in at {actual}, {direction} expectations of 55. Traders will watch how the US Dollar Index and $EURUSD react to this factory activity print.",
-   "raw": "US ISM Manufacturing PMI for {reference} comes in at {actual}, {direction} expectations of {forecast}. Traders will watch how the US Dollar Index and $EURUSD react to this factory activity print.",
-   "issues": [],
-   "model": "gemini/gemini-3.8-flash",
-   "status": "waiting_for_actual",
-   "sources": [],
-   "attempts": [],
-   "slotMs": 1796137800000,
-   "slotAt": "Tue 12-01 10:10",
-   "channel": "X"
-  },
-  {
    "eventId": 397478,
    "kind": "x_pre",
-   "text": "US ISM Services PMI for Nov drops at 10:00 ET. Consensus expects 54.5, matching the previous 54.5. Watch for potential volatility in $EURUSD and the US Dollar Index. Full analysis on FXEmpire.",
+   "text": "US ISM Services PMI for Nov drops at 10:00 ET. Consensus expects 54.6, matching the previous 54.5. Watch for potential volatility in $EURUSD and the US Dollar Index. Full analysis on FXEmpire.",
    "raw": "US ISM Services PMI for {reference} drops at {time_et} ET. Consensus expects {forecast}, matching the previous {previous}. Watch for potential volatility in $EURUSD and the US Dollar Index. Full analysis on FXEmpire.",
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
@@ -1024,7 +1025,7 @@
   {
    "eventId": 397478,
    "kind": "x_post",
-   "text": "US ISM Services PMI is out at {actual} vs 54.5 expected ({direction}). A surprise here moves the US Dollar Index and $EURUSD. Check how markets are reacting right now.",
+   "text": "US ISM Services PMI is out at {actual} vs 54.6 expected ({direction}). A surprise here moves the US Dollar Index and $EURUSD. Check how markets are reacting right now.",
    "raw": "US ISM Services PMI is out at {actual} vs {forecast} expected ({direction}). A surprise here moves the US Dollar Index and $EURUSD. Check how markets are reacting right now.",
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
@@ -1036,27 +1037,14 @@
    "channel": "X"
   },
   {
-   "eventId": 397478,
-   "kind": "video_script",
-   "text": "HOOK\nBig test ahead for the dollar today.\n[ON SCREEN: US Dollar Index chart]\nWHAT IT IS\nThe US ISM Services PMI for Nov drops at 10:00 ET. Markets are looking for 54.5, right in line with the previous 54.5.\n[ON SCREEN: Forecast: 54.5 | Previous: 54.5]\nWHY IT MATTERS\nServices make up the bulk of the US economy. That makes this a crucial catalyst for the US Dollar Index and EUR/USD, especially as traders gauge the path for interest rates.\n[ON SCREEN: EUR/USD and Dollar Index split chart]\nWHAT TO WATCH\nKeep a close eye on the print. A print above 54.5 could signal ongoing economic resilience and lift the dollar, putting pressure on EUR/USD. If the number drops below expectations, the dollar could slide as rate cut bets gain traction.\n[ON SCREEN: Bullish vs Bearish scenarios]\nCLOSE\nFor the full breakdown and live market reaction, head over to FXEmpire.\n[ON SCREEN: FXEmpire logo]",
-   "raw": "HOOK\nBig test ahead for the dollar today.\n[ON SCREEN: US Dollar Index chart]\nWHAT IT IS\nThe US ISM Services PMI for {reference} drops at {time_et} ET. Markets are looking for {forecast}, right in line with the previous {previous}.\n[ON SCREEN: Forecast: {forecast} | Previous: {previous}]\nWHY IT MATTERS\nServices make up the bulk of the US economy. That makes this a crucial catalyst for the US Dollar Index and EUR/USD, especially as traders gauge the path for interest rates.\n[ON SCREEN: EUR/USD and Dollar Index split chart]\nWHAT TO WATCH\nKeep a close eye on the print. A print above {forecast} could signal ongoing economic resilience and lift the dollar, putting pressure on EUR/USD. If the number drops below expectations, the dollar could slide as rate cut bets gain traction.\n[ON SCREEN: Bullish vs Bearish scenarios]\nCLOSE\nFor the full breakdown and live market reaction, head over to FXEmpire.\n[ON SCREEN: FXEmpire logo]",
-   "issues": [],
-   "model": "gemini/gemini-3.8-flash",
-   "status": "ready_for_review",
-   "sources": [],
-   "attempts": [],
-   "slotMs": 1796238000000,
-   "slotAt": "Wed 12-02 14:00",
-   "channel": "TikTok / Instagram Reels / YouTube Shorts"
-  },
-  {
    "eventId": 397588,
    "kind": "x_pre",
-   "text": "US Michigan Consumer Sentiment Prel (Dec) drops at 10:00 ET. Consensus stands at 52.6 vs 51.5 prior. A surprise could shift the US Dollar Index and $EURUSD as traders assess consumer confidence. Full analysis on FXEmpire.",
-   "raw": "US Michigan Consumer Sentiment Prel ({reference}) drops at {time_et} ET. Consensus stands at {forecast} vs {previous} prior. A surprise could shift the US Dollar Index and $EURUSD as traders assess consumer confidence. Full analysis on FXEmpire.",
-   "issues": [],
-   "model": "gemini/gemini-3.8-flash",
-   "status": "ready_for_review",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
    "sources": [],
    "attempts": [],
    "slotMs": 1796391000000,
@@ -1066,16 +1054,32 @@
   {
    "eventId": 397588,
    "kind": "x_post",
-   "text": "US Michigan Consumer Sentiment Prel (Dec) came in at {actual}, {direction} the 52.6 forecast. Traders will watch for immediate reactions across the US Dollar Index and $EURUSD as markets adjust to the data.",
-   "raw": "US Michigan Consumer Sentiment Prel ({reference}) came in at {actual}, {direction} the {forecast} forecast. Traders will watch for immediate reactions across the US Dollar Index and $EURUSD as markets adjust to the data.",
-   "issues": [],
-   "model": "gemini/gemini-3.8-flash",
-   "status": "waiting_for_actual",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
    "sources": [],
    "attempts": [],
    "slotMs": 1796397000000,
    "slotAt": "Fri 12-04 10:10",
    "channel": "X"
+  },
+  {
+   "eventId": 397588,
+   "kind": "video_script",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796324400000,
+   "slotAt": "Thu 12-03 14:00",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts"
   },
   {
    "eventId": 409786,
@@ -1106,17 +1110,48 @@
    "channel": "X"
   },
   {
-   "eventId": 409786,
-   "kind": "video_script",
-   "text": "HOOK\nBig Canadian employment data is about to hit the tape.\n[ON SCREEN: USD/CAD price chart]\nWHAT IT IS\nCanada releases its Nov unemployment rate at 08:30 ET. Consensus calls for 6.6%, compared to 6.7% in the prior month.\n[ON SCREEN: Canada Unemployment | Forecast: 6.6% | Previous: 6.7%]\nWHY IT MATTERS\nThis data guides policy expectations for the Bank of Canada. For USD/CAD traders, any shift in the employment outlook can quickly alter interest rate expectations and spark sharp moves in the pair.\n[ON SCREEN: Bank of Canada & USD/CAD]\nWHAT TO WATCH\nKeep an eye on deviations from expectations. An unemployment rate above 6.6% could signal cooling conditions, potentially pressuring the loonie and lifting USD/CAD. If the print falls below 6.6%, labor resilience could support the Canadian dollar instead.\n[ON SCREEN: Scenarios: Above 6.6% vs Below 6.6%]\nCLOSE\nFor all the key levels, get the full breakdown on FXEmpire.\n[ON SCREEN: FXEmpire logo]",
-   "raw": "HOOK\nBig Canadian employment data is about to hit the tape.\n[ON SCREEN: USD/CAD price chart]\nWHAT IT IS\nCanada releases its {reference} unemployment rate at {time_et} ET. Consensus calls for {forecast}, compared to {previous} in the prior month.\n[ON SCREEN: Canada Unemployment | Forecast: {forecast} | Previous: {previous}]\nWHY IT MATTERS\nThis data guides policy expectations for the Bank of Canada. For USD/CAD traders, any shift in the employment outlook can quickly alter interest rate expectations and spark sharp moves in the pair.\n[ON SCREEN: Bank of Canada & USD/CAD]\nWHAT TO WATCH\nKeep an eye on deviations from expectations. An unemployment rate above {forecast} could signal cooling conditions, potentially pressuring the loonie and lifting USD/CAD. If the print falls below {forecast}, labor resilience could support the Canadian dollar instead.\n[ON SCREEN: Scenarios: Above {forecast} vs Below {forecast}]\nCLOSE\nFor all the key levels, get the full breakdown on FXEmpire.\n[ON SCREEN: FXEmpire logo]",
-   "issues": [],
-   "model": "gemini/gemini-3.8-flash",
-   "status": "ready_for_review",
+   "eventId": 402695,
+   "kind": "x_pre",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
    "sources": [],
    "attempts": [],
-   "slotMs": 1796319000000,
-   "slotAt": "Thu 12-03 12:30",
+   "slotMs": 1796774400000,
+   "slotAt": "Tue 12-08 19:00",
+   "channel": "X"
+  },
+  {
+   "eventId": 402695,
+   "kind": "x_post",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796780400000,
+   "slotAt": "Tue 12-08 20:40",
+   "channel": "X"
+  },
+  {
+   "eventId": 402695,
+   "kind": "video_script",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796695200000,
+   "slotAt": "Mon 12-07 21:00",
    "channel": "TikTok / Instagram Reels / YouTube Shorts"
   },
   {
@@ -1128,12 +1163,7 @@
    "model": "gemini/gemini-3.8-flash",
    "status": "ready_for_review",
    "sources": [],
-   "attempts": [
-    {
-     "attempt": 1,
-     "problems": []
-    }
-   ],
+   "attempts": [],
    "slotMs": 1796176800000,
    "slotAt": "Tue 12-01 21:00",
    "channel": "X"
@@ -1141,18 +1171,13 @@
   {
    "eventId": 402380,
    "kind": "x_post",
-   "text": "Japan Consumer Confidence came in at {actual} for Nov, {direction} expectations of 34.7 (previous: 35.0). Traders watching $USDJPY are monitoring the print for cues on domestic economic momentum.",
+   "text": "Japan Consumer Confidence came in at 34.5 for Nov, below expectations of 34.7 (previous: 35.0). Traders watching $USDJPY are monitoring the print for cues on domestic economic momentum.",
    "raw": "Japan Consumer Confidence came in at {actual} for {reference}, {direction} expectations of {forecast} (previous: {previous}). Traders watching $USDJPY are monitoring the print for cues on domestic economic momentum.",
    "issues": [],
    "model": "gemini/gemini-3.8-flash",
-   "status": "waiting_for_actual",
+   "status": "ready_for_review",
    "sources": [],
-   "attempts": [
-    {
-     "attempt": 1,
-     "problems": []
-    }
-   ],
+   "attempts": [],
    "slotMs": 1796212800000,
    "slotAt": "Wed 12-02 07:00",
    "channel": "X"
@@ -1166,12 +1191,7 @@
    "model": "gemini/gemini-3.8-flash",
    "status": "ready_for_review",
    "sources": [],
-   "attempts": [
-    {
-     "attempt": 1,
-     "problems": []
-    }
-   ],
+   "attempts": [],
    "slotMs": 1796391000000,
    "slotAt": "Fri 12-04 08:30",
    "channel": "X"
@@ -1185,67 +1205,43 @@
    "model": "gemini/gemini-3.8-flash",
    "status": "waiting_for_actual",
    "sources": [],
-   "attempts": [
-    {
-     "attempt": 1,
-     "problems": []
-    }
-   ],
+   "attempts": [],
    "slotMs": 1796397000000,
    "slotAt": "Fri 12-04 10:10",
+   "channel": "X"
+  },
+  {
+   "eventId": 403510,
+   "kind": "x_pre",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796781600000,
+   "slotAt": "Tue 12-08 21:00",
+   "channel": "X"
+  },
+  {
+   "eventId": 403510,
+   "kind": "x_post",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796817600000,
+   "slotAt": "Wed 12-09 07:00",
    "channel": "X"
   }
  ],
  "schedule": [
-  {
-   "eventId": 400783,
-   "kind": "x_pre",
-   "channel": "X",
-   "ms": 1796090400000,
-   "at": "Mon 11-30 21:00",
-   "notes": [
-    "Moved from Tue 12-01 03:30 to stay inside 07:00-21:00 ET"
-   ],
-   "passed": false
-  },
-  {
-   "eventId": 400783,
-   "kind": "x_post",
-   "channel": "X",
-   "ms": 1796126400000,
-   "at": "Tue 12-01 07:00",
-   "notes": [
-    "Moved from Tue 12-01 05:10 to stay inside 07:00-21:00 ET"
-   ],
-   "passed": false
-  },
-  {
-   "eventId": 397438,
-   "kind": "x_pre",
-   "channel": "X",
-   "ms": 1796131800000,
-   "at": "Tue 12-01 08:30",
-   "notes": [],
-   "passed": false
-  },
-  {
-   "eventId": 397478,
-   "kind": "record_by",
-   "channel": "Tiger (recording)",
-   "ms": 1796137200000,
-   "at": "Tue 12-01 10:00",
-   "notes": [],
-   "passed": false
-  },
-  {
-   "eventId": 397438,
-   "kind": "x_post",
-   "channel": "X",
-   "ms": 1796137800000,
-   "at": "Tue 12-01 10:10",
-   "notes": [],
-   "passed": false
-  },
   {
    "eventId": 402380,
    "kind": "x_pre",
@@ -1253,9 +1249,10 @@
    "ms": 1796176800000,
    "at": "Tue 12-01 21:00",
    "notes": [
-    "Moved from Tue 12-01 22:30 to stay inside 07:00-21:00 ET"
+    "Moved from Tue 12-01 22:30 to stay inside 07:00-21:00 ET",
+    "Slot already passed at run time"
    ],
-   "passed": false
+   "passed": true
   },
   {
    "eventId": 402380,
@@ -1278,20 +1275,11 @@
    "passed": false
   },
   {
-   "eventId": 409786,
+   "eventId": 397588,
    "kind": "record_by",
    "channel": "Tiger (recording)",
-   "ms": 1796218200000,
-   "at": "Wed 12-02 08:30",
-   "notes": [],
-   "passed": false
-  },
-  {
-   "eventId": 397478,
-   "kind": "video",
-   "channel": "TikTok / Instagram Reels / YouTube Shorts",
-   "ms": 1796238000000,
-   "at": "Wed 12-02 14:00",
+   "ms": 1796223600000,
+   "at": "Wed 12-02 10:00",
    "notes": [],
    "passed": false
   },
@@ -1323,11 +1311,11 @@
    "passed": false
   },
   {
-   "eventId": 409786,
+   "eventId": 397588,
    "kind": "video",
    "channel": "TikTok / Instagram Reels / YouTube Shorts",
-   "ms": 1796319000000,
-   "at": "Thu 12-03 12:30",
+   "ms": 1796324400000,
+   "at": "Thu 12-03 14:00",
    "notes": [],
    "passed": false
   },
@@ -1401,25 +1389,104 @@
    "ms": 1796397000000,
    "at": "Fri 12-04 10:10",
    "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 402695,
+   "kind": "record_by",
+   "channel": "Tiger (recording)",
+   "ms": 1796607000000,
+   "at": "Sun 12-06 20:30",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 402695,
+   "kind": "video",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts",
+   "ms": 1796695200000,
+   "at": "Mon 12-07 21:00",
+   "notes": [
+    "Moved from Tue 12-08 00:30 to stay inside 07:00-21:00 ET"
+   ],
+   "passed": false
+  },
+  {
+   "eventId": 402695,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796774400000,
+   "at": "Tue 12-08 19:00",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 402695,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796780400000,
+   "at": "Tue 12-08 20:40",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 403510,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796781600000,
+   "at": "Tue 12-08 21:00",
+   "notes": [
+    "Moved from Wed 12-09 00:30 to stay inside 07:00-21:00 ET"
+   ],
+   "passed": false
+  },
+  {
+   "eventId": 403510,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796817600000,
+   "at": "Wed 12-09 07:00",
+   "notes": [
+    "Moved from Wed 12-09 02:10 to stay inside 07:00-21:00 ET"
+   ],
    "passed": false
   }
  ],
  "log": [
-  "2026-12-01T00:03:08.838Z Calendar: 991 high-impact rows. Articles: 60",
-  "2026-12-01T00:03:08.839Z Releases: 24. Holidays after de-dup: 32 (major markets: 0)",
-  "2026-12-01T00:03:09.024Z Models available to this key (in fallback order): gemini-3.8-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-flash-latest, gemini-3.7-flash",
-  "2026-12-01T00:03:09.024Z AI providers in order: gemini [gemini-3.8-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-flash-latest]",
-  "2026-12-01T00:04:39.055Z gemini gemini-3.8-flash: timed out after 90 s",
-  "2026-12-01T00:04:39.214Z gemini 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"This model only supports Interactions API.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
-  "2026-12-01T00:04:39.214Z All providers busy, waiting 30 s before one more round",
-  "2026-12-01T00:05:52.876Z Using gemini: gemini-3.8-flash",
-  "2026-12-01T00:05:52.876Z Matched 1 events to articles. Releases missing from calendar: 3",
-  "2026-12-01T00:05:52.880Z Ranked 11. Posts: 8. Videos: 3",
-  "2026-12-01T00:05:52.882Z Reused earlier drafts for Unemployment Rate (united-states), numbers re-filled and re-checked",
-  "2026-12-01T00:05:52.882Z Reused earlier drafts for Inflation Rate YoY Flash (euro-area), numbers re-filled and re-checked",
-  "2026-12-01T00:05:52.883Z Reused earlier drafts for ISM Manufacturing PMI (united-states), numbers re-filled and re-checked",
-  "2026-12-01T00:05:52.884Z Reused earlier drafts for ISM Services PMI (united-states), numbers re-filled and re-checked",
-  "2026-12-01T00:05:52.884Z Reused earlier drafts for Michigan Consumer Sentiment Prel (united-states), numbers re-filled and re-checked",
-  "2026-12-01T00:05:52.885Z Reused earlier drafts for Unemployment Rate (canada), numbers re-filled and re-checked"
+  "2026-12-02T08:57:58.981Z Calendar: 998 high-impact rows. Articles: 60",
+  "2026-12-02T08:57:58.984Z Releases: 28. Holidays after de-dup: 32 (major markets: 0)",
+  "2026-12-02T08:57:59.200Z Models available to this key (in fallback order): gemini-3.8-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-flash-latest, gemini-3.7-flash",
+  "2026-12-02T08:57:59.200Z AI providers in order: gemini [gemini-3.8-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-flash-latest]",
+  "2026-12-02T08:58:01.168Z gemini gemini-3.8-flash: 503 (This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)",
+  "2026-12-02T08:58:06.468Z gemini 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"This model only supports Interactions API.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+  "2026-12-02T08:58:06.468Z All providers busy, waiting 30 s before one more round",
+  "2026-12-02T08:58:45.323Z gemini gemini-3.8-flash: 503 (This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)",
+  "2026-12-02T08:58:45.521Z gemini 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"This model only supports Interactions API.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+  "2026-12-02T08:58:45.521Z Matching failed (No AI provider could answer this call). Continuing without article coverage points.",
+  "2026-12-02T08:58:45.521Z Matched 0 events to articles. Releases missing from calendar: 0",
+  "2026-12-02T08:58:45.525Z Ranked 12. Posts: 8. Videos: 3",
+  "2026-12-02T08:58:45.526Z Reused earlier drafts for Unemployment Rate (united-states), numbers re-filled and re-checked",
+  "2026-12-02T08:58:45.527Z Reused earlier drafts for ISM Services PMI (united-states), numbers re-filled and re-checked",
+  "2026-12-02T08:58:54.261Z gemini gemini-3.8-flash: 503 (This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)",
+  "2026-12-02T08:58:59.533Z gemini 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"This model only supports Interactions API.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+  "2026-12-02T08:58:59.533Z All providers busy, waiting 30 s before one more round",
+  "2026-12-02T09:00:10.512Z gemini gemini-3.8-flash: 503 (This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)",
+  "2026-12-02T09:00:10.678Z gemini 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"This model only supports Interactions API.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+  "2026-12-02T09:00:10.678Z Drafting failed for Michigan Consumer Sentiment Prel (united-states): No AI provider could answer this call",
+  "2026-12-02T09:00:10.679Z Reused earlier drafts for Unemployment Rate (canada), numbers re-filled and re-checked",
+  "2026-12-02T09:00:20.573Z gemini gemini-3.8-flash: 503 (This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)",
+  "2026-12-02T09:00:24.712Z gemini 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"This model only supports Interactions API.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+  "2026-12-02T09:00:24.712Z All providers busy, waiting 30 s before one more round",
+  "2026-12-02T09:00:55.548Z gemini gemini-3.8-flash: 503 (This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)",
+  "2026-12-02T09:01:01.996Z gemini 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"This model only supports Interactions API.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+  "2026-12-02T09:01:01.996Z Drafting failed for Inflation Rate YoY (china): No AI provider could answer this call",
+  "2026-12-02T09:01:01.997Z Reused earlier drafts for Consumer Confidence (japan), numbers re-filled and re-checked",
+  "2026-12-02T09:01:01.998Z Reused earlier drafts for Ivey PMI s.a (canada), numbers re-filled and re-checked",
+  "2026-12-02T09:01:10.084Z gemini gemini-3.8-flash: 503 (This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)",
+  "2026-12-02T09:01:16.059Z gemini 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"This model only supports Interactions API.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+  "2026-12-02T09:01:16.060Z All providers busy, waiting 30 s before one more round",
+  "2026-12-02T09:02:02.729Z gemini gemini-3.8-flash: 503 (This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)",
+  "2026-12-02T09:02:02.992Z gemini 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"This model only supports Interactions API.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n",
+  "2026-12-02T09:02:02.992Z Drafting failed for Balance of Trade (germany): No AI provider could answer this call"
  ]
 }
