@@ -1,0 +1,1587 @@
+{
+ "runAt": "2026-12-03T13:24:22.389Z",
+ "now": "2026-12-03T13:20:35.829Z",
+ "nowLabel": "Thu 12-03 08:20",
+ "mode": "live: FXEmpire API + no AI answer",
+ "timezone": "America/New_York",
+ "config": {
+  "selection": {
+   "impactGate": 3,
+   "topPosts": 8,
+   "topVideos": 3,
+   "videoMaxPerCurrency": 2,
+   "videoMaxPerDay": 2
+  },
+  "scoring": {
+   "coveragePoints": 3,
+   "currencyPoints": {
+    "united-states": 2,
+    "euro-area": 1,
+    "germany": 1,
+    "france": 1,
+    "italy": 1,
+    "spain": 1,
+    "united-kingdom": 1,
+    "japan": 1,
+    "canada": 1
+   },
+   "breadthMax": 3
+  },
+  "timing": {
+   "xPreMinutes": -90,
+   "xPostMinutes": 10,
+   "videoPublishHours": -20,
+   "recordByHours": -48,
+   "quietStart": "07:00",
+   "quietEnd": "21:00"
+  }
+ },
+ "counts": {
+  "rawRows": 998,
+  "releases": 28,
+  "holidays": 32,
+  "inWindow": 15,
+  "articles": 60
+ },
+ "flags": {
+  "missingReleases": [],
+  "holidays": []
+ },
+ "ranked": [
+  {
+   "id": 390606,
+   "name": "Fed Interest Rate Decision",
+   "alsoReleased": [
+    "FOMC Economic Projections",
+    "FOMC Statement"
+   ],
+   "components": [
+    {
+     "name": "Fed Interest Rate Decision",
+     "forecast": "4.25%",
+     "previous": "4%",
+     "actual": null,
+     "reference": ""
+    },
+    {
+     "name": "FOMC Economic Projections",
+     "forecast": "",
+     "previous": "",
+     "actual": null,
+     "reference": ""
+    },
+    {
+     "name": "FOMC Statement",
+     "forecast": "",
+     "previous": "",
+     "actual": null,
+     "reference": ""
+    }
+   ],
+   "country": "united-states",
+   "reference": "",
+   "at": "Wed 12-09 14:00",
+   "ms": 1796842800000,
+   "forecast": "4.25%",
+   "previous": "4%",
+   "actual": null,
+   "rank": 1,
+   "score": 5,
+   "parts": {
+    "coverage": 0,
+    "currency": 2,
+    "breadth": 3
+   },
+   "tier": 3,
+   "instruments": [
+    "US Dollar Index",
+    "EUR/USD",
+    "S&P 500",
+    "Gold"
+   ],
+   "assetClasses": [
+    "forex",
+    "stocks",
+    "commodities"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "US release (+2)",
+    "Moves forex, stocks, commodities (+3)"
+   ],
+   "post": true,
+   "video": true,
+   "sources": []
+  },
+  {
+   "id": 390637,
+   "name": "Fed Press Conference",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "Fed Press Conference",
+     "forecast": "",
+     "previous": "",
+     "actual": null,
+     "reference": ""
+    }
+   ],
+   "country": "united-states",
+   "reference": "",
+   "at": "Wed 12-09 14:30",
+   "ms": 1796844600000,
+   "forecast": "",
+   "previous": "",
+   "actual": null,
+   "rank": 2,
+   "score": 5,
+   "parts": {
+    "coverage": 0,
+    "currency": 2,
+    "breadth": 3
+   },
+   "tier": 3,
+   "instruments": [
+    "US Dollar Index",
+    "EUR/USD",
+    "S&P 500",
+    "Gold"
+   ],
+   "assetClasses": [
+    "forex",
+    "stocks",
+    "commodities"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "US release (+2)",
+    "Moves forex, stocks, commodities (+3)"
+   ],
+   "post": true,
+   "video": true,
+   "sources": []
+  },
+  {
+   "id": 397490,
+   "name": "Unemployment Rate",
+   "alsoReleased": [
+    "Non Farm Payrolls"
+   ],
+   "components": [
+    {
+     "name": "Unemployment Rate",
+     "forecast": "4.1%",
+     "previous": "4.1%",
+     "actual": null,
+     "reference": "Nov"
+    },
+    {
+     "name": "Non Farm Payrolls",
+     "forecast": "90K",
+     "previous": "165K",
+     "actual": null,
+     "reference": "Nov"
+    }
+   ],
+   "country": "united-states",
+   "reference": "Nov",
+   "at": "Fri 12-04 08:30",
+   "ms": 1796391000000,
+   "forecast": "4.1%",
+   "previous": "4.1%",
+   "actual": null,
+   "rank": 3,
+   "score": 4,
+   "parts": {
+    "coverage": 0,
+    "currency": 2,
+    "breadth": 2
+   },
+   "tier": 2,
+   "instruments": [
+    "US Dollar Index",
+    "EUR/USD",
+    "S&P 500"
+   ],
+   "assetClasses": [
+    "forex",
+    "stocks"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "US release (+2)",
+    "Moves forex, stocks (+2)"
+   ],
+   "post": true,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 398664,
+   "name": "Existing Home Sales",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "Existing Home Sales",
+     "forecast": "3.9M",
+     "previous": "3.75M",
+     "actual": null,
+     "reference": "Nov"
+    }
+   ],
+   "country": "united-states",
+   "reference": "Nov",
+   "at": "Wed 12-09 10:00",
+   "ms": 1796828400000,
+   "forecast": "3.9M",
+   "previous": "3.75M",
+   "actual": null,
+   "rank": 4,
+   "score": 4,
+   "parts": {
+    "coverage": 0,
+    "currency": 2,
+    "breadth": 2
+   },
+   "tier": 1,
+   "instruments": [
+    "US Dollar Index",
+    "EUR/USD",
+    "S&P 500"
+   ],
+   "assetClasses": [
+    "forex",
+    "stocks"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "US release (+2)",
+    "Moves forex, stocks (+2)"
+   ],
+   "post": true,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 397478,
+   "name": "ISM Services PMI",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "ISM Services PMI",
+     "forecast": "54.5",
+     "previous": "54.5",
+     "actual": null,
+     "reference": "Nov"
+    }
+   ],
+   "country": "united-states",
+   "reference": "Nov",
+   "at": "Thu 12-03 10:00",
+   "ms": 1796310000000,
+   "forecast": "54.5",
+   "previous": "54.5",
+   "actual": null,
+   "rank": 5,
+   "score": 3,
+   "parts": {
+    "coverage": 0,
+    "currency": 2,
+    "breadth": 1
+   },
+   "tier": 1,
+   "instruments": [
+    "US Dollar Index",
+    "EUR/USD"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "US release (+2)",
+    "Moves forex (+1)"
+   ],
+   "post": true,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 397588,
+   "name": "Michigan Consumer Sentiment Prel",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "Michigan Consumer Sentiment Prel",
+     "forecast": "53",
+     "previous": "51.5",
+     "actual": null,
+     "reference": "Dec"
+    }
+   ],
+   "country": "united-states",
+   "reference": "Dec",
+   "at": "Fri 12-04 10:00",
+   "ms": 1796396400000,
+   "forecast": "53",
+   "previous": "51.5",
+   "actual": null,
+   "rank": 6,
+   "score": 3,
+   "parts": {
+    "coverage": 0,
+    "currency": 2,
+    "breadth": 1
+   },
+   "tier": 1,
+   "instruments": [
+    "US Dollar Index",
+    "EUR/USD"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "US release (+2)",
+    "Moves forex (+1)"
+   ],
+   "post": true,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 394242,
+   "name": "BoC Interest Rate Decision",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "BoC Interest Rate Decision",
+     "forecast": "2.75%",
+     "previous": "2.5%",
+     "actual": null,
+     "reference": ""
+    }
+   ],
+   "country": "canada",
+   "reference": "",
+   "at": "Wed 12-09 09:45",
+   "ms": 1796827500000,
+   "forecast": "2.75%",
+   "previous": "2.5%",
+   "actual": null,
+   "rank": 7,
+   "score": 2,
+   "parts": {
+    "coverage": 0,
+    "currency": 1,
+    "breadth": 1
+   },
+   "tier": 3,
+   "instruments": [
+    "USD/CAD"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "Canada release (+1)",
+    "Moves forex (+1)"
+   ],
+   "post": true,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 409786,
+   "name": "Unemployment Rate",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "Unemployment Rate",
+     "forecast": "6.6%",
+     "previous": "6.7%",
+     "actual": null,
+     "reference": "Nov"
+    }
+   ],
+   "country": "canada",
+   "reference": "Nov",
+   "at": "Fri 12-04 08:30",
+   "ms": 1796391000000,
+   "forecast": "6.6%",
+   "previous": "6.7%",
+   "actual": null,
+   "rank": 8,
+   "score": 2,
+   "parts": {
+    "coverage": 0,
+    "currency": 1,
+    "breadth": 1
+   },
+   "tier": 2,
+   "instruments": [
+    "USD/CAD"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "Canada release (+1)",
+    "Moves forex (+1)"
+   ],
+   "post": true,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 402695,
+   "name": "Inflation Rate YoY",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "Inflation Rate YoY",
+     "forecast": "0.9%",
+     "previous": "0.7%",
+     "actual": null,
+     "reference": "Nov"
+    }
+   ],
+   "country": "china",
+   "reference": "Nov",
+   "at": "Tue 12-08 20:30",
+   "ms": 1796779800000,
+   "forecast": "0.9%",
+   "previous": "0.7%",
+   "actual": null,
+   "rank": 9,
+   "score": 2,
+   "parts": {
+    "coverage": 0,
+    "currency": 0,
+    "breadth": 2
+   },
+   "tier": 2,
+   "instruments": [
+    "AUD/USD",
+    "Copper",
+    "WTI Oil"
+   ],
+   "assetClasses": [
+    "forex",
+    "commodities"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "Currency outside the core list (+0)",
+    "Moves forex, commodities (+2)"
+   ],
+   "post": false,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 411414,
+   "name": "Ivey PMI s.a",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "Ivey PMI s.a",
+     "forecast": "58",
+     "previous": "58.3",
+     "actual": null,
+     "reference": "Nov"
+    }
+   ],
+   "country": "canada",
+   "reference": "Nov",
+   "at": "Fri 12-04 10:00",
+   "ms": 1796396400000,
+   "forecast": "58",
+   "previous": "58.3",
+   "actual": null,
+   "rank": 10,
+   "score": 2,
+   "parts": {
+    "coverage": 0,
+    "currency": 1,
+    "breadth": 1
+   },
+   "tier": 1,
+   "instruments": [
+    "USD/CAD"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "Canada release (+1)",
+    "Moves forex (+1)"
+   ],
+   "post": false,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 403510,
+   "name": "Balance of Trade",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "Balance of Trade",
+     "forecast": "",
+     "previous": "€15.6B",
+     "actual": null,
+     "reference": "Oct"
+    }
+   ],
+   "country": "germany",
+   "reference": "Oct",
+   "at": "Wed 12-09 02:00",
+   "ms": 1796799600000,
+   "forecast": "",
+   "previous": "€15.6B",
+   "actual": null,
+   "rank": 11,
+   "score": 2,
+   "parts": {
+    "coverage": 0,
+    "currency": 1,
+    "breadth": 1
+   },
+   "tier": 1,
+   "instruments": [
+    "EUR/USD"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "Germany release (+1)",
+    "Moves forex (+1)"
+   ],
+   "post": false,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 394029,
+   "name": "RBA Interest Rate Decision",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "RBA Interest Rate Decision",
+     "forecast": "4.85%",
+     "previous": "4.85%",
+     "actual": null,
+     "reference": ""
+    }
+   ],
+   "country": "australia",
+   "reference": "",
+   "at": "Mon 12-07 22:30",
+   "ms": 1796700600000,
+   "forecast": "4.85%",
+   "previous": "4.85%",
+   "actual": null,
+   "rank": 12,
+   "score": 1,
+   "parts": {
+    "coverage": 0,
+    "currency": 0,
+    "breadth": 1
+   },
+   "tier": 3,
+   "instruments": [
+    "AUD/USD"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "Currency outside the core list (+0)",
+    "Moves forex (+1)"
+   ],
+   "post": false,
+   "video": true,
+   "sources": []
+  },
+  {
+   "id": 402377,
+   "name": "NAB Business Confidence",
+   "alsoReleased": [],
+   "components": [
+    {
+     "name": "NAB Business Confidence",
+     "forecast": "-14",
+     "previous": "-15",
+     "actual": null,
+     "reference": "Nov"
+    }
+   ],
+   "country": "australia",
+   "reference": "Nov",
+   "at": "Mon 12-07 19:30",
+   "ms": 1796689800000,
+   "forecast": "-14",
+   "previous": "-15",
+   "actual": null,
+   "rank": 13,
+   "score": 1,
+   "parts": {
+    "coverage": 0,
+    "currency": 0,
+    "breadth": 1
+   },
+   "tier": 1,
+   "instruments": [
+    "AUD/USD"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "Currency outside the core list (+0)",
+    "Moves forex (+1)"
+   ],
+   "post": false,
+   "video": false,
+   "sources": []
+  },
+  {
+   "id": 401421,
+   "name": "Balance of Trade",
+   "alsoReleased": [
+    "Imports YoY",
+    "Exports YoY"
+   ],
+   "components": [
+    {
+     "name": "Balance of Trade",
+     "forecast": "$125.0B",
+     "previous": "$105.28B",
+     "actual": null,
+     "reference": "Nov"
+    },
+    {
+     "name": "Imports YoY",
+     "forecast": "",
+     "previous": "41.6%",
+     "actual": null,
+     "reference": "Nov"
+    },
+    {
+     "name": "Exports YoY",
+     "forecast": "",
+     "previous": "35.2%",
+     "actual": null,
+     "reference": "Nov"
+    }
+   ],
+   "country": "china",
+   "reference": "Nov",
+   "at": "Mon 12-07 22:00",
+   "ms": 1796698800000,
+   "forecast": "$125.0B",
+   "previous": "$105.28B",
+   "actual": null,
+   "rank": 14,
+   "score": 1,
+   "parts": {
+    "coverage": 0,
+    "currency": 0,
+    "breadth": 1
+   },
+   "tier": 1,
+   "instruments": [
+    "AUD/USD"
+   ],
+   "assetClasses": [
+    "forex"
+   ],
+   "why": [
+    "No FXEmpire article yet",
+    "Currency outside the core list (+0)",
+    "Moves forex (+1)"
+   ],
+   "post": false,
+   "video": false,
+   "sources": []
+  }
+ ],
+ "skipped": [
+  {
+   "name": "Inflation Rate YoY Prel",
+   "country": "italy",
+   "at": "Mon 11-30 05:00",
+   "rule": "Already happened (over 24 hours ago) - too late to post",
+   "score": null
+  },
+  {
+   "name": "GDP Growth Rate YoY",
+   "country": "india",
+   "at": "Mon 11-30 05:30",
+   "rule": "Already happened (over 24 hours ago) - too late to post",
+   "score": null
+  },
+  {
+   "name": "Inflation Rate YoY Prel",
+   "country": "germany",
+   "at": "Mon 11-30 08:00",
+   "rule": "Already happened (over 24 hours ago) - too late to post",
+   "score": null
+  },
+  {
+   "name": "GDP Growth Rate QoQ",
+   "country": "canada",
+   "at": "Mon 11-30 08:30",
+   "rule": "Already happened (over 24 hours ago) - too late to post",
+   "score": null
+  },
+  {
+   "name": "RatingDog Manufacturing PMI",
+   "country": "china",
+   "at": "Mon 11-30 20:45",
+   "rule": "Already happened (over 24 hours ago) - too late to post",
+   "score": null
+  },
+  {
+   "name": "Inflation Rate YoY Flash",
+   "country": "euro-area",
+   "at": "Tue 12-01 05:00",
+   "rule": "Already happened (over 24 hours ago) - too late to post",
+   "score": null
+  },
+  {
+   "name": "ISM Manufacturing PMI",
+   "country": "united-states",
+   "at": "Tue 12-01 10:00",
+   "rule": "Already happened (over 24 hours ago) - too late to post",
+   "score": null
+  },
+  {
+   "name": "GDP Growth Rate QoQ",
+   "country": "australia",
+   "at": "Tue 12-01 19:30",
+   "rule": "Already happened (over 24 hours ago) - too late to post",
+   "score": null
+  },
+  {
+   "name": "Consumer Confidence",
+   "country": "japan",
+   "at": "Wed 12-02 00:00",
+   "rule": "Already happened (over 24 hours ago) - too late to post",
+   "score": null
+  },
+  {
+   "name": "Balance of Trade",
+   "country": "australia",
+   "at": "Wed 12-02 19:30",
+   "rule": "Already happened, and the after-release post time has passed - nothing left to post",
+   "score": null
+  },
+  {
+   "name": "Core Inflation Rate YoY",
+   "country": "united-states",
+   "at": "Thu 12-10 08:30",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "GDP MoM",
+   "country": "united-kingdom",
+   "at": "Fri 12-11 02:00",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "Tankan Large Manufacturers Index",
+   "country": "japan",
+   "at": "Sun 12-13 18:50",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "G20 Summit",
+   "country": "united-states",
+   "at": "Sun 12-13 19:00",
+   "rule": "Too far ahead (over 7 days away) - a later run will cover it",
+   "score": null
+  },
+  {
+   "name": "Inflation Rate YoY",
+   "country": "china",
+   "at": "Tue 12-08 20:30",
+   "rule": "Ranked #9, below the top 8",
+   "score": 2
+  },
+  {
+   "name": "Ivey PMI s.a",
+   "country": "canada",
+   "at": "Fri 12-04 10:00",
+   "rule": "Ranked #10, below the top 8",
+   "score": 2
+  },
+  {
+   "name": "Balance of Trade",
+   "country": "germany",
+   "at": "Wed 12-09 02:00",
+   "rule": "Ranked #11, below the top 8",
+   "score": 2
+  },
+  {
+   "name": "RBA Interest Rate Decision",
+   "country": "australia",
+   "at": "Mon 12-07 22:30",
+   "rule": "Ranked #12, below the top 8",
+   "score": 1
+  },
+  {
+   "name": "NAB Business Confidence",
+   "country": "australia",
+   "at": "Mon 12-07 19:30",
+   "rule": "Ranked #13, below the top 8",
+   "score": 1
+  },
+  {
+   "name": "Balance of Trade",
+   "country": "china",
+   "at": "Mon 12-07 22:00",
+   "rule": "Ranked #14, below the top 8",
+   "score": 1
+  },
+  {
+   "name": "Martyrs' Day",
+   "country": "united-arab-emirates",
+   "at": "2026-11-30 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Independence Day",
+   "country": "barbados",
+   "at": "2026-11-30 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Bonifacio Day",
+   "country": "philippines",
+   "at": "2026-11-30 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Restoration of Independence Day",
+   "country": "portugal",
+   "at": "2026-12-01 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "National Holiday",
+   "country": "romania",
+   "at": "2026-12-01 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Independence Day",
+   "country": "laos",
+   "at": "2026-12-02 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Farmers' Day",
+   "country": "ghana",
+   "at": "2026-12-04 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Independence Day",
+   "country": "finland",
+   "at": "2026-12-06 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Constitution Day",
+   "country": "spain",
+   "at": "2026-12-07 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Feast of the Immaculate Conception",
+   "country": "portugal",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Feast of the Immaculate Conception",
+   "country": "spain",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "seychelles",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "austria",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "peru",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "colombia",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "malta",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "nicaragua",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Mother's Day",
+   "country": "panama",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "chile",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Constitution Day",
+   "country": "uzbekistan",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "National Youth Day",
+   "country": "albania",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "paraguay",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Feast of the Immaculate Conception",
+   "country": "italy",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Immaculate Conception",
+   "country": "argentina",
+   "at": "2026-12-08 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Republic Day",
+   "country": "tanzania",
+   "at": "2026-12-09 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "International Human Rights Day",
+   "country": "namibia",
+   "at": "2026-12-10 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Constitution Day",
+   "country": "thailand",
+   "at": "2026-12-10 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Victory Day",
+   "country": "iraq",
+   "at": "2026-12-10 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "International Human Rights Day",
+   "country": "cambodia",
+   "at": "2026-12-10 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Jamhuri Day",
+   "country": "kenya",
+   "at": "2026-12-12 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Day of the Virgin of Guadalupe",
+   "country": "mexico",
+   "at": "2026-12-12 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  },
+  {
+   "name": "Republic Day",
+   "country": "malta",
+   "at": "2026-12-13 (all day)",
+   "rule": "Market holiday outside major markets",
+   "score": null
+  }
+ ],
+ "drafts": [
+  {
+   "eventId": 390606,
+   "kind": "x_pre",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796837400000,
+   "slotAt": "Wed 12-09 12:30",
+   "channel": "X"
+  },
+  {
+   "eventId": 390606,
+   "kind": "x_post",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796843400000,
+   "slotAt": "Wed 12-09 14:10",
+   "channel": "X"
+  },
+  {
+   "eventId": 390606,
+   "kind": "video_script",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796770800000,
+   "slotAt": "Tue 12-08 18:00",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts"
+  },
+  {
+   "eventId": 390637,
+   "kind": "x_pre",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796839200000,
+   "slotAt": "Wed 12-09 13:00",
+   "channel": "X"
+  },
+  {
+   "eventId": 390637,
+   "kind": "x_post",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796845200000,
+   "slotAt": "Wed 12-09 14:40",
+   "channel": "X"
+  },
+  {
+   "eventId": 390637,
+   "kind": "video_script",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796772600000,
+   "slotAt": "Tue 12-08 18:30",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts"
+  },
+  {
+   "eventId": 397490,
+   "kind": "x_pre",
+   "text": "US Unemployment Rate for Nov drops at 08:30 ET. Consensus sees 4.1%, matching the previous 4.1%. Watch $EURUSD and the US Dollar Index for fast volatility if the labor market prints a surprise. Full analysis on FXEmpire.",
+   "raw": "US Unemployment Rate for {reference} drops at {time_et} ET. Consensus sees {forecast}, matching the previous {previous}. Watch $EURUSD and the US Dollar Index for fast volatility if the labor market prints a surprise. Full analysis on FXEmpire.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "ready_for_review",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796385600000,
+   "slotAt": "Fri 12-04 07:00",
+   "channel": "X"
+  },
+  {
+   "eventId": 397490,
+   "kind": "x_post",
+   "text": "US Unemployment Rate for Nov came in at {actual}, {direction} expectations of 4.1% (previous: 4.1%). A print {direction} forecast could drive sharp repricing across the US Dollar Index, $EURUSD, and the S&P 500.",
+   "raw": "US Unemployment Rate for {reference} came in at {actual}, {direction} expectations of {forecast} (previous: {previous}). A print {direction} forecast could drive sharp repricing across the US Dollar Index, $EURUSD, and the S&P 500.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "waiting_for_actual",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796391600000,
+   "slotAt": "Fri 12-04 08:40",
+   "channel": "X"
+  },
+  {
+   "eventId": 398664,
+   "kind": "x_pre",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796823000000,
+   "slotAt": "Wed 12-09 08:30",
+   "channel": "X"
+  },
+  {
+   "eventId": 398664,
+   "kind": "x_post",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796829000000,
+   "slotAt": "Wed 12-09 10:10",
+   "channel": "X"
+  },
+  {
+   "eventId": 397478,
+   "kind": "x_pre",
+   "text": "US ISM Services PMI for Nov drops at 10:00 ET. Consensus expects 54.5, matching the previous 54.5. Watch for potential volatility in $EURUSD and the US Dollar Index. Full analysis on FXEmpire.",
+   "raw": "US ISM Services PMI for {reference} drops at {time_et} ET. Consensus expects {forecast}, matching the previous {previous}. Watch for potential volatility in $EURUSD and the US Dollar Index. Full analysis on FXEmpire.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "ready_for_review",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796304600000,
+   "slotAt": "Thu 12-03 08:30",
+   "channel": "X"
+  },
+  {
+   "eventId": 397478,
+   "kind": "x_post",
+   "text": "US ISM Services PMI is out at {actual} vs 54.5 expected ({direction}). A surprise here moves the US Dollar Index and $EURUSD. Check how markets are reacting right now.",
+   "raw": "US ISM Services PMI is out at {actual} vs {forecast} expected ({direction}). A surprise here moves the US Dollar Index and $EURUSD. Check how markets are reacting right now.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "waiting_for_actual",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796310600000,
+   "slotAt": "Thu 12-03 10:10",
+   "channel": "X"
+  },
+  {
+   "eventId": 397588,
+   "kind": "x_pre",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796391000000,
+   "slotAt": "Fri 12-04 08:30",
+   "channel": "X"
+  },
+  {
+   "eventId": 397588,
+   "kind": "x_post",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796397000000,
+   "slotAt": "Fri 12-04 10:10",
+   "channel": "X"
+  },
+  {
+   "eventId": 394242,
+   "kind": "x_pre",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796822100000,
+   "slotAt": "Wed 12-09 08:15",
+   "channel": "X"
+  },
+  {
+   "eventId": 394242,
+   "kind": "x_post",
+   "text": "",
+   "raw": "",
+   "issues": [
+    "AI call failed: No AI provider could answer this call"
+   ],
+   "status": "needs_fix",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796828100000,
+   "slotAt": "Wed 12-09 09:55",
+   "channel": "X"
+  },
+  {
+   "eventId": 409786,
+   "kind": "x_pre",
+   "text": "Canada reports Nov Unemployment Rate at 08:30 ET.\n\nForecast: 6.6%\nPrevious: 6.7%\n\nCould this shift Bank of Canada rate expectations? Key watch for $USDCAD traders. Full analysis on FXEmpire.",
+   "raw": "Canada reports {reference} Unemployment Rate at {time_et} ET.\n\nForecast: {forecast}\nPrevious: {previous}\n\nCould this shift Bank of Canada rate expectations? Key watch for $USDCAD traders. Full analysis on FXEmpire.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "ready_for_review",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796385600000,
+   "slotAt": "Fri 12-04 07:00",
+   "channel": "X"
+  },
+  {
+   "eventId": 409786,
+   "kind": "x_post",
+   "text": "Canada Nov Unemployment Rate came in {direction} expectations at {actual} vs 6.6% forecast (previous: 6.7%).\n\nWatching $USDCAD as markets react to the latest labor data.",
+   "raw": "Canada {reference} Unemployment Rate came in {direction} expectations at {actual} vs {forecast} forecast (previous: {previous}).\n\nWatching $USDCAD as markets react to the latest labor data.",
+   "issues": [],
+   "model": "gemini/gemini-3.8-flash",
+   "status": "waiting_for_actual",
+   "sources": [],
+   "attempts": [],
+   "slotMs": 1796391600000,
+   "slotAt": "Fri 12-04 08:40",
+   "channel": "X"
+  }
+ ],
+ "schedule": [
+  {
+   "eventId": 397478,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796304600000,
+   "at": "Thu 12-03 08:30",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 397478,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796310600000,
+   "at": "Thu 12-03 10:10",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 397490,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796385600000,
+   "at": "Fri 12-04 07:00",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 409786,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796385600000,
+   "at": "Fri 12-04 07:00",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 397588,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796391000000,
+   "at": "Fri 12-04 08:30",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 397490,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796391600000,
+   "at": "Fri 12-04 08:40",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 409786,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796391600000,
+   "at": "Fri 12-04 08:40",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 397588,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796397000000,
+   "at": "Fri 12-04 10:10",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 394029,
+   "kind": "record_by",
+   "channel": "Tiger (recording)",
+   "ms": 1796527800000,
+   "at": "Sat 12-05 22:30",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 394029,
+   "kind": "video",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts",
+   "ms": 1796608800000,
+   "at": "Sun 12-06 21:00",
+   "notes": [
+    "Moved from Mon 12-07 02:30 to stay inside 07:00-21:00 ET"
+   ],
+   "passed": false
+  },
+  {
+   "eventId": 390606,
+   "kind": "record_by",
+   "channel": "Tiger (recording)",
+   "ms": 1796670000000,
+   "at": "Mon 12-07 14:00",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 390637,
+   "kind": "record_by",
+   "channel": "Tiger (recording)",
+   "ms": 1796671800000,
+   "at": "Mon 12-07 14:30",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 390606,
+   "kind": "video",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts",
+   "ms": 1796770800000,
+   "at": "Tue 12-08 18:00",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 390637,
+   "kind": "video",
+   "channel": "TikTok / Instagram Reels / YouTube Shorts",
+   "ms": 1796772600000,
+   "at": "Tue 12-08 18:30",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 394242,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796822100000,
+   "at": "Wed 12-09 08:15",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 398664,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796823000000,
+   "at": "Wed 12-09 08:30",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 394242,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796828100000,
+   "at": "Wed 12-09 09:55",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 398664,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796829000000,
+   "at": "Wed 12-09 10:10",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 390606,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796837400000,
+   "at": "Wed 12-09 12:30",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 390637,
+   "kind": "x_pre",
+   "channel": "X",
+   "ms": 1796839200000,
+   "at": "Wed 12-09 13:00",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 390606,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796843400000,
+   "at": "Wed 12-09 14:10",
+   "notes": [],
+   "passed": false
+  },
+  {
+   "eventId": 390637,
+   "kind": "x_post",
+   "channel": "X",
+   "ms": 1796845200000,
+   "at": "Wed 12-09 14:40",
+   "notes": [],
+   "passed": false
+  }
+ ],
+ "log": [
+  "2026-12-03T13:20:46.228Z Calendar: 998 high-impact rows. Articles: 60",
+  "2026-12-03T13:20:46.231Z Releases: 28. Holidays after de-dup: 32 (major markets: 0)",
+  "2026-12-03T13:20:46.350Z Could not list models (401); using gemini-3.8-flash only",
+  "2026-12-03T13:20:46.351Z AI providers in order: gemini [gemini-3.8-flash]",
+  "2026-12-03T13:20:46.777Z gemini 401: {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"UNAUTHENTICATED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_TOKEN_TYPE_UNSUPPORTED\",\n        \"metadata\": {\n          ",
+  "2026-12-03T13:20:46.777Z All providers busy, waiting 30 s before one more round",
+  "2026-12-03T13:21:16.920Z gemini 401: {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"UNAUTHENTICATED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_TOKEN_TYPE_UNSUPPORTED\",\n        \"metadata\": {\n          ",
+  "2026-12-03T13:21:16.920Z Matching failed (No AI provider could answer this call). Continuing without article coverage points.",
+  "2026-12-03T13:21:16.920Z Matched 0 events to articles. Releases missing from calendar: 0",
+  "2026-12-03T13:21:16.924Z Ranked 14. Posts: 8. Videos: 3",
+  "2026-12-03T13:21:23.915Z gemini 401: {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"UNAUTHENTICATED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_TOKEN_TYPE_UNSUPPORTED\",\n        \"metadata\": {\n          ",
+  "2026-12-03T13:21:23.915Z All providers busy, waiting 30 s before one more round",
+  "2026-12-03T13:21:54.049Z gemini 401: {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"UNAUTHENTICATED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_TOKEN_TYPE_UNSUPPORTED\",\n        \"metadata\": {\n          ",
+  "2026-12-03T13:21:54.049Z Drafting failed for Fed Interest Rate Decision (united-states): No AI provider could answer this call",
+  "2026-12-03T13:22:01.012Z gemini 401: {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"UNAUTHENTICATED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_TOKEN_TYPE_UNSUPPORTED\",\n        \"metadata\": {\n          ",
+  "2026-12-03T13:22:01.012Z All providers busy, waiting 30 s before one more round",
+  "2026-12-03T13:22:31.096Z gemini 401: {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"UNAUTHENTICATED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_TOKEN_TYPE_UNSUPPORTED\",\n        \"metadata\": {\n          ",
+  "2026-12-03T13:22:31.096Z Drafting failed for Fed Press Conference (united-states): No AI provider could answer this call",
+  "2026-12-03T13:22:31.098Z Reused earlier drafts for Unemployment Rate (united-states), numbers re-filled and re-checked",
+  "2026-12-03T13:22:38.100Z gemini 401: {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"UNAUTHENTICATED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_TOKEN_TYPE_UNSUPPORTED\",\n        \"metadata\": {\n          ",
+  "2026-12-03T13:22:38.100Z All providers busy, waiting 30 s before one more round",
+  "2026-12-03T13:23:08.173Z gemini 401: {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"UNAUTHENTICATED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_TOKEN_TYPE_UNSUPPORTED\",\n        \"metadata\": {\n          ",
+  "2026-12-03T13:23:08.173Z Drafting failed for Existing Home Sales (united-states): No AI provider could answer this call",
+  "2026-12-03T13:23:08.174Z Reused earlier drafts for ISM Services PMI (united-states), numbers re-filled and re-checked",
+  "2026-12-03T13:23:15.175Z gemini 401: {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"UNAUTHENTICATED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_TOKEN_TYPE_UNSUPPORTED\",\n        \"metadata\": {\n          ",
+  "2026-12-03T13:23:15.175Z All providers busy, waiting 30 s before one more round",
+  "2026-12-03T13:23:45.283Z gemini 401: {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"UNAUTHENTICATED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_TOKEN_TYPE_UNSUPPORTED\",\n        \"metadata\": {\n          ",
+  "2026-12-03T13:23:45.283Z Drafting failed for Michigan Consumer Sentiment Prel (united-states): No AI provider could answer this call",
+  "2026-12-03T13:23:52.302Z gemini 401: {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"UNAUTHENTICATED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_TOKEN_TYPE_UNSUPPORTED\",\n        \"metadata\": {\n          ",
+  "2026-12-03T13:23:52.302Z All providers busy, waiting 30 s before one more round",
+  "2026-12-03T13:24:22.383Z gemini 401: {\n  \"error\": {\n    \"code\": 401,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"UNAUTHENTICATED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_TOKEN_TYPE_UNSUPPORTED\",\n        \"metadata\": {\n          ",
+  "2026-12-03T13:24:22.383Z Drafting failed for BoC Interest Rate Decision (canada): No AI provider could answer this call",
+  "2026-12-03T13:24:22.383Z Reused earlier drafts for Unemployment Rate (canada), numbers re-filled and re-checked"
+ ]
+}
